@@ -4,8 +4,8 @@ Posez vos questions en [cliquant ici ](https://github.com/Aymkdn/assistant-freeb
 
 ## Comment créer mes propres commandes vocales ?
 
-Supposons qu'on veuille faire le scénario suivant lorsqu'on dit "lance le dernier enregistrement" : 
-  * allumer la Freebox,
+Supposons qu'on veuille faire le scénario suivant lorsqu'on dit *"lance le dernier enregistrement"* : 
+  * allume la Freebox,
   * va dans Mes Enregistrements,
   * appuie sur OK
 
