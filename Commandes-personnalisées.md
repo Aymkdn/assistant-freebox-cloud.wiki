@@ -1,0 +1,32 @@
+# Liste des commandes personnalisées
+
+  - `red` : envoie la commande `red` (touche rouge de la télécommande)
+  - `yellow` : envoie la commande `yellow` (touche jaune de la télécommande)
+  - `blue` : envoie la commande `blue` (touche bleue de la télécommande)
+  - `green` : envoie la commande `green` (touche verte de la télécommande)
+  - `up` : envoie la commande `up` (flèche haut)
+  - `down` : envoie la commande `down` (flèche bas)
+  - `left` : envoie la commande `left` (flèche gauche)
+  - `right` : envoie la commande `right` (flèche droite)
+  - `OK` : envoie la commande `OK`
+  - `mute` : envoie la commande `mute` (sourdine)
+  - `play` : envoie la commande `play`
+  - `fwd` : envoie la commande `fwd` (avance rapide)
+  - `bwd` : envoie la commande `bwd` (retour rapide)
+  - `waitXXXX` : enclenche un timer de XXXX millisecondes
+  - `on` : envoie la séquence `power` suivi d'un timer de 7 secondes (`wait7000`)
+  - `off` : envoie la commande `power`
+  - `tv` : envoie la séquence `home`, `wait2000`, `red`, `ok`, `wait4000`
+  - `unmute` : envoie `mute`
+  - `home` : envoie la séquence `home`, `wait2000`, `red`
+  - `back` : envoie la commande `red`
+  - `pause` : envoie la commande `play`
+  - `videos` : envoie la séquence `home`, `wait2000`, `red`, `right`, `ok`
+  - `direct` : envoie la séquence `green`, `ok`
+  - `enregistrements` : envoie la séquence `home`, `wait2000`, `red`, `up`, `ok`
+  - `soundDown` : envoie la commande `vol_dec`
+  - `soundUp` : envoie la commande `vol_inc`
+  - `programUp` : envoie la commande `prgm_inc`
+  - `programDown` : envoie la commande `prgm_dec`
+  - `zappe sur ABC` ou `zappe sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 (exemple : `freebox_zappe sur la 1` ou `freebox_zappe sur TF1`)
+  - `zappelong sur ABC` ou `zappelong sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 en faisant un appui long sur la touche (typiquement cela est utilisé pour le changement de chaine dans "Les Chaines Canal")
