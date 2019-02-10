@@ -7,6 +7,7 @@ Posez vos questions en [cliquant ici ](https://github.com/Aymkdn/assistant-freeb
 Supposons qu'on veuille faire le scénario suivant lorsqu'on dit *"lance le dernier enregistrement"* : 
   * allume la Freebox,
   * va dans Mes Enregistrements,
+  * attend 4 secondes,
   * appuie sur OK
 
 Pour cela on va utiliser IFTTT : 
@@ -19,6 +20,6 @@ Pour cela on va utiliser IFTTT :
 7. On choisit **French** pour la langue
 8. On clique sur suivant puis on clique sur **✚ That**
 9. On choisit le service **Assistant Freebox** puis on clique sur **Commande personnalisée**
-10. Dans le champ **commande** on va entrer les différentes commandes voulues ([voir ici pour la liste possible](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Commandes-personnalis%C3%A9es)), ici ce sera : **power,enregistrements,ok**
+10. Dans le champ **commande** on va entrer les différentes commandes voulues ([voir ici pour la liste possible](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Commandes-personnalis%C3%A9es)), ici ce sera : **power,enregistrements,wait4000,ok**
 11. On clique sur les boutons pour finir
 
