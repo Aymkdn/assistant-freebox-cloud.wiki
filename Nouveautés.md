@@ -8,6 +8,7 @@
     - `zappe sur la chaine suivante`
     - `zappe sur la chaine précédente`
     - `zappe sur la chaine XYZ` (avec XYZ un nombre)
+ - Modification : si au moins 30 demandes de `soundUp`/`soundDown` est faite dans une requête, alors ils sont transformés en `soundLongUp`/ `soundLongDown`
 
 **13 mars 2019**
 
