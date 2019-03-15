@@ -1,4 +1,36 @@
 # Page d'aide pour le contrôle de la Freebox à la voix
 
-Posez vos questions en [cliquant ici ](https://github.com/Aymkdn/assistant-freebox-cloud/issues/new) (un compte Github est nécessaire pour pouvoir poster des questions)
+Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebox-cloud/issues/new) (un compte Github est nécessaire pour pouvoir poster des questions)
 
+# Questions fréquentes
+
+1. La chaine XYZ n'est pas reconnue... Que faire ?
+2. Puis-je utiliser le système avec plusieurs Freebox Player ?
+3. J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal
+
+## 1. La chaine XYZ n'est pas reconnue... Que faire ?
+
+Il y a actuellement 106 chaines dans la base de données. J'ai délibérément importé que les plus "fréquentes", laissant les chaines un peu plus exotiques de côté.  
+Si une chaine semble manquante et que vous souhaitez qu'elle soit supportée, il suffit de [m'en informer en cliquant ici](https://github.com/Aymkdn/assistant-freebox-cloud/issues/new).
+
+## 2. Puis-je utiliser le système avec plusieurs Freebox Player ?
+
+Oui, mais vous allez devoir faire quelques manipulations : 
+* Il faut créer un compte pour chaque Freeplayer sur https://assistant.kodono.info/freebox/
+* Un seule compte IFTTT peut être utilisé
+* Vous allez devoir doubler chaque applet, en en faisant une pour chaque player. Quelques exemples (en supposant qu'une box se trouve "dans le salon" et l'autre "dans la chambre") : 
+  * Au lieu d'une seule applet `allume la Freebox`, vous devez créer une applet `allume la Freebox du salon` et une `allume la Freebox de la chambre` (il faudra bien utiliser l'URL unique qui est associée à chaque player/compte)
+  * Au lieu d'une seule applet `augmente le son de la Freebox`, vous devez créer une applet `augmente le son du salon`, et une applet `augmente le son de la chambre`
+  * Et la même chose pour chaque commande...
+
+## 3. J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal
+
+Il faut savoir que :
+ * si on se trouve dans **"Freebox TV"** sur la Freebox, le zapping a besoin d'un **"appui court"** pour changer de chaine
+  * si on se trouve dans **"Les Chaines CANAL"** sur la Freebox, le zapping a besoin d'un **"appui long"** pour permettre la même chose
+
+Donc, quand vous regardez des chaines, il faudra toujours les regarder au même endroit, c'est-à-dire soit toujours dans "Freebox TV", soit toujours dans "Les Chaines CANAL".
+
+En sélectionnant **"Les Chaines CANAL"** sur [votre profil](https://assistant.kodono.info/freebox/), vous indiquez au système que vous souhaitez que le changement de chaine se fasse toujours par un **"appui long"**. Donc cela ne fonctionnera bien **QUE** si vous zappez à partir des "Chaines CANAL".
+
+Prenons maintenant l'exemple d'une personne qui n'utilise "Les Chaines CANAL" que pour regarder du rugby, et qui utilise "Freebox TV" pour tout le reste. Dans ce cas, il est conseillé de tout laisser en **mode "Freebox TV"**, mais de se créer une applet personnalisée du genre `Zappe sur le rugby` qui ira dans "les Chaines CANAL" et utilisera l'appui long grâce à la commande spéciale `zappelong` (au lieu de `zappe`).
