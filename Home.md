@@ -7,6 +7,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 1. [La chaine XYZ n'est pas reconnue... Que faire ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#1-la-chaine-xyz-nest-pas-reconnue-que-faire-)
 2. [Puis-je utiliser le système avec plusieurs Freebox Player ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#2-puis-je-utiliser-le-syst%C3%A8me-avec-plusieurs-freebox-player-)
 3. [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#3-jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
+4. [Quelles sont les dernières nouveautés ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Home/_edit#4-quelles-sont-les-derni%C3%A8res-nouveaut%C3%A9s-)
 
 ## 1. La chaine XYZ n'est pas reconnue... Que faire ?
 
@@ -34,3 +35,7 @@ Donc, quand vous regardez des chaines, il faudra toujours les regarder au même 
 En sélectionnant **"Les Chaines CANAL"** sur [votre profil](https://assistant.kodono.info/freebox/), vous indiquez au système que vous souhaitez que le changement de chaine se fasse toujours par un **"appui long"**. Donc cela ne fonctionnera bien **QUE** si vous zappez à partir des "Chaines CANAL".
 
 Prenons maintenant l'exemple d'une personne qui n'utilise "Les Chaines CANAL" que pour regarder du rugby, et qui utilise "Freebox TV" pour tout le reste. Dans ce cas, il est conseillé de tout laisser en **mode "Freebox TV"**, mais de se créer une applet personnalisée du genre `Zappe sur le rugby` qui ira dans "les Chaines CANAL" et utilisera l'appui long grâce à la commande spéciale `zappelong` (au lieu de `zappe`).
+
+## 4. Quelles sont les dernières nouveautés ?
+
+Les dernières modifications sont listées sur cette page : https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Nouveaut%C3%A9s
