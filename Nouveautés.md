@@ -3,9 +3,11 @@
 **15 mars 2019**
 
  - Ajout des questions fréquentes / FAQ sur le wiki
+ - Ajout de l'alias de chaine "RMC" (qui zappe sur "RMC Découverte")
  - Ajout de la prise en charge des phrases clés suivantes : 
     - `zappe sur la chaine suivante`
     - `zappe sur la chaine précédente`
+    - `zappe sur la chaine XYZ` (avec XYZ un nombre)
 
 **13 mars 2019**
 
