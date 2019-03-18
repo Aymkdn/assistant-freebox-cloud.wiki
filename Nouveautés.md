@@ -7,6 +7,8 @@
   - Ajout de la chaine `BeIn Sport` (canal 31)
   - Ajout de la chaine `Piwi +`
   - Ajout de l'alias de chaine `TF1 série` (qui zappe sur `TF1 Séries Films`)
+  - Ajout de la chaine `NatGeo Wild` (canal 61)
+  - Ajout de l'alias de chaine `sister` (qui zappe sur `6 Ter`)
   - Modification sur le `zappe` pour s'aligner au mieux avec ce que les gens disent
   - Modification du code télécommande (qui peut être de 7 chiffres et pas seulement 8)
 
