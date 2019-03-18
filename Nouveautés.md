@@ -4,9 +4,9 @@
 
   - Ajout de l'alias de chaine `l'équipe` (qui zappe sur `l'équipe 21`)
   - Ajout de l'alias de chaine `planète` (qui zappe sur `Planète +`)
-  - Ajout de la chaine `BeIn Sport`
+  - Ajout de la chaine `BeIn Sport` (canal 31)
   - Ajout de la chaine `Piwi +`
-  - Ajout de l'alias de chaine `TF1 série` (qui zappe sur `TF1 Série Film`)
+  - Ajout de l'alias de chaine `TF1 série` (qui zappe sur `TF1 Séries Films`)
   - Modification sur le `zappe` pour s'aligner au mieux avec ce que les gens disent
   - Modification du code télécommande (qui peut être de 7 chiffres et pas seulement 8)
 
