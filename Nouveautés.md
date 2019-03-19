@@ -7,7 +7,7 @@
   - Ajout de la chaine `BBC World News` (canal 349)
   - Ajout de la chaine `Mangas` (canal 90)
   - Ajout de nouvelles commandes vocales disponibles sous **Commandes Vocales**
-  - Ajout du mot clé `la chaine` dans `zappe sur la chaîne XYZ` (pour ceux qui disent ça plutôt que `zappz sur XYZ`)
+  - Ajout du mot clé `la chaine` dans `zappe sur la chaîne XYZ` (pour ceux qui disent ça plutôt que `zappe sur XYZ`)
   - Publication d'une nouvelle application (v4.0) dans le FreeStore pour les personnes dont le Freebox Player n'était pas trouvé
 
 **18 mars 2019**
