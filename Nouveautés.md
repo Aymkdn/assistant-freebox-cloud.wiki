@@ -1,5 +1,11 @@
 # Nouveautés
 
+**19 mars 2019**
+
+  - Ajout de l'alias de chaine `NT1` (qui zappe sur `TFX`)
+  - Ajout de nouvelles commandes vocales disponibles sous **Commandes Vocales**
+  - Publication d'une nouvelle application (v4.0) dans le FreeStore pour les personnes dont le Freebox Player n'était pas trouvé
+
 **18 mars 2019**
 
   - Ajout de l'alias de chaine `l'équipe` (qui zappe sur `l'équipe 21`)
