@@ -3,6 +3,8 @@
 **19 mars 2019**
 
   - Ajout de l'alias de chaine `NT1` (qui zappe sur `TFX`)
+  - Ajout de la chaine `BBC World News` (canal 349)
+  - Ajout de la chaine `Mangas` (canal 90)
   - Ajout de nouvelles commandes vocales disponibles sous **Commandes Vocales**
   - Publication d'une nouvelle application (v4.0) dans le FreeStore pour les personnes dont le Freebox Player n'était pas trouvé
 
