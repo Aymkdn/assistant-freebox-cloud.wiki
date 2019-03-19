@@ -9,6 +9,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 3. [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#3-jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
 4. [Quelles sont les dernières nouveautés ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#4-quelles-sont-les-derni%C3%A8res-nouveaut%C3%A9s-)
 5. [Mon Google Home ne comprend aucune des commandes !](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#5-mon-google-home-ne-r%C3%A9pond-%C3%A0-aucune-commande-)
+6. Je peux éteindre mais pas allumer la Freebox
 
 ## 1. La chaine XYZ n'est pas reconnue... Que faire ?
 
@@ -44,3 +45,12 @@ Les dernières modifications sont listées sur cette page : https://github.com/A
 ## 5. Mon Google Home ne répond à aucune commande !
 
 Il faut s'assurer que le **même compte Google** est utilisé sur le Google Home et sur IFTTT, sinon les commandes vocales ne seront pas reconnues.
+
+## 6. Je peux éteindre mais pas allumer ma Freebox
+
+Pour que l'allumage de la Freebox fonctionne, il faut modifier la gestion de l'énergie : 
+* allumer la Freebox
+* aller dans le menu **Réglages**
+* aller dans **Système**
+* aller dans **Gestion de l'énergie**
+* Pour **Action par défaut de la touche d'extinction**, il faut choisir **Mettre en veille**.
