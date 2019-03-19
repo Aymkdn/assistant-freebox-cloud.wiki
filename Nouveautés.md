@@ -3,6 +3,7 @@
 **19 mars 2019**
 
   - Ajout de l'alias de chaine `NT1` (qui zappe sur `TFX`)
+  - Ajout de l'alias de chaine `la Lune` (qui zappe sur `TF1`)
   - Ajout de la chaine `BBC World News` (canal 349)
   - Ajout de la chaine `Mangas` (canal 90)
   - Ajout de nouvelles commandes vocales disponibles sous **Commandes Vocales**
