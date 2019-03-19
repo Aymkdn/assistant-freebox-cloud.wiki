@@ -10,6 +10,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 4. [Quelles sont les dernières nouveautés ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#4-quelles-sont-les-derni%C3%A8res-nouveaut%C3%A9s-)
 5. [Mon Google Home ne comprend aucune des commandes !](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#5-mon-google-home-ne-r%C3%A9pond-%C3%A0-aucune-commande-)
 6. [Je peux éteindre mais pas allumer la Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#6-je-peux-%C3%A9teindre-mais-pas-allumer-ma-freebox)
+7. Comment configurer moi-même ma Freebox ?
 
 ## 1. La chaine XYZ n'est pas reconnue... Que faire ?
 
@@ -54,3 +55,21 @@ Pour que l'allumage de la Freebox fonctionne, il faut modifier la gestion de l'�
 * aller dans **Système**
 * aller dans **Gestion de l'énergie**
 * Pour **Action par défaut de la touche d'extinction**, il faut choisir **Mettre en veille**.
+
+## 7. Comment configurer moi-même ma Freebox ?
+
+Dans certains cas (application du Freestore non disponible ou qui ne fonctionne pas, ou configuration particulière), il est nécessaire de manuellement configurer sa Freebox. Pour ce faire : 
+1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local et se connecter (afin d'accéder à l'interface Web de la Freebox)  
+2. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
+3. Aller dans **Gestion des ports**
+4. Cliquer sur **Ajouter une redirection**
+5. Dans **IP Destination**, choisir le Freebox Player
+6. Dans **IP Source**, mettre **37.187.125.171**
+7. Dans **Port de Début** et **Port de Fin**, mettre la même valeur (un nombre, au choix, compris entre 1200 et 65 000, et l'interface devrait indiquer si le nombre entré n'est pas possible)
+8. Dans **Port de destination**, mettre **80**
+9. Dans **Commentaires**, mettre "**Utiliser pour contrôler la Freebox avec un Assistant**"
+10. Cliquer sur **Sauvegarder**
+
+![Capture](https://user-images.githubusercontent.com/946315/54638629-c951c680-4a8b-11e9-8aaf-9bfdd2e00cb3.PNG)
+
+Une fois fait, il faut me contacter par email (assistant@kodono.info) en m'indiquant votre adresse IPv4 publique (que vous pouvez trouver sur https://www.whatismyip.com/fr/) et le port choisi à l'étape 7, afin que je puisse compléter votre profil.
