@@ -9,7 +9,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 3. [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#3-jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
 4. [Quelles sont les dernières nouveautés ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#4-quelles-sont-les-derni%C3%A8res-nouveaut%C3%A9s-)
 5. [Mon Google Home ne comprend aucune des commandes !](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#5-mon-google-home-ne-r%C3%A9pond-%C3%A0-aucune-commande-)
-6. Je peux éteindre mais pas allumer la Freebox
+6. [Je peux éteindre mais pas allumer la Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#6-je-peux-%C3%A9teindre-mais-pas-allumer-ma-freebox)
 
 ## 1. La chaine XYZ n'est pas reconnue... Que faire ?
 
