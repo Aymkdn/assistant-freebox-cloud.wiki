@@ -11,6 +11,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 5. [Mon Google Home ne comprend aucune des commandes !](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#5-mon-google-home-ne-r%C3%A9pond-%C3%A0-aucune-commande-)
 6. [Je peux éteindre mais pas allumer la Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#6-je-peux-%C3%A9teindre-mais-pas-allumer-ma-freebox)
 7. [Comment configurer moi-même ma Freebox ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-)
+8. L'assistant me répond mais rien ne se passe
 
 ## 1. La chaine XYZ n'est pas reconnue... Que faire ?
 
@@ -73,3 +74,23 @@ Dans certains cas (application du Freestore non disponible ou qui ne fonctionne 
 ![Capture](https://user-images.githubusercontent.com/946315/54638629-c951c680-4a8b-11e9-8aaf-9bfdd2e00cb3.PNG)
 
 Une fois fait, il faut me contacter par email (assistant@kodono.info) en m'indiquant votre adresse IPv4 publique (que vous pouvez trouver sur https://www.whatismyip.com/fr/) et le port choisi à l'étape 7, afin que je puisse compléter votre profil.
+
+## 8. L'assistant me répond mais rien ne se passe
+
+Voici une série de tests : 
+ * Vérifiez que le **code télécommande est correct** (cela arrive très souvent que les gens se trompent). Si vous vous êtes trompé, vous pouvez le modifier sur [votre profil](https://assistant.kodono.info/freebox/).
+
+ * S'il est correct, [vérifiez sur votre compte](https://assistant.kodono.info/freebox/) s'il y a une section "**Messages d'erreur**" qui est visible et qui expliquerait les problèmes que vous avez.
+
+ * Sinon, essayez une commande personnalisée : sur [votre profil](https://assistant.kodono.info/freebox/), allez à la section "**Créer mes propres actions**" puis choisissez une action, cliquez sur **Ajouter** puis sur le bouton **Tester**.
+
+ * Enfin, la dernière chose à faire est de tester localement si votre Freebox réagit aux commandes. Pour cela : 
+    1. Se rendre sur http://mafreebox.freebox.fr/ (depuis votre réseau local) puis se connecter à l'interface Web de votre Freebox
+    2. Se rendre dans **Périphériques Réseau**
+    3. Repérer le **Freebox Player** et double-cliquer dessus
+    4. Se rendre dans l'onglet **Connectivité** afin de trouver l'adresse IPv4 joignable et active de votre Freebox (ci-dessous il s'agit de 192.168.0.33)   
+    ![Capture](https://user-images.githubusercontent.com/946315/54670275-92af9680-4af3-11e9-8177-f899b3634c56.PNG)
+    5. Dans votre navigateur Web, entrer l'URL suivante : http://192.168.0.33/pub/remote_control?key=power&code=12345678 **en remplaçant** l'IP 192.168.0.33 par **celle trouvée à l'étape 4**, et en remplaçant le code 12345678 par **votre code télécommande**
+    6. Votre Freebox devrait s'allumer/s'éteindre
+
+* Après tous ces tests, [contactez moi](https://github.com/Aymkdn/assistant-freebox-cloud/issues/new) pour m'indiquer le résultat.
