@@ -11,7 +11,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 5. [Mon Google Home ne comprend aucune des commandes !](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#5-mon-google-home-ne-r%C3%A9pond-%C3%A0-aucune-commande-)
 6. [Je peux éteindre mais pas allumer la Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#6-je-peux-%C3%A9teindre-mais-pas-allumer-ma-freebox)
 7. [Comment configurer moi-même ma Freebox ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-)
-8. L'assistant me répond mais rien ne se passe
+8. [L'assistant me répond mais rien ne se passe](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#8-lassistant-me-r%C3%A9pond-mais-rien-ne-se-passe)
 
 ## 1. La chaine XYZ n'est pas reconnue... Que faire ?
 
