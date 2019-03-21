@@ -84,6 +84,9 @@ Voici une série de tests :
 
  * S'il est correct, [vérifiez sur votre compte](https://assistant.kodono.info/freebox/) s'il y a une section "**Messages d'erreur**" qui est visible et qui expliquerait les problèmes que vous avez.
 
+ * Vérifiez que le problème n'est pas dû à IFTTT / Google en allant sur https://ifttt.com/activity
+   ![Capture](https://user-images.githubusercontent.com/946315/54748009-b72d7080-4bd0-11e9-963e-b3d19873dabe.PNG)
+
  * Sinon, essayez une commande personnalisée : sur [votre profil](https://assistant.kodono.info/freebox/), allez à la section "**Créer mes propres actions**" puis choisissez une action, cliquez sur **Ajouter** puis sur le bouton **Tester**.
 
  * Enfin, la dernière chose à faire est de tester localement si votre Freebox réagit aux commandes. Pour cela : 
