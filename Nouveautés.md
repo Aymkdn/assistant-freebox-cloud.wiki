@@ -1,5 +1,15 @@
 # Nouveautés
 
+**21 mars 2019**
+  
+  - Ajout de la chaine `Comédie` (canal 80)
+  - Ajout de la chaine `Science et Vie` (canal 207)
+  - Ajout de la chaine `J-One` (canal 88)
+  - Ajout d'alias de chaines `Antenne 2` (pour France 2), `FR3` (pour France 3)
+  - Renumérotation de toutes les chaines Canal basée sur https://alloforfait.fr/tv/canal
+  - Correction d'un bug sur les commandes personnalisées (le temps d'attente était toujours le même)
+  - Nouvelle possibilité de réordonner les commandes personnalisées
+
 **19 mars 2019**
 
   - Ajout de l'alias de chaine `NT1` (qui zappe sur `TFX`)
