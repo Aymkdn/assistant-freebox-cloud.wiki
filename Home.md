@@ -68,7 +68,7 @@ Dans certains cas (application du Freestore non disponible ou qui ne fonctionne 
 6. Dans **IP Source**, mettre **37.187.125.171**
 7. Dans **Port de Début** et **Port de Fin**, mettre la même valeur (un nombre, au choix, compris entre 1200 et 65 000, et l'interface devrait indiquer si le nombre entré n'est pas possible)
 8. Dans **Port de destination**, mettre **80**
-9. Dans **Commentaires**, mettre "**Utiliser pour contrôler la Freebox avec un Assistant**"
+9. Dans **Commentaires**, mettre "**Utilisé pour contrôler la Freebox avec un Assistant**"
 10. Cliquer sur **Sauvegarder**
 
 ![Capture](https://user-images.githubusercontent.com/946315/54638629-c951c680-4a8b-11e9-8aaf-9bfdd2e00cb3.PNG)
