@@ -15,8 +15,10 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 
 ## 1. La chaine XYZ n'est pas reconnue... Que faire ?
 
-Il y a actuellement 106 chaines dans la base de données. J'ai délibérément importé que les plus "fréquentes", laissant les chaines un peu plus exotiques de côté.  
+Il y a plus de 150 chaines dans la base de données. J'ai délibérément importé que les plus "fréquentes", laissant les chaines un peu plus exotiques de côté. J'en rajoute régulièrement selon ce que je vois dans les logs.
 Si une chaine semble manquante et que vous souhaitez qu'elle soit supportée, il suffit de [m'en informer en cliquant ici](https://github.com/Aymkdn/assistant-freebox-cloud/issues/new).
+
+Si jamais votre assistant ne comprend pas quand vous dites `zappe sur ...` (et donc qu'il répond autre chose que `je zappe sur`), alors il est possible qu'il comprenne `zap` au lieu de `zappe`. Ouvrir Google Assistant sur le téléphone et dire la phrase souhaitée. Si votre phrase est reconnue avec `zap` au lieu de `zappe` alors vous devez modifier votre applet IFTTT qui permet de zapper afin d'ajouter la prise en compte de la commande `zap` en plus de `zappe`.
 
 ## 2. Puis-je utiliser le système avec plusieurs Freebox Player ?
 
