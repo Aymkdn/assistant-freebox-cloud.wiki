@@ -5,7 +5,9 @@
   - `blue` : envoie la commande `blue` (touche bleue de la télécommande)
   - `green` : envoie la commande `green` (touche verte de la télécommande)
   - `up` : envoie la commande `up` (flèche haut)
+  - `upLong`: envoie la commande `up` avec un appui long
   - `down` : envoie la commande `down` (flèche bas)
+  - `downLong`: envoie la commande `down` avec un appui long
   - `left` : envoie la commande `left` (flèche gauche)
   - `right` : envoie la commande `right` (flèche droite)
   - `OK` : envoie la commande `OK`
