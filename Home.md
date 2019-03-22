@@ -23,12 +23,14 @@ Si jamais votre assistant ne comprend pas quand vous dites `zappe sur ...` (et d
 ## 2. Puis-je utiliser le système avec plusieurs Freebox Player ?
 
 Oui, mais vous allez devoir faire quelques manipulations : 
-* Il faut créer un compte pour chaque Freeplayer sur https://assistant.kodono.info/freebox/
+* Il faut créer un compte pour chaque player sur https://assistant.kodono.info/freebox/
 * Un seule compte IFTTT peut être utilisé
 * Vous allez devoir doubler chaque applet, en en faisant une pour chaque player. Quelques exemples (en supposant qu'une box se trouve "dans le salon" et l'autre "dans la chambre") : 
   * Au lieu d'une seule applet `allume la Freebox`, vous devez créer une applet `allume la Freebox du salon` et une `allume la Freebox de la chambre` (il faudra bien utiliser l'URL unique qui est associée à chaque player/compte)
   * Au lieu d'une seule applet `augmente le son de la Freebox`, vous devez créer une applet `augmente le son du salon`, et une applet `augmente le son de la chambre`
   * Et la même chose pour chaque commande...
+
+Ensuite, l'application du Freestore ne peut servir que pour la configuration d'une seule Freebox. Pour la seconde, il faudra la [configurer manuellement en suivant ces instructions](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-).
 
 ## 3. J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal
 
