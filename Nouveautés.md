@@ -4,6 +4,12 @@
 
   - Ajout de `Nickelodeon +1` (canal 156)
   - Ajout de `Télétoon +1` (canal 151)
+  - Ajout de `Sky News` (canal 350)
+  - Ajout de `Canal Algérie` (canal 481)
+  - Ajout de `Echorouk TV`(canal 556)
+  - Ajout de l'alias de chaine `La Première` (pour TF1)
+  - Ajout de l'alias de chaine `Tiji et Compagnie` (pour TiJi)
+  - Ajout de l'alias de chaine `Arte France` (pour `Arte`)
   - Ajout des commandes `upLong` et `downLong` (pour des appuis longs sur `up` et `down`)
 
 **21 mars 2019**
@@ -11,7 +17,7 @@
   - Ajout de la chaine `Comédie` (canal 80)
   - Ajout de la chaine `Science et Vie` (canal 207)
   - Ajout de la chaine `J-One` (canal 88)
-  - Ajout d'alias de chaines `Antenne 2` (pour France 2), `FR3` (pour France 3)
+  - Ajout d'alias de chaine `Antenne 2` (pour France 2), `FR3` (pour France 3)
   - Renumérotation de toutes les chaines Canal basée sur https://alloforfait.fr/tv/canal
   - Correction d'un bug sur les commandes personnalisées (le temps d'attente était toujours le même)
   - Nouvelle possibilité de réordonner les commandes personnalisées
