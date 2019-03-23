@@ -1,5 +1,11 @@
 # Nouveautés
 
+**23 mars 2019**
+
+  - Ajout de `Nickelodeon +1` (canal 156)
+  - Ajout de `Télétoon +1` (canal 151)
+  - Ajout des commandes `upLong` et `downLong` (pour des appuis longs sur `up` et `down`)
+
 **21 mars 2019**
   
   - Ajout de la chaine `Comédie` (canal 80)
