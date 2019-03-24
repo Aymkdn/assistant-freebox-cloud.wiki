@@ -12,7 +12,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 6. [Je peux éteindre mais pas allumer la Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#6-je-peux-%C3%A9teindre-mais-pas-allumer-ma-freebox)
 7. [Comment configurer moi-même ma Freebox ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-)
 8. [L'assistant me répond mais rien ne se passe](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#8-lassistant-me-r%C3%A9pond-mais-rien-ne-se-passe)
-9. L'application du Freestore ne fonctionne pas et me dit « Pas de token »
+9. [L'application du Freestore ne fonctionne pas et me dit « Pas de token »](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#9-lapplication-du-freestore-ne-fonctionne-pas-et-me-dit--pas-de-token-)
 
 ## 1. La chaine XYZ n'est pas reconnue... Que faire ?
 
@@ -107,4 +107,4 @@ Voici une série de tests :
 
 J'ai besoin de ton aide pour comprendre d'où vient cette erreur ! Tu veux bien m'aider ? Alors lis ça : https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Pas-de-token
 
-Sinon, tu dois configurer manuellement ta Freebox : 
+Sinon, tu dois configurer manuellement ta Freebox : https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-
