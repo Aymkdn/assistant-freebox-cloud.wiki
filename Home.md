@@ -78,7 +78,7 @@ Dans certains cas (application du Freestore non disponible ou qui ne fonctionne 
 
 ![Capture](https://user-images.githubusercontent.com/946315/54638629-c951c680-4a8b-11e9-8aaf-9bfdd2e00cb3.PNG)
 
-Une fois fait, il faut me contacter par email (assistant@kodono.info) en m'indiquant votre adresse IPv4 publique (que vous pouvez trouver sur https://www.whatismyip.com/fr/) et le port choisi à l'étape 7, afin que je puisse compléter votre profil.
+Une fois fait, il faut me contacter par email (assistant@kodono.info) en m'indiquant votre **adresse IPv4 publique** (que vous pouvez trouver sur https://www.whatismyip.com/fr/), le **port choisi** à l'étape 7 et **l'email utilisé à l'inscription**, afin que je puisse compléter votre profil.
 
 ## 8. L'assistant me répond mais rien ne se passe
 
