@@ -94,9 +94,9 @@ Voici une série de tests :
      1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local et se connecter (afin d'accéder à l'interface Web de la Freebox)  
      2. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
      3. Aller dans **Gestion des ports**
-     4. Repérer la section qui induque les informations ci-dessous : 
+     4. Repérer la section qui indique les informations ci-dessous : 
       ![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)
-     5. Vérifier que la redirection est bien faite en direction de votre Freebox Player, sinon éditer l'entrée et choisir le Freebox Player dans la liste déroulante 
+     5. Vérifier que la redirection est bien faite en direction de votre **Freebox Player**, sinon éditer l'entrée et choisir le Freebox Player dans la liste déroulante 
 
  * Sinon, essayez une commande personnalisée : sur [votre profil](https://assistant.kodono.info/freebox/), allez à la section "**Créer mes propres actions**" puis choisissez une action, cliquez sur **Ajouter** puis sur le bouton **Tester**.
 
