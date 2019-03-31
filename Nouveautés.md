@@ -1,5 +1,10 @@
 # Nouveautés
 
+**31 mars 2019** 
+
+  - Ajout des commandes `rightLong` et `leftLong`
+  - Ajout de la commande `disques` pour aller dans "Mes Disques"
+
 **23 mars 2019**
 
   - Ajout de `Nickelodeon +1` (canal 156)
