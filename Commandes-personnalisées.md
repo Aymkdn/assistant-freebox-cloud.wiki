@@ -9,7 +9,9 @@
   - `down` : envoie la commande `down` (flèche bas)
   - `downLong`: envoie la commande `down` avec un appui long
   - `left` : envoie la commande `left` (flèche gauche)
+  - `leftLong` : envoie la commande `left` avec un appui long
   - `right` : envoie la commande `right` (flèche droite)
+  - `rightLong` : envoie la commande `right` avec un appui long
   - `OK` : envoie la commande `OK`
   - `mute` : envoie la commande `mute` (sourdine)
   - `play` : envoie la commande `play`
@@ -23,9 +25,13 @@
   - `home` : envoie la séquence `home`, `wait2000`, `red`
   - `back` : envoie la commande `red`
   - `pause` : envoie la commande `play`
-  - `videos` : envoie la séquence `home`, `wait2000`, `red`, `right`, `ok`
+  - `videos` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `ok`
+  - `musiques` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `right`, `ok`
+  - `photos` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `left`, `ok`
+  - `disques` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `rightLong`, `ok`
+  - `replay` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `up`, `ok`
+  - `enregistrements` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `up`, `ok`
   - `direct` : envoie la séquence `green`, `ok`
-  - `enregistrements` : envoie la séquence `home`, `wait2000`, `red`, `up`, `ok`
   - `soundDown` : envoie la commande `vol_dec`
   - `soundUp` : envoie la commande `vol_inc`
   - `soundLongDown` : baisse le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_dec` en simulant un appui long)
