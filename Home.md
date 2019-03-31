@@ -64,6 +64,8 @@ Pour que l'allumage de la Freebox fonctionne, il faut modifier la gestion de l'�
 
 ## 7. Comment configurer moi-même ma Freebox ?
 
+**Attention**, ne pas faire cette opération si l'application du Freestore a été lancée et a fonctionné !
+
 Dans certains cas (application du Freestore non disponible ou qui ne fonctionne pas, ou configuration particulière), il est nécessaire de manuellement configurer sa Freebox. Pour ce faire : 
 1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local et se connecter (afin d'accéder à l'interface Web de la Freebox)  
 2. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
