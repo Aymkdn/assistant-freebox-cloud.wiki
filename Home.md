@@ -85,13 +85,18 @@ Une fois fait, il faut me contacter par email (assistant@kodono.info) en m'indiq
 ## 8. L'assistant me répond mais rien ne se passe
 
 Voici une série de tests : 
+### Vérification du code télécommande
+
  * Vérifiez que le **code télécommande est correct** (cela arrive très souvent que les gens se trompent). Si vous vous êtes trompé, vous pouvez le modifier sur [votre profil](https://assistant.kodono.info/freebox/).
 
- * S'il est correct, [vérifiez sur votre compte](https://assistant.kodono.info/freebox/) s'il y a une section "**Messages d'erreur**" qui est visible et qui expliquerait les problèmes que vous avez.
+### Vérification des erreurs
+ * Se rendre sur https://assistant.kodono.info/freebox/ et voir s'il y a une section "**Messages d'erreur**" qui est visible et qui expliquerait les problèmes que vous avez.
 
+### Vérification de IFTTT
  * Vérifiez que le problème n'est pas dû à IFTTT / Google en allant sur https://ifttt.com/activity
    ![Capture](https://user-images.githubusercontent.com/946315/54748009-b72d7080-4bd0-11e9-963e-b3d19873dabe.PNG)
 
+### Vérification de l'adresse IP du Freebox Player
  * il se peut que votre box ait changé d'adresse : 
      1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local et se connecter (afin d'accéder à l'interface Web de la Freebox)  
      2. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
@@ -119,8 +124,10 @@ Voici une série de tests :
            ![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)  
        - Vérifier que la redirection est bien faite en direction de votre **Freebox Player**, sinon éditer l'entrée et choisir le Freebox Player dans la liste déroulante   
 
+### Test d'une commande personnalisée
  * Sinon, essayez une commande personnalisée : sur [votre profil](https://assistant.kodono.info/freebox/), allez à la section "**Créer mes propres actions**" puis choisissez une action, cliquez sur **Ajouter** puis sur le bouton **Tester**.
 
+### Test en local
  * Enfin, la dernière chose à faire est de tester localement si votre Freebox réagit aux commandes. Pour cela : 
     1. Se rendre sur http://mafreebox.freebox.fr/ (depuis votre réseau local) puis se connecter à l'interface Web de votre Freebox
     2. Se rendre dans **Périphériques Réseau**
@@ -130,6 +137,7 @@ Voici une série de tests :
     5. Dans votre navigateur Web, entrer l'URL suivante : http://192.168.0.33/pub/remote_control?key=power&code=12345678 **en remplaçant** l'IP 192.168.0.33 par **celle trouvée à l'étape 4**, et en remplaçant le code 12345678 par **votre code télécommande**
     6. Votre Freebox devrait s'allumer/s'éteindre
 
+### Me contacter
 * Après tous ces tests, [contactez moi](https://github.com/Aymkdn/assistant-freebox-cloud/issues/new) pour m'indiquer le résultat.
 
 ## 9. L'application du Freestore ne fonctionne pas et me dit « Pas de token »
