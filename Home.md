@@ -131,17 +131,19 @@ Se rendre sur https://assistant.kodono.info/freebox/ et sur https://www.whatismy
 
 S'il y a une différence, il est possible que vous n'ayez pas d'adresse IP fixe. Il faut donc faire deux choses : 
 1. Se connecter à son espace abonnée Free : https://subscribe.free.fr/login/ — à la rubrique **Ma Freebox**, cliquer sur le lien **Disposez d'une adresse IP Fixe** (un délai de 72h est nécessaire);
-2. Une fois l'adresse IP fixe établie, merci de me prévenir sur assistant@kodono.info avec votre nouvelle IP afin que je mette à jour la base   
+2. Une fois l'adresse IP fixe établie, merci de me prévenir sur assistant@kodono.info (en me précisant l'email utilisé pour vous enregistrer ainsi que votre nouvelle adresse IP).
 
 ### Vérification du port de redirection
 
-     1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local et se connecter (afin d'accéder à l'interface Web de la Freebox)  
-     2. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
-     3. Aller dans **Gestion des ports**
-     4. Repérer la section qui indique les informations ci-dessous : 
-      ![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)
-     5. Vérifier que le port (indiqué par **WAN**) est le même que celui indiqué sur [votre profil](https://assistant.kodono.info/freebox/)
-      ![Capture](https://user-images.githubusercontent.com/946315/55328702-42d6b500-548d-11e9-9bf6-506855f4cf73.PNG)
+1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local et se connecter (afin d'accéder à l'interface Web de la Freebox)  
+2. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
+3. Aller dans **Gestion des ports**
+4. Repérer la section qui indique les informations ci-dessous : 
+   ![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)
+5. Vérifier que le port (indiqué par **WAN**) est le même que celui indiqué sur [votre profil](https://assistant.kodono.info/freebox/)
+   ![Capture](https://user-images.githubusercontent.com/946315/55328702-42d6b500-548d-11e9-9bf6-506855f4cf73.PNG)
+
+S'il y a une différence vous pouvez soit relancer l'application "Assistant Cloud" depuis le Freestore, soit me contacter sur assistant@kodono.info (en me précisant l'email utilisé pour vous enregistrer ainsi que le port à utiliser).
 
 ### Test d'une commande personnalisée
  * Sinon, essayez une commande personnalisée : sur [votre profil](https://assistant.kodono.info/freebox/), allez à la section "**Créer mes propres actions**" puis choisissez une action, cliquez sur **Ajouter** puis sur le bouton **Tester**.
