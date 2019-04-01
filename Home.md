@@ -122,7 +122,16 @@ Voici une série de tests :
        - Aller dans **Gestion des ports**  
        - Repérer la section qui indique les informations ci-dessous :   
            ![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)  
-       - Vérifier que la redirection est bien faite en direction de votre **Freebox Player**, sinon éditer l'entrée et choisir le Freebox Player dans la liste déroulante   
+       - Vérifier que la redirection est bien faite en direction de votre **Freebox Player**, sinon éditer l'entrée et choisir le Freebox Player dans la liste déroulante
+
+### Vérifier que votre adresse IP est correcte
+
+Se rendre sur https://assistant.kodono.info/freebox/ et sur https://www.whatismyip.com/fr/ afin de vérifier que l'adresse IPv4 est la même : 
+![Capture](https://user-images.githubusercontent.com/946315/55327839-49642d00-548b-11e9-95ee-2de2d6f80f5b.PNG)
+
+S'il y a une différence, il est possible que vous n'ayez pas d'adresse IP fixe. Il faut donc faire deux choses : 
+1. Se connecter à son espace abonnée Free : https://subscribe.free.fr/login/ — à la rubrique **Ma Freebox**, cliquer sur le lien **Disposez d'une adresse IP Fixe** (un délai de 72h est nécessaire);
+2. Une fois l'adresse IP fixe établie, merci de me prévenir sur assistant@kodono.info avec votre nouvelle IP afin que je mette à jour la base   
 
 ### Test d'une commande personnalisée
  * Sinon, essayez une commande personnalisée : sur [votre profil](https://assistant.kodono.info/freebox/), allez à la section "**Créer mes propres actions**" puis choisissez une action, cliquez sur **Ajouter** puis sur le bouton **Tester**.
