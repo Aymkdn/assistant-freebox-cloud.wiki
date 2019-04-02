@@ -22,7 +22,7 @@
   - `off` : envoie la commande `power`
   - `tv` : envoie la séquence `home`, `wait2000`, `red`, `ok`, `wait4000`
   - `unmute` : envoie `mute`
-  - `home` : envoie la séquence `home`, `wait2000`, `red`
+  - `home` : envoie la séquence `home`, `wait4000`, `home`
   - `back` : envoie la commande `red`
   - `pause` : envoie la commande `play`
   - `videos` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `ok`
