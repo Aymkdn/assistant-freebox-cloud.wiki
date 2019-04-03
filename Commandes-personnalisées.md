@@ -12,7 +12,8 @@
   - `leftLong` : envoie la commande `left` avec un appui long
   - `right` : envoie la commande `right` (flèche droite)
   - `rightLong` : envoie la commande `right` avec un appui long
-  - `OK` : envoie la commande `OK`
+  - `ok` : envoie la commande `OK`
+  - `free` : envoie la commande `home` (touche "free" de la télécommande)
   - `mute` : envoie la commande `mute` (sourdine)
   - `play` : envoie la commande `play`
   - `fwd` : envoie la commande `fwd` (avance rapide)
