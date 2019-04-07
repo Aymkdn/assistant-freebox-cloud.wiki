@@ -71,7 +71,7 @@ Dans certains cas (application du Freestore non disponible ou qui ne fonctionne 
 2. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
 3. Aller dans **Gestion des ports**
 4. Cliquer sur **Ajouter une redirection**
-5. Dans **IP Destination**, choisir le **Freebox Player**
+5. Dans **IP Destination**, choisir le **Freebox Player** (en cliquant sur la flèche pour afficher les options déroulantes)
 6. Dans **IP Source**, mettre **37.187.125.171**
 7. Dans **Port de Début** et **Port de Fin**, mettre la même valeur (un nombre, au choix, compris entre 1200 et 65 000, et l'interface devrait indiquer si le nombre entré n'est pas possible)
 8. Dans **Port de destination**, mettre **80**
