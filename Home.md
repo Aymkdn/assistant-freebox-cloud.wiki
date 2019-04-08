@@ -105,7 +105,9 @@ Voici une série de tests :
       ![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)
      5. Vérifier que la redirection est bien faite en direction de votre **Freebox Player**, sinon éditer l'entrée et choisir le Freebox Player dans la liste déroulante 
 
-    Si la Freebox n'était pas sélectionnée, il faut s'assurer qu'elle ne va pas encore changer d'adresse plus tard. Pour cela il faut : 
+     ##### Mettre un bail statique au Player
+
+     Si la Freebox n'était pas sélectionnée, ou si vous êtes obligé de relancer l'application du Freestore après chaque redémarrage, alors il faut s'assurer que le Freebox Player à un bail statique : 
      1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local et se connecter (afin d'accéder à l'interface Web de la Freebox)  
      2. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
      3. Aller dans **DHCP**
@@ -116,7 +118,7 @@ Voici une série de tests :
      7. Cliquer sur **Ajouter un bail DHCP statique**
      8. Dans **Adresse MAC**, sélectionner le Freebox Player (en s'assurant que l'adresse MAC correspond à celle repérée dans l'onglet **Baux Actifs**)    
         ![Capture](https://user-images.githubusercontent.com/946315/55287639-f10a2e00-53ab-11e9-8aba-eb7bbfa2d419.PNG)
-     9. Cliquer sur **Sauvegarder** puis redémarrer le Freebox Player
+     9. Cliquer sur **Sauvegarder** puis **redémarrer le Freebox Player**
      10. Finalement, refaire les étapes du paragraphe précédent, c'est-à-dire :  
        - Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**  
        - Aller dans **Gestion des ports**  
