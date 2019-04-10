@@ -85,6 +85,10 @@ Une fois fait, il faut me contacter par email (assistant@kodono.info) en m'indiq
 ## 8. L'assistant me répond mais rien ne se passe
 
 Voici une série de tests : 
+### Relancer l'application du Freestore
+
+ * Relancez l'application **Assistant Cloud** sur le Freestore depuis le Freebox Player et vérifiez si cela refonctionne. Si vous êtes obligé de faire ça à chaque redémarrage de la Freebox, alors [mettre un bail statique au Player](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#mettre-un-bail-statique-au-player).
+
 ### Vérification du code télécommande
 
  * Vérifiez que le **code télécommande est correct** (cela arrive très souvent que les gens se trompent). Si vous vous êtes trompé, vous pouvez le modifier sur [votre profil](https://assistant.kodono.info/freebox/).
