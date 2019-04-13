@@ -13,7 +13,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 7. [Comment configurer moi-même ma Freebox ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-)
 8. [L'assistant me répond mais rien ne se passe](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#8-lassistant-me-r%C3%A9pond-mais-rien-ne-se-passe)
 9. [L'application du Freestore ne fonctionne pas et me dit « Pas de token »](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#9-lapplication-du-freestore-ne-fonctionne-pas-et-me-dit--pas-de-token-)
-10. Avis de confidentialité
+10. [Avis de confidentialité](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#10-avis-de-confidentialit%C3%A9)
 
 ## 1. La chaine XYZ n'est pas reconnue... Que faire ?
 
