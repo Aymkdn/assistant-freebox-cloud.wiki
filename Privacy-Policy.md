@@ -38,3 +38,17 @@ Aucun autre cookie n'est stocké.
 ## Vos informations sont-elles partagées ?
 
 Les informations ainsi collectées ne sont transmises à aucun tiers et restent strictement confidentielles.
+
+## Dans quelle mesure les informations me concernant sont-elles sécurisées ?
+
+Tout est mis en œuvre pour protéger le serveur et sa base de données contre les risques de perte, d'accès non autorisé, de destruction, d'utilisation abusive, de modification, de divulgation inopinée ou inappropriée de données.
+
+Ces informations ne sont accessibles que par une seule personne.
+
+## À quelles informations puis-je accéder?
+
+Les informations utiles au bon fonctionnement du service (email, code télécommande, adresse IP et port) sont visibles sur votre profil.
+
+Les erreurs rencontrées apparaissent également sur votre profil.
+
+En cas de questions, vous pouvez contacter assistant@kodono.info
