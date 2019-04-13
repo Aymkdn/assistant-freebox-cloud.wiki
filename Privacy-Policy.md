@@ -1,0 +1,40 @@
+# Avis de confidentialité
+
+## Quelles informations personnelles sur les utilisateurs sont collectées ?
+
+Lors de l'inscription sur le site https://assistant.kodono.info/freebox/, et suite à la configuration de la Freebox, les informations suivantes sont collectées : 
+  * **Adresse email**
+    - L'email permet de vous identifier sur le site sans avoir à utiliser un mot de passe
+    - L'email est votre identifiant sur le site
+    - L'email me permet de vous contacter en cas de besoin (comme lors d'annonces importantes)
+* **Code télécommande de la Freebox**
+    - Ce code est une clé permettant de piloter la Freebox, sans ça le service ne peut pas fonctionner
+* **Adresse IP**
+    - Votre IP est utilisée pour que le service sache où il doit rediriger les commandes
+* **Port**
+    - Une *entrée* est ouverte sur votre Freebox Serveur qui permet à Assistant Cloud de pouvoir accéder jusqu'à votre Freebox Player
+
+Toutes ces informations sont nécessaires au bon fonctionnement du service.
+
+## Quelles autres informations sont collectées ?
+
+Lorsque le service est utilisé, les commandes envoyées vers la Freebox sont collectées, par exemple : 
+  * si vous demandez de zapper sur une chaine
+  * si vous demandez d'allumer la box
+  * et toutes les autres commandes associées
+
+Cette collecte est nécessaire pour plusieurs raisons : 
+  * permettre d'aider efficacement les utilisateurs qui ont des problèmes
+  * limiter le nombre d'appels par minute pour des raisons de sécurité et de performance
+  * détecter les abus que certaines personnes tenteraient sur le serveur
+  * détecter les commandes incorrectes afin d'améliorer le service
+
+## Qu'en est-il des cookies ?
+
+Un cookie est utilisé afin de conserver votre session lorsque vous vous connectez sur le site https://assistant.kodono.info/freebox/.
+
+Aucun autre cookie n'est stocké.
+
+## Vos informations sont-elles partagées ?
+
+Les informations ainsi collectées ne sont transmises à aucun tiers et restent strictement confidentielles.
