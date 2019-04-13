@@ -13,6 +13,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 7. [Comment configurer moi-même ma Freebox ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-)
 8. [L'assistant me répond mais rien ne se passe](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#8-lassistant-me-r%C3%A9pond-mais-rien-ne-se-passe)
 9. [L'application du Freestore ne fonctionne pas et me dit « Pas de token »](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#9-lapplication-du-freestore-ne-fonctionne-pas-et-me-dit--pas-de-token-)
+10. Avis de confidentialité
 
 ## 1. La chaine XYZ n'est pas reconnue... Que faire ?
 
@@ -172,3 +173,7 @@ S'il y a une différence vous pouvez soit relancer l'application "Assistant Clou
 J'ai besoin de ton aide pour comprendre d'où vient cette erreur ! Tu veux bien m'aider ? Alors lis ça : https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Pas-de-token
 
 Sinon, tu dois configurer manuellement ta Freebox : https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-
+
+## 10. Avis de confidentialité
+
+L'avis de confidentialité (*Privacy Policy*) est disponible à cette adresse : https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Privacy-Policy
