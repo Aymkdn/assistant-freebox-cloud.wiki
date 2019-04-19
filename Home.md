@@ -11,7 +11,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 5. [Mon Google Home ne comprend aucune des commandes !](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#5-mon-google-home-ne-r%C3%A9pond-%C3%A0-aucune-commande-)
 6. [Je peux éteindre mais pas allumer la Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#6-je-peux-%C3%A9teindre-mais-pas-allumer-ma-freebox)
 7. [Comment configurer moi-même ma Freebox ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-)
-8. [L'assistant me répond mais rien ne se passe](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#8-lassistant-me-r%C3%A9pond-mais-rien-ne-se-passe)
+8. [L'assistant me répond mais rien ne se passe](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#8-lassistant-me-r%C3%A9pond-mais-rien-ne-se-passe) 👍 
 9. [L'application du Freestore ne fonctionne pas et me dit « Pas de token »](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#9-lapplication-du-freestore-ne-fonctionne-pas-et-me-dit--pas-de-token-)
 10. [Avis de confidentialité](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#10-avis-de-confidentialit%C3%A9)
 
@@ -96,6 +96,13 @@ Voici une série de tests :
 
 ### Vérification des erreurs
  * Se rendre sur https://assistant.kodono.info/freebox/ et voir s'il y a une section "**Messages d'erreur**" qui est visible et qui expliquerait les problèmes que vous avez.
+
+### Vérification de l'URL Webhook
+  * Aller dans l'une des applets IFTTT que vous avez créées (https://ifttt.com/my_applets) puis l'éditer afin de voir l'URL utilisée dans la partie *Webhook*.
+
+    Si l'URL contient "/fbx/**OyM_**/", alors elle est incorrecte : il faut retourner sur https://assistant.kodono.info/freebox/ dans la section **Commandes Vocales** et cliquer sur **Cliquer ici pour afficher la suite...**, puis vérifier l'URL fournie pour chaque commande.
+
+    En effet, l'URL devrait plutôt ressembler à `https://assistant-api.kodono.info/fbx/Mac8IyVlODY6MWQ2MjI4MzU_/?c=on` (donc au lieu de "/fbx/**OyM_**/" on doit avoir une chaine plus longue ressemblant à "/fbx/**Mac8IyVlODY6MWQ2MjI4MzU_**/" ... cette chaine de caractères est unique pour chaque utilisateur).
 
 ### Vérification de IFTTT
  * Vérifiez que le problème n'est pas dû à IFTTT / Google en allant sur https://ifttt.com/activity
