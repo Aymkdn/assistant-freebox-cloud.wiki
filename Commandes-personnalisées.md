@@ -36,7 +36,7 @@
   - `soundDown` : envoie la commande `vol_dec`
   - `soundUp` : envoie la commande `vol_inc`
   - `soundLongDown` : baisse le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_dec` en simulant un appui long)
-  - `soundLongU`p : augmente le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_inc` en simulant un appui long)
+  - `soundLongUp` : augmente le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_inc` en simulant un appui long)
   - `programUp` : envoie la commande `prgm_inc`
   - `programDown` : envoie la commande `prgm_dec`
   - `zappe sur ABC` ou `zappe sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 (exemple : `freebox_zappe sur la 1` ou `freebox_zappe sur TF1`)
