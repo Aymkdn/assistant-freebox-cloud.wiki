@@ -1,5 +1,9 @@
 # Nouveautés
 
+**22 juillet 2019**
+
+  - Renumérotation de chaines CANAL (https://www.universfreebox.com/article/50990/Nouvelle-numerotation-dans-l-univers-Canal)
+
 **31 mars 2019** 
 
   - Ajout des commandes `rightLong` et `leftLong`
