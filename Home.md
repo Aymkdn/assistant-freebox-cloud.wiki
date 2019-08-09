@@ -54,6 +54,8 @@ Les dernières modifications sont listées sur cette page : https://github.com/A
 
 Il faut s'assurer que le **même compte Google** est utilisé sur le Google Home et sur IFTTT, sinon les commandes vocales ne seront pas reconnues.
 
+Pour cela, se rendre sur https://ifttt.com/google_assistant/settings et vérifie l'email indiqué. Si l'email semble correct, alors essayer de cliquer sur "Remove Google Assistant" sur cette même page et de réassocier le compte IFTTT avec votre compte Google.
+
 ## 6. Je peux éteindre mais pas allumer ma Freebox
 
 Pour que l'allumage de la Freebox fonctionne, il faut modifier la gestion de l'énergie : 
