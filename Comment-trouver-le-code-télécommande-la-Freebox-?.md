@@ -2,8 +2,8 @@
 
 (visuels pris sur [https://blanquer.org/freebox/](https://blanquer.org/freebox/))
 
-1. Freebox Révolution
-2. Freebox Delta et One
+1. [Freebox Révolution](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Comment-trouver-le-code-t%C3%A9l%C3%A9commande-la-Freebox-%3F#freebox-r%C3%A9volution)
+2. [Freebox Delta et One](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Comment-trouver-le-code-t%C3%A9l%C3%A9commande-la-Freebox-%3F#freebox-delta-et-one)
 
 ## Freebox Révolution
 
