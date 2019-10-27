@@ -7,7 +7,7 @@
 
 ## Freebox Révolution
 
-Voici les étapes à suivre : 
+Voici les étapes à suivre pour trouver le code télécommande de la Freebox Révolution : 
 1. Appuyer sur la **touche "Free"** de votre télécommande,
 2. Aller dans le **menu "Réglages"**
 3. Descendre jusqu'à **"Système"**   
@@ -19,7 +19,7 @@ Voici les étapes à suivre :
 
 ## Freebox Delta et One
 
-Voici les étapes à suivre : 
+Voici les étapes à suivre pour trouver le code télécommande de la Freebox Delta et Freebox One : 
 1. Appuyer sur la **touche "Free"** de votre télécommande,
 2. Aller dans le **menu "Réglages"**
 3. Puis dans **"Système"**   
