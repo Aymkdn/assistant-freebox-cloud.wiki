@@ -11,8 +11,10 @@ Dans certains cas, il est nécessaire de manuellement configurer sa Freebox. Pou
 ![Capture d'écran de l'interface de Freebox OS avec la partie Ajouter une redirection en surbrillance](https://user-images.githubusercontent.com/946315/67637709-82f3fe00-f8dd-11e9-9fdb-85839591eec2.JPG)
 5. Dans **IP Destination**, choisir le **Freebox Player** (en cliquant sur la flèche pour afficher les options déroulantes)
 6. Dans **IP Source**, mettre **37.187.125.171**
-7. Dans **Port de Début** et **Port de Fin**, mettre la même valeur (un nombre, au choix, compris entre 1200 et 65 000, et l'interface devrait indiquer si le nombre entré n'est pas possible)
+7. Dans **Port de Début** et **Port de Fin**, mettre la même valeur (un nombre, au choix, compris entre 1200 et 65 000, et l'interface devrait indiquer si le nombre entré n'est pas possible).  
+  **ATTENTION** : il faut retenir le numéro du port !
 8. Dans **Port de destination**, mettre **80**
 9. Dans **Commentaires**, mettre "**Utilisé pour contrôler la Freebox avec un Assistant**"  
 ![Capture d'écran de l'interface de Freebox OS avec les champs d'ajout de redirection qui sont remplis](https://user-images.githubusercontent.com/946315/67637737-cf3f3e00-f8dd-11e9-9b66-c4bb5d839246.JPG)
 10. Cliquer sur **Sauvegarder**
+11. Les étapes précédentes doivent être répétées pour chaque Freebox supplémentaire (en modifiant le numéro du port de l'étape 9 à chaque fois)
