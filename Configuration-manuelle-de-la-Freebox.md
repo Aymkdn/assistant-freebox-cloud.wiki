@@ -1,7 +1,5 @@
 # Configuration manuelle de la Freebox
 
-**Attention**, ne pas faire cette opération si l'application du Freestore a été lancée et a fonctionné !
-
 Dans certains cas, il est nécessaire de manuellement configurer sa Freebox. Pour ce faire : 
 1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local **et depuis un ordinateur** (cela ne fonctionne pas depuis un smartphone ou une tablette)
 2. Se connecter (afin d'accéder à l'interface Web de la Freebox) : si le mot de passe n'est pas connu, cliquer sur *"J'ai perdu mon mot de passe"*   
