@@ -60,7 +60,7 @@ Si la Freebox n'était pas sélectionnée, ou si vous êtes obligé de relancer 
     - Aller dans **Gestion des ports**  
     - Repérer la section qui indique les informations ci-dessous :   
        ![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)  
-    - Vérifier que la redirection est bien faite en direction de votre **Freebox Player**, sinon éditer l'entrée et choisir le Freebox Player dans la liste déroulante
+    - Vérifier que la redirection est bien faite en direction de votre **Freebox Player**, sinon éditer l'entrée et choisir le Freebox Player dans la liste déroulante  
 
 ### 5. Vérification de votre adresse IP publique
 
