@@ -6,7 +6,8 @@ Lors de l'inscription sur le site https://assistant.kodono.info/freebox/, et sui
   * **Adresse email**
     - L'email permet de vous identifier sur le site sans avoir à utiliser un mot de passe
     - L'email est votre identifiant sur le site
-    - L'email me permet de vous contacter en cas de besoin (comme lors d'annonces importantes)
+    - L'email permet de vous contacter en cas de besoin (comme lors d'annonces importantes)
+    - L'email **ne** sera **pas** utilisé à des fins commerciales, ni partagé avec qui que ce soit
 * **Code télécommande de la Freebox**
     - Ce code est une clé permettant de piloter la Freebox, sans ça le service ne peut pas fonctionner
 * **Adresse IP**
@@ -48,7 +49,5 @@ Ces informations ne sont accessibles que par une seule personne.
 ## À quelles informations puis-je accéder?
 
 Les informations utiles au bon fonctionnement du service (email, code télécommande, adresse IP et port) sont visibles sur votre profil.
-
-Les erreurs rencontrées apparaissent également sur votre profil.
 
 En cas de questions, vous pouvez contacter assistant@kodono.info
