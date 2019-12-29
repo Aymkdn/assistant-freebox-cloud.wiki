@@ -7,6 +7,6 @@
 4. Cliquer sur **"Activer pour utilisation"**   
    ![Capture d'écran montrant la page de la skill](https://user-images.githubusercontent.com/946315/70394035-29f5aa80-19f1-11ea-96e0-7bc83e7b28cc.JPG)
 5. Il va falloir s'identifier sur le site Assistant Cloud qui s'est ouvert
-6. Une fois correctement identifié, fermer la fenêtre, plus cliquer sur **"Détecter des appareils"**  
+6. Une fois correctement identifié, fermer la fenêtre, puis cliquer sur **"Détecter des appareils"**  
    ![Capture d'écran montrant le bouton sur lequel il faut cliquer](https://user-images.githubusercontent.com/946315/70394056-57daef00-19f1-11ea-8032-ca0bced9db25.JPG)
    
