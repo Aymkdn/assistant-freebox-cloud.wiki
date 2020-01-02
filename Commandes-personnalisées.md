@@ -26,11 +26,12 @@
   - `home` : envoie la séquence `home`, `wait4000`, `home`
   - `back` : envoie la commande `red`
   - `pause` : envoie la commande `play`
-  - `videos` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `ok`
+  - `videos` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `up`, `ok`
   - `musiques` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `right`, `ok`
   - `photos` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `left`, `ok`
   - `disques` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `rightLong`, `ok`
-  - `replay` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `up`, `ok`
+  - `replay` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `ok`
+  - `netflix` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `down`, `down`, `ok`
   - `enregistrements` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `up`, `ok`
   - `direct` : envoie la séquence `green`, `ok`
   - `soundDown` : envoie la commande `vol_dec`
