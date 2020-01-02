@@ -1,5 +1,11 @@
 # Nouveautés
 
+**2 janvier 2020**
+
+  - Modification du chemin d'accès à `replay` pour la Révolution
+  - Modification du chemin d'accès à "Mes Vidéos" (`videos`) pour la Révolution
+  - Ajout du mot-clé `netflix` pour accéder à Netflix depuis la Révolution
+
 **22 juillet 2019**
 
   - Renumérotation de chaines CANAL (https://www.universfreebox.com/article/50990/Nouvelle-numerotation-dans-l-univers-Canal)
