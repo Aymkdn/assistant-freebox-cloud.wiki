@@ -1,17 +1,32 @@
-## Commandes vocales pour Google Home / Assistant
+## Pour Google Home / Assistant
 
-_Les commandes vocales sont définies au moment de la création des applets IFTTT... elles peuvent donc varier si vous les avez modifiées_
+_Les commandes vocales pour Google sont définies au moment de la création des applets IFTTT... elles peuvent donc varier si vous les avez modifiées_
 
-Vous devez prononcer **exactement** la même phrase pour que cela fonctionne. Par exemple, si vous oubliez de préciser "Freebox", la commande ne va pas marcher.
+Vous devez prononcer **exactement** la même phrase pour que Google comprenne. Par exemple, si vous oubliez de préciser "Freebox", la commande ne va pas marcher.
 
-> OK Google, allume la Freebox
-> OK Google, éteins la Freebox
-> OK Google, allume la Freebox et zappe sur …
-> OK Google, zappe sur …
-> OK Google, coupe le son de la Freebox
-> OK Google, remets le son de la Freebox
-> OK Google, baisse le son de la Freebox
-> OK Google, augmente le son de la Freebox
-> OK Google, mets la Freebox sur pause
-> OK Google, remets la Freebox en lecture
-> OK Google, 
+> OK Google, allume la Freebox  
+> OK Google, éteins la Freebox  
+> OK Google, allume la Freebox et zappe sur …  
+> OK Google, zappe sur …  
+> OK Google, coupe le son de la Freebox  
+> OK Google, remets le son de la Freebox  
+> OK Google, baisse le son de la Freebox  
+> OK Google, augmente le son de la Freebox  
+> OK Google, mets la Freebox sur pause  
+> OK Google, remets la Freebox en lecture  
+
+## Pour Alexa
+
+_Pas encore disponible_
+
+Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possibles puisqu'elles seront interprétées par Alexa.
+
+> Alexa, allume la Freebox  
+> Alexa, éteins la Freebox  
+> Alexa, zappe sur … / mets la chaine … (sur la Freebox)  
+> Alexa, coupe le son (de la Freebox)  
+> Alexa, remets le son (de la Freebox)  
+> Alexa, baisse / diminue le son / volume (de la Freebox)  
+> Alexa, monte / augmente le son / volume (de la Freebox)  
+> Alexa, mets sur pause (la Freebox) 
+> Alexa, mets en lecture (la Freebox)
