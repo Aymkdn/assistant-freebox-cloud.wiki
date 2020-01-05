@@ -52,7 +52,7 @@ Pour que l'allumage de la Freebox fonctionne, il faut modifier la gestion de l'�
 
 J'ai besoin de ton aide pour comprendre d'où vient cette erreur ! Tu veux bien m'aider ? Alors lis ça : https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Pas-de-token
 
-Sinon, tu dois configurer manuellement ta Freebox : https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-
+Sinon, tu dois [configurer manuellement ta Freebox](#comment-configurer-moi-même-ma-freebox-).
 
 ## Puis-je utiliser le système avec plusieurs Freebox Player ?
 
