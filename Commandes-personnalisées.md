@@ -41,6 +41,8 @@ Des mots-clés qui permettent des actions spéciales :
 
 - `soundLongDown` : baisse le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_dec` en simulant un appui long)
 - `soundLongUp` : augmente le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_inc` en simulant un appui long)
+- `volumeUp`: augmente le son de 20 points si la Freebox est en mode "normal" pour les options de volume, ou va utiliser un `soundLongUp` si le mode choisi pour la Freebox est "CEC" (Home Cinéma)
+- `volumeDown`: baisse le son de 20 points si la Freebox est en mode "normal" pour les options de volume, ou va utiliser un `soundLongDown` si le mode choisi pour la Freebox est "CEC" (Home Cinéma)
 - `upLong`: simule un appui _long_ sur la touche <kbd>flèche haut</kbd> de la télécommande
 - `downLong`: simule un appui _long_ sur la touche <kbd>flèche bas</kbd> de la télécommande
 - `leftLong` : simule un appui _long_ sur la touche <kbd>flèche gauche</kbd> de la télécommande
