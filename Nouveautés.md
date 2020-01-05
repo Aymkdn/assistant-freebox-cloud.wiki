@@ -1,5 +1,9 @@
 # Nouveautés
 
+**5 janvier 2020**
+
+  - Mise à jour du wiki en vue de l'arrivée de la v2 avec prise en charge d'Alexa
+
 **2 janvier 2020**
 
   - Modification du chemin d'accès à `replay` pour la Révolution
