@@ -1,7 +1,7 @@
-Voici les instructions pour créer une nouvelle commande vocale personnalisée qui sera exécutée par Google.
+Voici les instructions pour créer une nouvelle commande vocale personnalisée qui sera exécutée par Alexa.
 
 Exemple : on va supposer qu'on souhaite lire le dernier enregistrement avec la commande vocale : 
-> « OK Google, lance le dernier enregistrement »
+> « Alexa, lance le dernier enregistrement »
 
 ## Création de l'applet
 
@@ -12,14 +12,14 @@ Pour ce faire, se rendre sur https://ifttt.com/create
 On va d'abord cliquer sur **THIS** : 
 ![Capture d'écran avec "this" cerclé de rouge](https://user-images.githubusercontent.com/946315/71764768-6206e500-2eec-11ea-97d4-73b7ad0f2270.JPG)
 
-Ensuite on cherche le service à utiliser. Ici il s'agit de **Google Assistant** :
-![Capture d'écran avec "Google Assistant" cerclé de rouge](https://user-images.githubusercontent.com/946315/71764789-9aa6be80-2eec-11ea-9383-e1ac78898b2a.JPG)
+Ensuite on cherche le service à utiliser. Ici il s'agit de **Amazon Alexa** :
+![Capture d'écran avec "Amazon Alexa" cerclé de rouge](https://user-images.githubusercontent.com/946315/71783094-146ca400-2fe2-11ea-8cdd-3058d80c58d2.JPG)
 
-Quatre actions sont alors proposées. On va choisir la première, _« Say a simple phrase »_ : 
-![Capture d'écran avec "Say a simple phrase" cerclé de rouge](https://user-images.githubusercontent.com/946315/71764799-c88c0300-2eec-11ea-893d-0acef2f91960.JPG)
+Plusieursactions sont alors proposées. On va choisir la première, _« Say a specific phrase »_ : 
+![Capture d'écran avec "Say a specific phrase" cerclé de rouge](https://user-images.githubusercontent.com/946315/71783107-3c5c0780-2fe2-11ea-9eec-4aba935a01c8.JPG)
 
-On indique ensuite la commande vocale qui va déclencher l'action (ici ça sera _« lance le dernier enregistrement »_), ainsi que la réponse que Google va nous donner, et enfin la langue souhaitée : 
-![Capture d'écran avec les zones importantes marquées en jaune](https://user-images.githubusercontent.com/946315/71764829-3f290080-2eed-11ea-9a05-24b9c16f8940.JPG)
+On indique ensuite la commande vocale qui va déclencher l'action (ici ça sera _« lance le dernier enregistrement »_) : 
+![Capture d'écran avec le texte marqué en jaune](https://user-images.githubusercontent.com/946315/71783118-6b727900-2fe2-11ea-9e1d-467d3f5b1ac6.JPG)
 
 Enfin on clique sur **Create Trigger**.
 
@@ -36,7 +36,7 @@ https://assistant-api.kodono.info/fbx/OTI4OTsjwYTjZIxNDNjMw__/?c=enregistrements
 ## Configuration de l'action
 
 Retour sur IFTTT en cliquant sur **THAT** :
-![Capture d'écran avec "That" cerclé de rouge](https://user-images.githubusercontent.com/946315/71764919-88c61b00-2eee-11ea-94cb-0d2de00e42b8.JPG)
+![Capture d'écran avec "That" cerclé de rouge](https://user-images.githubusercontent.com/946315/71783130-8cd36500-2fe2-11ea-87aa-812b41939290.JPG)
 
 On va utiliser le service qui se nomme **Webhook** :
 ![Capture d'écran avec "Webhooks" cerclé de rouge](https://user-images.githubusercontent.com/946315/71764954-bc08aa00-2eee-11ea-93d8-b401daf647e7.JPG)
@@ -50,8 +50,6 @@ Dans l'écran suivant, il suffit de **renseigner l'URL** générée à l'étape 
 ## Dernière étape
 
 Il suffit de cliquer sur **Finish** :   
-![Capture d'écran avec "Finish" cerclé de rouge](https://user-images.githubusercontent.com/946315/71765009-52d56680-2eef-11ea-830e-66c879b62d25.JPG)
+![Capture d'écran avec "Finish" cerclé de rouge](https://user-images.githubusercontent.com/946315/71783147-bee4c700-2fe2-11ea-9d0f-5585dab022f2.JPG)
 
-Vous pouvez alors tester la commande créée, à savoir _« OK Google, lance le dernier enregistrement »_
-
-Remarque : il faut parfois environ 1 minute pour que Google reconnaisse la commande.
+Vous pouvez alors tester la commande créée, à savoir _« Alexa, lance le dernier enregistrement »_
