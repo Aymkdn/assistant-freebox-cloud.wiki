@@ -5,7 +5,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 # Questions fréquentes
 
 - [Cela ne marche pas : quoi faire ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Trouver-pourquoi-cela-ne-fonctionne-pas) 
-- [La chaine XYZ n'est pas reconnue... Que faire ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#1-la-chaine-xyz-nest-pas-reconnue-que-faire-)
+- [La chaine XYZ n'est pas reconnue... Que faire ?](#la-chaine-xyz-nest-pas-reconnue-que-faire--)
 - [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#3-jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
 - [Quelles sont les dernières nouveautés ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Nouveaut%C3%A9s)
 - [Mon Google Home ne comprend aucune des commandes !](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#5-mon-google-home-ne-r%C3%A9pond-%C3%A0-aucune-commande-)
