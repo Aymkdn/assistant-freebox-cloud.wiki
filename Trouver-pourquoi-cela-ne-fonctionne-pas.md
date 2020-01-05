@@ -1,5 +1,3 @@
-# Cette page sera utilisée pour la nouvelle version du site... En attendant, vous pouvez consulter cette page : https://github.com/Aymkdn/assistant-freebox-cloud/wiki
-
 ## L'assistant répond-il aux ordres vocaux ?
 
 Lorsque vous lancez une commande à l'assistant vocal, que répond-il ? S'il dit `Je n'ai pas compris` ou une réponse similaire, alors voir ci-dessous.
