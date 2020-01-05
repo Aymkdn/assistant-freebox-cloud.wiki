@@ -10,7 +10,7 @@ Si vous utilisez **Google**, vous devez vérifier les points suivants :
   3. Vérifier qu'il n'y a pas un problème de communication entre Google et IFTTT en allant sur https://ifttt.com/activity   
    ![Capture](https://user-images.githubusercontent.com/946315/54748009-b72d7080-4bd0-11e9-963e-b3d19873dabe.PNG)
 
-⚠ Si l'assistant ne comprend pas vos ordres, alors le problème ne vient pas d'Assistant Cloud, et je ne peux pas vous aider... ⚠
+Si vous utilisez **Alexa**, alors contactez-moi sur **assistant@kodono.info**.
 
 ## L'assistant comprend les ordres vocaux
 
