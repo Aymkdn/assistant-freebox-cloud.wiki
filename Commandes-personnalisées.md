@@ -1,3 +1,5 @@
+_Remarque_ : pour répéter la même commande, vous pouvez utiliser `*` suivi d'un nombre ; par exemple, pour envoyer 3 `right` vous pouvez écrire `right*3`.
+
 ## Touches télécommandes
 
 Mots-clés qui simulent un appui sur une touche de la télécommande : 
