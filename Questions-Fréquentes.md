@@ -11,7 +11,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 - [Je peux éteindre mais pas allumer la Freebox](#je-peux-éteindre-mais-pas-allumer-ma-freebox)
 - [L'application du Freestore ne fonctionne pas et me dit « Pas de token »](#lapplication-du-freestore-ne-fonctionne-pas-et-me-dit--pas-de-token-)
 - [Comment configurer moi-même ma Freebox ?](#comment-configurer-moi-même-ma-freebox-)
-- [Puis-je utiliser le système avec plusieurs Freebox Player ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#2-puis-je-utiliser-le-syst%C3%A8me-avec-plusieurs-freebox-player-)
+- [Puis-je utiliser le système avec plusieurs Freebox Player ?](#puis-je-utiliser-le-système-avec-plusieurs-freebox-player--1)
 
 ## La chaine XYZ n'est pas reconnue... Que faire ?
 
