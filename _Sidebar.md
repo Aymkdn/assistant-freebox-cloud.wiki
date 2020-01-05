@@ -1,5 +1,5 @@
 - Aide
-  - [Questions fréquentes](https://github.com/Aymkdn/assistant-freebox-cloud/wiki)
+  - [Questions fréquentes](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Questions-Fr%C3%A9quentes)
   - [Trouver pourquoi cela ne fonctionne pas](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Trouver-pourquoi-cela-ne-fonctionne-pas)
 - Comment…
   - […trouver le code télécommande ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Comment-trouver-le-code-t%C3%A9l%C3%A9commande-la-Freebox-%3F)
