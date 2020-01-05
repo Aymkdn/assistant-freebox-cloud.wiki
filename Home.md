@@ -1,0 +1,1 @@
+Voir les [questions fréquentes](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Questions-Fr%C3%A9quentes) ou jeter un œil dans le menu de droite.
