@@ -16,7 +16,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 
 ## Alexa d'Amazon est-elle prise en charge ?
 
-Pas encore, mais une version devrait sortir d'ici fin janvier 2020 (:crossed_fingers:) qui intégrera Alexa ! J'ai commencé à mettre à jour l'aide, c'est pourquoi vous commencez à voir des références à Alexa.
+Pas encore, mais une version devrait sortir d'ici fin janvier 2020 (:crossed_fingers:) qui intégrera Alexa ! J'ai commencé à mettre à jour l'aide, c'est pourquoi vous pouvez tomber sur des références à Alexa.
 
 ## La chaine XYZ n'est pas reconnue... Que faire ?
 
