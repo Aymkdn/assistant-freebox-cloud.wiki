@@ -4,6 +4,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 
 # Questions fréquentes
 
+- [Alexa d'Amazon est-elle prise en charge ?]()
 - [Cela ne marche pas : quoi faire ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Trouver-pourquoi-cela-ne-fonctionne-pas) 
 - [La chaine XYZ n'est pas reconnue... Que faire ?](#la-chaine-xyz-nest-pas-reconnue-que-faire-)
 - [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](#jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
@@ -12,6 +13,10 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 - [L'application du Freestore ne fonctionne pas et me dit « Pas de token »](#lapplication-du-freestore-ne-fonctionne-pas-et-me-dit--pas-de-token-)
 - [Comment configurer moi-même ma Freebox ?](#comment-configurer-moi-même-ma-freebox-)
 - [Puis-je utiliser le système avec plusieurs Freebox Player ?](#puis-je-utiliser-le-système-avec-plusieurs-freebox-player--1)
+
+## Alexa d'Amazon est-elle prise en charge ?
+
+Pas encore, mais une version devrait sortir d'ici fin janvier 2020 (:crossed_fingers:) qui intégrera Alexa ! J'ai commencé à mettre à jour l'aide, c'est pourquoi vous commencez à voir des références à Alexa.
 
 ## La chaine XYZ n'est pas reconnue... Que faire ?
 
