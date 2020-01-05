@@ -1,44 +1,60 @@
-# Liste des commandes personnalisées
+## Touches télécommandes
 
-  - `red` : envoie la commande `red` (touche rouge de la télécommande)
-  - `yellow` : envoie la commande `yellow` (touche jaune de la télécommande)
-  - `blue` : envoie la commande `blue` (touche bleue de la télécommande)
-  - `green` : envoie la commande `green` (touche verte de la télécommande)
-  - `up` : envoie la commande `up` (flèche haut)
-  - `upLong`: envoie la commande `up` avec un appui long
-  - `down` : envoie la commande `down` (flèche bas)
-  - `downLong`: envoie la commande `down` avec un appui long
-  - `left` : envoie la commande `left` (flèche gauche)
-  - `leftLong` : envoie la commande `left` avec un appui long
-  - `right` : envoie la commande `right` (flèche droite)
-  - `rightLong` : envoie la commande `right` avec un appui long
-  - `ok` : envoie la commande `OK`
-  - `free` : envoie la commande `home` (touche "free" de la télécommande)
-  - `mute` : envoie la commande `mute` (sourdine)
-  - `play` : envoie la commande `play`
-  - `fwd` : envoie la commande `fwd` (avance rapide)
-  - `bwd` : envoie la commande `bwd` (retour rapide)
-  - `waitXXXX` : enclenche un timer de XXXX millisecondes
-  - `on` : envoie la séquence `power` suivi d'un timer de 7 secondes (`wait7000`)
-  - `off` : envoie la commande `power`
-  - `tv` : envoie la séquence `home`, `wait2000`, `red`, `ok`, `wait4000`
-  - `unmute` : envoie `mute`
-  - `home` : envoie la séquence `home`, `wait4000`, `home`
-  - `back` : envoie la commande `red`
-  - `pause` : envoie la commande `play`
-  - `videos` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `up`, `ok`
-  - `musiques` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `right`, `ok`
-  - `photos` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `left`, `ok`
-  - `disques` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `rightLong`, `ok`
-  - `replay` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `ok`
-  - `netflix` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `right`, `down`, `down`, `ok`
-  - `enregistrements` : envoie la séquence `home`, `wait2000`, `home`, `wait2000`, `up`, `ok`
-  - `direct` : envoie la séquence `green`, `ok`
-  - `soundDown` : envoie la commande `vol_dec`
-  - `soundUp` : envoie la commande `vol_inc`
-  - `soundLongDown` : baisse le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_dec` en simulant un appui long)
-  - `soundLongUp` : augmente le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_inc` en simulant un appui long)
-  - `programUp` : envoie la commande `prgm_inc`
-  - `programDown` : envoie la commande `prgm_dec`
-  - `zappe sur ABC` ou `zappe sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 (exemple : `freebox_zappe sur la 1` ou `freebox_zappe sur TF1`)
-  - `zappelong sur ABC` ou `zappelong sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 en faisant un appui long sur la touche (typiquement cela est utilisé pour le changement de chaine dans "Les Chaines Canal")
+Mots-clés qui simulent un appui sur une touche de la télécommande : 
+
+- `red` : simule l'appui sur la touche <kbd>rouge</kbd> de la télécommande
+- `yellow` : simule l'appui sur la touche <kbd>jaune</kbd> de la télécommande
+- `blue` : simule l'appui sur la touche <kbd>bleue</kbd> de la télécommande
+- `green` : simule l'appui sur la touche <kbd>verte</kbd> de la télécommande
+- `up` : simule l'appui sur la touche <kbd>flèche haut</kbd> de la télécommande
+- `down` : simule l'appui sur la touche <kbd>flèche bas</kbd> de la télécommande
+- `left` : simule l'appui sur la touche <kbd>flèche gauche</kbd> de la télécommande
+- `right` : simule l'appui sur la touche <kbd>flèche droite</kbd> de la télécommande
+- `ok` : simule l'appui sur la touche <kbd>OK</kbd> de la télécommande
+- `free` : simule l'appui sur la touche <kbd>Free</kbd> de la télécommande
+- `mute` : simule l'appui sur la touche <kbd>muet</kbd> de la télécommande
+- `play` : simule l'appui sur la touche <kbd>lecture</kbd> / <kbd>pause</kbd> de la télécommande
+- `fwd` : simule l'appui sur la touche <kbd>avance rapide</kbd> de la télécommande
+- `bwd` : simule l'appui sur la touche <kbd>retour rapide</kbd> de la télécommande
+- `vol_inc` : simule l'appui sur la touche <kbd>volume plus</kbd> de la télécommande
+- `vol_dec` : simule l'appui sur la touche <kbd>volume moins</kbd> de la télécommande
+- `prgm_inc` : simule l'appui sur la touche <kbd>programme plus</kbd> de la télécommande
+- `prgm_dec` : simule l'appui sur la touche <kbd>programme moins</kbd> de la télécommande
+- `1` à `9` : simule l'appui sur la touche <kbd>1</kbd> à <kbd>9</kbd> de la télécommande
+
+## Alias
+
+Mots-clés équivalents :
+ - `on` = `power`
+ - `off` = `power`
+ - `soundUp` = `vol_inc`
+ - `soundDown` = `vol_dec`
+ - `programUp` = `prgm_inc`
+ - `programDown` = `prgm_dec`
+ - `unmute` = `mute`
+ - `back` = `red`
+ - `pause` = `play`
+
+## Raccourcis
+
+Des mots-clés qui permettent des actions spéciales :
+
+- `soundLongDown` : baisse le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_dec` en simulant un appui long)
+- `soundLongUp` : augmente le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_inc` en simulant un appui long)
+- `upLong`: simule un appui _long_ sur la touche <kbd>flèche haut</kbd> de la télécommande
+- `downLong`: simule un appui _long_ sur la touche <kbd>flèche bas</kbd> de la télécommande
+- `leftLong` : simule un appui _long_ sur la touche <kbd>flèche gauche</kbd> de la télécommande
+- `rightLong` : simule un appui _long_ sur la touche <kbd>flèche droite</kbd> de la télécommande
+- `waitXXXX` : enclenche un timer de XXXX millisecondes
+- `tv` : envoie une séquence permettant d'accéder aux chaines de télévision
+- `home` : envoie une séquence permettant de revenir au menu principal de l'interface de la box
+- `videos` : envoie une séquence permettant d'accéder aux vidéos stockées sur le disque dur de la Freebox
+- `replay` : envoie une séquence permettant d'accéder au Replay
+- `netflix` : envoie une séquence permettant d'accéder à Netflix
+- `enregistrements` : envoie une séquence permettant d'accéder aux enregistrements
+- `zappe sur ABC` ou `zappe sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 (exemple : `freebox_zappe sur la 1` ou `freebox_zappe sur TF1`)
+- `zappelong sur ABC` ou `zappelong sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 en faisant un appui long sur la touche (typiquement cela est utilisé pour le changement de chaine dans "Les Chaines Canal")
+- `musiques` : (seulement pour Freebox Révolution) envoie une séquence permettant d'accéder à « Mes Musiques »
+- `photos` : (seulement pour Freebox Révolution) envoie une séquence permettant d'accéder à « Mes Musiques »
+- `disques` : (seulement pour Freebox Révolution) envoie une séquence permettant d'accéder à « Mes Disques »
+- `direct` : (seulement pour Freebox Révolution) permettant de remettre le direct après qu'un programme a été mis en pause
