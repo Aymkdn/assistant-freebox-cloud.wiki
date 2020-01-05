@@ -1,7 +1,17 @@
 Voici les instructions pour créer une nouvelle commande vocale personnalisée qui sera exécutée par Alexa.
 
+**Attention** : il faut utiliser le mot-clé « **déclenche** » avant la phrase indiquée à Alexa.
+
 Exemple : on va supposer qu'on souhaite lire le dernier enregistrement avec la commande vocale : 
-> « Alexa, lance le dernier enregistrement »
+> « lance le dernier enregistrement »
+
+Alors, il faudra dire à Alexa : 
+> « Alexa, **déclenche** lance le dernier enregistrement »
+
+Elle répondra alors : 
+> « Envoi à IFTTT en cours… »
+
+Ce mot-clé « **déclenche** » n'est pas très gracieux et vous devrez en tenir compte lorsque vous créerez votre commande vocale.
 
 ## Création de l'applet
 
@@ -15,7 +25,7 @@ On va d'abord cliquer sur **THIS** :
 Ensuite on cherche le service à utiliser. Ici il s'agit de **Amazon Alexa** :
 ![Capture d'écran avec "Amazon Alexa" cerclé de rouge](https://user-images.githubusercontent.com/946315/71783094-146ca400-2fe2-11ea-8cdd-3058d80c58d2.JPG)
 
-Plusieursactions sont alors proposées. On va choisir la première, _« Say a specific phrase »_ : 
+Plusieurs actions sont alors proposées. On va choisir la première, _« Say a specific phrase »_ : 
 ![Capture d'écran avec "Say a specific phrase" cerclé de rouge](https://user-images.githubusercontent.com/946315/71783107-3c5c0780-2fe2-11ea-9eec-4aba935a01c8.JPG)
 
 On indique ensuite la commande vocale qui va déclencher l'action (ici ça sera _« lance le dernier enregistrement »_) : 
@@ -52,4 +62,4 @@ Dans l'écran suivant, il suffit de **renseigner l'URL** générée à l'étape 
 Il suffit de cliquer sur **Finish** :   
 ![Capture d'écran avec "Finish" cerclé de rouge](https://user-images.githubusercontent.com/946315/71783147-bee4c700-2fe2-11ea-9d0f-5585dab022f2.JPG)
 
-Vous pouvez alors tester la commande créée, à savoir _« Alexa, lance le dernier enregistrement »_
+Vous pouvez alors tester la commande créée, à savoir _« Alexa, **déclenche** lance le dernier enregistrement »_
