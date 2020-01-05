@@ -6,12 +6,11 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 
 - [Cela ne marche pas : quoi faire ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Trouver-pourquoi-cela-ne-fonctionne-pas) 
 - [La chaine XYZ n'est pas reconnue... Que faire ?](#la-chaine-xyz-nest-pas-reconnue-que-faire-)
-- [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#3-jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
+- [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](#jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
 - [Quelles sont les dernières nouveautés ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Nouveaut%C3%A9s)
-- [Mon Google Home ne comprend aucune des commandes !](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#5-mon-google-home-ne-r%C3%A9pond-%C3%A0-aucune-commande-)
-- [Je peux éteindre mais pas allumer la Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#6-je-peux-%C3%A9teindre-mais-pas-allumer-ma-freebox)
-- [L'application du Freestore ne fonctionne pas et me dit « Pas de token »](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#9-lapplication-du-freestore-ne-fonctionne-pas-et-me-dit--pas-de-token-)
-- [Comment configurer moi-même ma Freebox ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-)
+- [Je peux éteindre mais pas allumer la Freebox](#je-peux-éteindre-mais-pas-allumer-ma-freebox)
+- [L'application du Freestore ne fonctionne pas et me dit « Pas de token »](#lapplication-du-freestore-ne-fonctionne-pas-et-me-dit--pas-de-token-)
+- [Comment configurer moi-même ma Freebox ?](#comment-configurer-moi-même-ma-freebox-)
 - [Puis-je utiliser le système avec plusieurs Freebox Player ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#2-puis-je-utiliser-le-syst%C3%A8me-avec-plusieurs-freebox-player-)
 
 ## La chaine XYZ n'est pas reconnue... Que faire ?
@@ -39,12 +38,6 @@ Donc, quand vous regardez des chaines, il faudra toujours les regarder au même 
 En sélectionnant **"Les Chaines CANAL"** sur [votre profil](https://assistant.kodono.info/freebox/), vous indiquez au système que vous souhaitez que le changement de chaine se fasse toujours par un **"appui long"**. Donc cela ne fonctionnera bien **QUE** si vous zappez à partir des "Chaines CANAL".
 
 Prenons maintenant l'exemple d'une personne qui n'utilise "Les Chaines CANAL" que pour regarder du rugby, et qui utilise "Freebox TV" pour tout le reste. Dans ce cas, il est conseillé de tout laisser en **mode "Freebox TV"**, mais de se créer une applet personnalisée (avec [Google+IFTTT](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Cr%C3%A9er-une-applet-IFTTT-pour-Google) ou avec [Alexa+IFTTT](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Cr%C3%A9er-une-applet-IFTTT-pour-Alexa)) du genre `Zappe sur le rugby` qui ira dans "les Chaines CANAL" et utilisera l'appui long grâce à la commande spéciale `zappelong` (au lieu de `zappe`).
-
-## Mon Google Home ne répond à aucune commande !
-
-Il faut s'assurer que le **même compte Google** est utilisé sur le Google Home et sur IFTTT, sinon les commandes vocales ne seront pas reconnues.
-
-Pour cela, se rendre sur https://ifttt.com/google_assistant/settings et vérifie l'email indiqué. Si l'email semble correct, alors essayer de cliquer sur "Remove Google Assistant" sur cette même page et de réassocier le compte IFTTT avec votre compte Google.
 
 ## Je peux éteindre mais pas allumer ma Freebox
 
