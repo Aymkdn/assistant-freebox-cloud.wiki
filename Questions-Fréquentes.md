@@ -85,3 +85,15 @@ Dans certains cas (application du Freestore non disponible ou qui ne fonctionne 
 ![Capture](https://user-images.githubusercontent.com/946315/54638629-c951c680-4a8b-11e9-8aaf-9bfdd2e00cb3.PNG)
 
 Une fois fait, il faut me contacter par email (assistant@kodono.info) en m'indiquant votre **adresse IPv4 publique** (que vous pouvez trouver sur https://www.whatismyip.com/fr/), le **port choisi** à l'étape 7 et **l'email utilisé à l'inscription**, afin que je puisse compléter votre profil.
+
+## Puis-je utiliser le système avec plusieurs Freebox Player ?
+
+Oui, mais vous allez devoir faire quelques manipulations : 
+* Il faut créer un compte pour chaque player sur https://assistant.kodono.info/freebox/
+* Un seule compte IFTTT peut être utilisé
+* Vous allez devoir doubler chaque applet, en en faisant une pour chaque player. Quelques exemples (en supposant qu'une box se trouve "dans le salon" et l'autre "dans la chambre") : 
+  * Au lieu d'une seule applet `allume la Freebox`, vous devez créer une applet `allume la Freebox du salon` et une `allume la Freebox de la chambre` (il faudra bien utiliser l'URL unique qui est associée à chaque player/compte)
+  * Au lieu d'une seule applet `augmente le son de la Freebox`, vous devez créer une applet `augmente le son du salon`, et une applet `augmente le son de la chambre`
+  * Et la même chose pour chaque commande...
+
+Ensuite, l'application du Freestore ne peut servir que pour la configuration d'une seule Freebox. Pour la seconde, il faudra la [configurer manuellement en suivant ces instructions](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-).
