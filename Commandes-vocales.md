@@ -28,5 +28,5 @@ Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possi
 > Alexa, remets le son (de la Freebox)  
 > Alexa, baisse / diminue le son / volume (de la Freebox)  
 > Alexa, monte / augmente le son / volume (de la Freebox)  
-> Alexa, mets sur pause (la Freebox) 
+> Alexa, mets sur pause (la Freebox)  
 > Alexa, mets en lecture (la Freebox)
