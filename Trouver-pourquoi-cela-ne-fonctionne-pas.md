@@ -64,8 +64,9 @@ Si la Freebox n'était pas sélectionnée, ou si vous êtes obligé de relancer 
 
 ### 5. Vérification de votre adresse IP publique
 
-Se rendre sur https://assistant.kodono.info/freebox/ et sur https://www.whatismyip.com/fr/ afin de vérifier que l'adresse IPv4 est la même : 
-![Capture](https://user-images.githubusercontent.com/946315/55327839-49642d00-548b-11e9-95ee-2de2d6f80f5b.PNG)
+Se rendre sur https://assistant.kodono.info/freebox/ et sur https://ip.lafibre.info/ afin de vérifier que l'adresse IPv4 est la même : 
+![Capture comparative entre les deux sites des IPv4](https://user-images.githubusercontent.com/946315/71782631-a4a7ea80-2fdc-11ea-8f18-b59dab1fe575.JPG)
+
 
 S'il y a une différence, il est possible que vous n'ayez pas d'adresse IP fixe. Il faut donc faire deux choses : 
   1. Se connecter à son espace abonnée Free : https://subscribe.free.fr/login/ — à la rubrique **Ma Freebox**, cliquer sur le lien **Disposez d'une adresse IP Fixe** (un délai de 72h est nécessaire);
@@ -82,7 +83,7 @@ Vous pouvez vérifier si le port de redirection est correct.
 5. Repérer la section qui indique les informations ci-dessous : 
    ![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)
 6. Vérifier que le port (indiqué par **WAN**) est le même que celui indiqué sur [votre profil](https://assistant.kodono.info/freebox/)
-   ![Capture](https://user-images.githubusercontent.com/946315/55328702-42d6b500-548d-11e9-9bf6-506855f4cf73.PNG)
+   ![Capture d'écran comparant les ports entre les deux sites](https://user-images.githubusercontent.com/946315/71782723-a3c38880-2fdd-11ea-9a66-7e4d4d3662c4.JPG)
 
 S'il y a une différence vous pouvez soit relancer l'application **"Assistant Cloud"** depuis le Freestore sur votre Freebox Player, soit modifier le port sur votre profil directement.
 
@@ -100,4 +101,4 @@ Testez localement si votre Freebox réagit aux commandes. Pour cela :
 
 ### 8. Me contacter
 
-Après tous ces tests, [contactez moi](https://github.com/Aymkdn/assistant-freebox-cloud/issues/new) pour m'indiquer le résultat. Vous pouvez aussi me joindre par email (assistant@kodono.info).
+Après tous ces tests, [contactez moi via le forum](https://github.com/Aymkdn/assistant-freebox-cloud/issues/new) pour m'indiquer le résultat, ou vous pouvez me joindre par email (assistant@kodono.info).
