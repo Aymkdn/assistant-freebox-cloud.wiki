@@ -3,6 +3,7 @@
 Après presqu'un an de tests, avec un certain nombre d'ajustements, et beaucoup (beaucoup) de temps passés à trifouiller les docs de Google Home et Alexa, je vous propose une nouvelle version de Assistant Cloud pour Freebox !
 
 Voici les sujets qui vont être traités dans cette annonce : 
+(sommaire à faire)
 
 ## Quelques chiffres
 
@@ -43,7 +44,7 @@ S'il était déjà possible de piloter la Delta et la One, elles sont maintenant
 
 Vous pouvez indiquer si vous utilisez un Home Cinema connecté en HDMI CEC sur votre Freebox depuis votre profil. Les commandes `volumeUp` et `volumeDown` ont été créées et vont repérer les informations de votre profil et ainsi envoyer les bonnes commandes afin de monter/baisser le son.
 
-## Aide mise à jour
+## Mise à jour de l'aide
 
 La page d'aide a été revue (pour intégrer les nouvelles fonctionnalités), tandis que le contenu a été réorganisé et enrichi de visuels.
 
