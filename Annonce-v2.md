@@ -2,7 +2,7 @@
 
 Après presqu'un an de tests, avec un certain nombre d'ajustements, et beaucoup (beaucoup) de temps passés à trifouiller les docs de Google Home et Alexa, je vous propose une nouvelle version de Assistant Cloud pour Freebox !
 
-Voici les sujets qui vont être traités dans cette annonce.
+Voici les sujets qui vont être traités dans cette annonce : 
 
 ## Quelques chiffres
 
@@ -33,4 +33,28 @@ L'assistant d'Amazon est maintenant officiellement pris en charge via une skill 
 
 Il est donc désormais possible de choisir soit Google, soit Alexa, soit les deux pour piloter sa Freebox.
 
-## 
+## Prise en charge de la Freebox Delta et One
+
+S'il était déjà possible de piloter la Delta et la One, elles sont maintenant officiellement prises en charge ! Sur le site vous pourrez donc indiquer quel modèle de Freebox vous utilisez permettant ainsi de se déplacer dans les bons menus selon les besoins.
+
+À ce propos, ne possédant pas de Delta ni de One, j'aurais besoin d'avoir une confirmation sur les menus de celles-ci : [voir le sujet](https://github.com/Aymkdn/assistant-freebox-cloud/issues/88).
+
+## Prise en compte des Home Cinema en HDMI CEC
+
+Vous pouvez indiquer si vous utilisez un Home Cinema connecté en HDMI CEC sur votre Freebox depuis votre profil. Les commandes `volumeUp` et `volumeDown` ont été créées et vont repérer les informations de votre profil et ainsi envoyer les bonnes commandes afin de monter/baisser le son.
+
+## Aide mise à jour
+
+La page d'aide a été revue (pour intégrer les nouvelles fonctionnalités), tandis que le contenu a été réorganisé et enrichi de visuels.
+
+## Intégration dans Google Home ?
+
+Je travaille actuellement sur une [intégration directe dans Google Home](https://github.com/Aymkdn/assistant-freebox-cloud/issues/59) afin de ne plus utiliser IFTTT, cependant Google n'a pas encore diffusé toute la documentation, et les API que j'utilise ne sont pas officielles pour le moment. Il va donc falloir patienter encore quelques mois que Google rattrape son retard.
+
+## Vérification de l'état allumé de la Freebox ?
+
+Il est possible de [vérifier si la Freebox est allumée](https://github.com/Aymkdn/assistant-freebox-cloud/issues/70), cependant cela va obliger d'ouvrir un second port et d'intégrer le tout… Énormément de travail en perspective encore ! Si je l'ajoute, le système sera volontariste et la configuration manuelle (donc l'utilisateur choisira s'il veut avoir cette option et devra suivre un tutoriel pour l'activer).
+
+## De nouvelles fonctionnalités ?
+
+J'aimerais pouvoir utiliser la même fonctionnalité que l'application de Free qui permet de zapper directement sur une chaine depuis n'importe où (et le cas échéant d'allumer la Freebox), mais j'attends toujours qu'ils fournissent une documentation à ce propos… D'ailleurs, je vous invite à commenter [ce sujet du bugtracker de Free](https://dev.freebox.fr/bugs/task/28353) afin de montrer qu'on est nombreux à vouloir cette information !
