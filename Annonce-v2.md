@@ -7,7 +7,7 @@ Voici les sujets qui vont être traités dans cette annonce :
 
 ## Quelques chiffres
 
-Près de 12 000 utilisateurs inscrits, dont moins de 650 (~5%) qui n'ont pas réussi à configurer leur Freebox, et seulement 5 000 (~42%) qui sont réellement actifs et utilisent le contrôle vocal…
+Près de 12 000 utilisateurs inscrits, dont moins de 650 (~5%) qui n'ont pas réussi à configurer leur Freebox (et n'ont pas demandé d'aide), et seulement 5 000 (~42%) qui sont réellement actifs et utilisent le contrôle vocal…
 
 Près de 700 000 commandes vocales ont été reçues, dont plus de 48 000 pour une seule personne (!) contre une médiane de 42 commandes par utilisateur.
 
