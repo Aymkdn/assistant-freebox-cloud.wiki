@@ -44,6 +44,10 @@ S'il était déjà possible de piloter la Delta et la One, elles sont maintenant
 
 Vous pouvez indiquer si vous utilisez un Home Cinema connecté en HDMI CEC sur votre Freebox depuis votre profil. Les commandes `volumeUp` et `volumeDown` ont été créées et vont repérer les informations de votre profil et ainsi envoyer les bonnes commandes afin de monter/baisser le son.
 
+## Prise en charge de plusieurs Freebox Player
+
+Si vous avez plus d'une Freebox Player, vous pouvez maintenant toutes les ajouter sur le même profil plutôt que d'avoir plusieurs comptes.
+
 ## Mise à jour de l'aide
 
 La page d'aide a été revue (pour intégrer les nouvelles fonctionnalités), tandis que le contenu a été réorganisé et enrichi de visuels.
