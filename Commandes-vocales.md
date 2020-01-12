@@ -23,7 +23,8 @@ Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possi
 
 > Alexa, allume la Freebox  
 > Alexa, éteins la Freebox  
-> Alexa, zappe sur … / mets la chaine … (sur la Freebox)  
+> Alexa, zappe sur … / mets la chaine … / Passe sur …  / Va sur … (sur la Freebox)  
+> Alexa, chaine suivante / chaine précédente
 > Alexa, coupe le son (de la Freebox)  
 > Alexa, remets le son (de la Freebox)  
 > Alexa, baisse / diminue le son / volume (de la Freebox)  
