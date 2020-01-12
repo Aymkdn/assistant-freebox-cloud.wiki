@@ -10,4 +10,4 @@
 6. Une fois correctement identifié, fermer la fenêtre, puis cliquer sur **"Détecter des appareils"**  
    ![Capture d'écran montrant le bouton sur lequel il faut cliquer](https://user-images.githubusercontent.com/946315/70394056-57daef00-19f1-11ea-8032-ca0bced9db25.JPG)
 
-Il est possible que l'application indique **aucun appareil détecté**. Dans ce cas, vous pouvez cliquer sur "Fermer" en bas de la page et normalement vous devriez quand même voir la Freebox apparaitre dans les appareils connectés d'Alexa.
+Il est possible que l'application indique **« aucun appareil détecté »**. Dans ce cas, vous pouvez cliquer sur "Fermer" en bas de la page et normalement vous devriez quand même voir la Freebox apparaitre dans les appareils connectés d'Alexa.
