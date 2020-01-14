@@ -1,5 +1,9 @@
 # Nouveautés
 
+**14 janvier 2020**
+
+  - Nouvelle numérotation pour les chaines Canal ([source](https://www.universfreebox.com/article/53761/nouvelle-numerotation-dans-l-univers-canal-a-compter-du-14-janvier-prochain))
+
 **5 janvier 2020**
 
   - Mise à jour du wiki en vue de l'arrivée de la v2 avec prise en charge d'Alexa
