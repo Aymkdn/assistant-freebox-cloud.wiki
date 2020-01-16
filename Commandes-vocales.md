@@ -31,15 +31,5 @@ Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possi
 > Alexa, monte / augmente le son / volume (de la Freebox)  
 > Alexa, mets sur pause (la Freebox)  
 > Alexa, mets en lecture (la Freebox)
-   
-   
-   
-   
-   
-   
-   
-   
-   
-   
-   
-   
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
