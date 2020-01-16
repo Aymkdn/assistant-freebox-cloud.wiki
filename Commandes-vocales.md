@@ -1,6 +1,6 @@
 ## Pour Google Home / Assistant
 
-_Les commandes vocales pour Google sont définies au moment de la création des applets IFTTT... elles peuvent donc varier si vous les avez modifiées_
+_Les commandes vocales pour Google sont définies au moment de la création des applets IFTTT... elles peuvent donc varier si vous les avez modifiées._
 
 Vous devez prononcer **exactement** la même phrase pour que Google comprenne. Par exemple, si vous oubliez de préciser "Freebox", la commande ne va pas marcher.
 
