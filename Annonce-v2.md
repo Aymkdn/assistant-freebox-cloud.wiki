@@ -1,10 +1,3 @@
-(brouillon)
-
-Après presqu'un an de tests, avec un certain nombre d'ajustements, et beaucoup (beaucoup) de temps passés à trifouiller les docs de Google Home et Alexa, je vous propose une nouvelle version de Assistant Cloud pour Freebox !
-
-Voici les sujets qui vont être traités dans cette annonce : 
-(sommaire à faire)
-
 ## Quelques chiffres
 
 Près de 12 000 utilisateurs inscrits, dont moins de 650 (~5%) qui n'ont pas réussi à configurer leur Freebox (et n'ont pas demandé d'aide), et seulement 5 000 (~42%) qui sont réellement actifs et utilisent le contrôle vocal…
