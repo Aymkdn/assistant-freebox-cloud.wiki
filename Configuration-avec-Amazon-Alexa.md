@@ -1,5 +1,3 @@
-# (ATTENTION : cette page d'aide va servir pour la future version du site qui va bientôt sortir, il est donc inutile de suivre ces instructions pour le moment !)
-
 1. Commencer par lancer l'application **Amazon Alexa** sur votre téléphone
 2. Accéder au menu (en haut à gauche) puis **"Skills et jeux"**  
    ![Capture d'écran du menu](https://user-images.githubusercontent.com/946315/70393938-257cc200-19f0-11ea-9872-81dd86283293.JPG)
