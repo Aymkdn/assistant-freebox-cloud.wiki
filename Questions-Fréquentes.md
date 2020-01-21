@@ -4,19 +4,12 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 
 # Questions fréquentes
 
-- [Alexa d'Amazon est-elle prise en charge ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Questions-Fr%C3%A9quentes#alexa-damazon-est-elle-prise-en-charge-)
 - [Cela ne marche pas : quoi faire ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Trouver-pourquoi-cela-ne-fonctionne-pas) 
 - [La chaine XYZ n'est pas reconnue... Que faire ?](#la-chaine-xyz-nest-pas-reconnue-que-faire-)
 - [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](#jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
-- [Quelles sont les dernières nouveautés ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Nouveaut%C3%A9s)
 - [Je peux éteindre mais pas allumer la Freebox](#je-peux-éteindre-mais-pas-allumer-ma-freebox)
-- [L'application du Freestore ne fonctionne pas et me dit « Pas de token »](#lapplication-du-freestore-ne-fonctionne-pas-et-me-dit--pas-de-token-)
-- [Comment configurer moi-même ma Freebox ?](#comment-configurer-moi-même-ma-freebox-)
-- [Puis-je utiliser le système avec plusieurs Freebox Player ?](#puis-je-utiliser-le-système-avec-plusieurs-freebox-player--1)
 
-## Alexa d'Amazon est-elle prise en charge ?
-
-Pas encore, mais une version devrait sortir d'ici fin janvier 2020 (:crossed_fingers:) qui intégrera Alexa ! J'ai commencé à mettre à jour l'aide, c'est pourquoi vous pouvez tomber sur des références à Alexa.
+Pour le reste, **consultez le menu de droite**.
 
 ## La chaine XYZ n'est pas reconnue... Que faire ?
 
@@ -52,53 +45,3 @@ Pour que l'allumage de la Freebox fonctionne, il faut modifier la gestion de l'�
 * aller dans **Système**
 * aller dans **Gestion de l'énergie**
 * Pour **Action par défaut de la touche d'extinction**, il faut choisir **Mettre en veille**.
-
-## L'application du Freestore ne fonctionne pas et me dit « Pas de token »
-
-J'ai besoin de ton aide pour comprendre d'où vient cette erreur ! Tu veux bien m'aider ? Alors lis ça : https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Pas-de-token
-
-Sinon, tu dois [configurer manuellement ta Freebox](#comment-configurer-moi-même-ma-freebox-).
-
-## Puis-je utiliser le système avec plusieurs Freebox Player ?
-
-Oui, mais vous allez devoir faire quelques manipulations : 
-* Il faut créer un compte pour chaque player sur https://assistant.kodono.info/freebox/
-* Un seule compte IFTTT peut être utilisé
-* Vous allez devoir doubler chaque applet, en en faisant une pour chaque player. Quelques exemples (en supposant qu'une box se trouve "dans le salon" et l'autre "dans la chambre") : 
-  * Au lieu d'une seule applet `allume la Freebox`, vous devez créer une applet `allume la Freebox du salon` et une `allume la Freebox de la chambre` (il faudra bien utiliser l'URL unique qui est associée à chaque player/compte)
-  * Au lieu d'une seule applet `augmente le son de la Freebox`, vous devez créer une applet `augmente le son du salon`, et une applet `augmente le son de la chambre`
-  * Et la même chose pour chaque commande...
-
-Ensuite, l'application du Freestore ne peut servir que pour la configuration d'une seule Freebox. Pour la seconde, il faudra la [configurer manuellement en suivant ces instructions](https://github.com/Aymkdn/assistant-freebox-cloud/wiki#7-comment-configurer-moi-m%C3%AAme-ma-freebox-).
-
-## Comment configurer moi-même ma Freebox ?
-
-**Attention**, ne pas faire cette opération si l'application du Freestore a été lancée et a fonctionné !
-
-Dans certains cas (application du Freestore non disponible ou qui ne fonctionne pas, ou configuration particulière), il est nécessaire de manuellement configurer sa Freebox. Pour ce faire : 
-1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local et se connecter (afin d'accéder à l'interface Web de la Freebox)  
-2. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
-3. Aller dans **Gestion des ports**
-4. Cliquer sur **Ajouter une redirection**
-5. Dans **IP Destination**, choisir le **Freebox Player** (en cliquant sur la flèche pour afficher les options déroulantes)
-6. Dans **IP Source**, mettre **37.187.125.171**
-7. Dans **Port de Début** et **Port de Fin**, mettre la même valeur (un nombre, au choix, compris entre 1200 et 65 000, et l'interface devrait indiquer si le nombre entré n'est pas possible)
-8. Dans **Port de destination**, mettre **80**
-9. Dans **Commentaires**, mettre "**Utilisé pour contrôler la Freebox avec un Assistant**"
-10. Cliquer sur **Sauvegarder**
-
-![Capture](https://user-images.githubusercontent.com/946315/54638629-c951c680-4a8b-11e9-8aaf-9bfdd2e00cb3.PNG)
-
-Une fois fait, il faut me contacter par email (assistant@kodono.info) en m'indiquant votre **adresse IPv4 publique** (que vous pouvez trouver sur https://www.whatismyip.com/fr/), le **port choisi** à l'étape 7 et **l'email utilisé à l'inscription**, afin que je puisse compléter votre profil.
-
-## Puis-je utiliser le système avec plusieurs Freebox Player ?
-
-Oui, mais vous allez devoir faire quelques manipulations : 
-* Il faut créer un compte pour chaque player sur https://assistant.kodono.info/freebox/
-* Un seule compte IFTTT peut être utilisé
-* Vous allez devoir doubler chaque applet, en en faisant une pour chaque player. Quelques exemples (en supposant qu'une box se trouve "dans le salon" et l'autre "dans la chambre") : 
-  * Au lieu d'une seule applet `allume la Freebox`, vous devez créer une applet `allume la Freebox du salon` et une `allume la Freebox de la chambre` (il faudra bien utiliser l'URL unique qui est associée à chaque player/compte)
-  * Au lieu d'une seule applet `augmente le son de la Freebox`, vous devez créer une applet `augmente le son du salon`, et une applet `augmente le son de la chambre`
-  * Et la même chose pour chaque commande...
-
-Ensuite, l'application du Freestore ne peut servir que pour la configuration d'une seule Freebox. Pour la seconde, il faudra la [configurer manuellement en suivant ces instructions](#comment-configurer-moi-même-ma-freebox-).
