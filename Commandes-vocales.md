@@ -17,8 +17,6 @@ Vous devez prononcer **exactement** la même phrase pour que Google comprenne. P
 
 ## Pour Alexa
 
-_Pas encore disponible_
-
 Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possibles puisqu'elles seront interprétées par Alexa.
 
 > Alexa, allume la Freebox  
