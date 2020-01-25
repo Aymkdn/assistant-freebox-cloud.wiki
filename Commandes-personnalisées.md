@@ -50,14 +50,19 @@ Des mots-clés qui permettent des actions spéciales :
 - `leftLong` : simule un appui _long_ sur la touche <kbd>flèche gauche</kbd> de la télécommande
 - `rightLong` : simule un appui _long_ sur la touche <kbd>flèche droite</kbd> de la télécommande
 - `waitXXXX` : enclenche un timer de XXXX millisecondes
+- `zappe sur ABC` ou `zappe sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 (exemple : `freebox_zappe sur la 1` ou `freebox_zappe sur TF1`)
+- `zappelong sur ABC` ou `zappelong sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 en faisant un appui long sur la touche (typiquement cela est utilisé pour le changement de chaine dans "Les Chaines Canal")
+
+### Accès aux menus
+
+**ATTENTION** : ces raccourcis ne vont fonctionner que si vous n'avez pas personnalisé votre interface des menus de la Freebox
+
 - `tv` : envoie une séquence permettant d'accéder aux chaines de télévision
 - `home` : envoie une séquence permettant de revenir au menu principal de l'interface de la box
 - `videos` : envoie une séquence permettant d'accéder aux vidéos stockées sur le disque dur de la Freebox
 - `replay` : envoie une séquence permettant d'accéder au Replay
 - `netflix` : envoie une séquence permettant d'accéder à Netflix
 - `enregistrements` : envoie une séquence permettant d'accéder aux enregistrements
-- `zappe sur ABC` ou `zappe sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 (exemple : `freebox_zappe sur la 1` ou `freebox_zappe sur TF1`)
-- `zappelong sur ABC` ou `zappelong sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 en faisant un appui long sur la touche (typiquement cela est utilisé pour le changement de chaine dans "Les Chaines Canal")
 - `musiques` : (seulement pour Freebox Révolution) envoie une séquence permettant d'accéder à « Mes Musiques »
 - `photos` : (seulement pour Freebox Révolution) envoie une séquence permettant d'accéder à « Mes Musiques »
 - `disques` : (seulement pour Freebox Révolution) envoie une séquence permettant d'accéder à « Mes Disques »
