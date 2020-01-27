@@ -8,7 +8,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 - [La chaine XYZ n'est pas reconnue... Que faire ?](#la-chaine-xyz-nest-pas-reconnue-que-faire-)
 - [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](#jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
 - [Je peux éteindre mais pas allumer la Freebox](#je-peux-éteindre-mais-pas-allumer-ma-freebox)
-- [La Freebox 4K Mini est-elle supportée ?](#)
+- [La Freebox 4K Mini est-elle supportée ?](#la-freebox-4k-mini-est-elle-support%C3%A9e-)
 
 Pour le reste, **consultez le menu de droite**.
 
