@@ -8,6 +8,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 - [La chaine XYZ n'est pas reconnue... Que faire ?](#la-chaine-xyz-nest-pas-reconnue-que-faire-)
 - [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](#jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
 - [Je peux éteindre mais pas allumer la Freebox](#je-peux-éteindre-mais-pas-allumer-ma-freebox)
+- [La Freebox 4K Mini est-elle supportée ?](#)
 
 Pour le reste, **consultez le menu de droite**.
 
@@ -45,3 +46,9 @@ Pour que l'allumage de la Freebox fonctionne, il faut modifier la gestion de l'�
 * aller dans **Système**
 * aller dans **Gestion de l'énergie**
 * Pour **Action par défaut de la touche d'extinction**, il faut choisir **Mettre en veille**.
+
+## La Freebox 4K Mini est-elle supportée ?
+
+Non, car la Freebox 4K Mini est une box Android qui est totalement différente de la Révolution, Delta et One. De fait, la solution technique utilisée pour piloter les autres box ne peut pas s'appliquer à la Mini 4K.
+
+Cependant, comme il s'agit d'une box Android, il est possible qu'elle soit nativement pilotable un jour ou l'autre via Google et son écosystème.
