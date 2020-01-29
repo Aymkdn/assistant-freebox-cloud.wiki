@@ -9,6 +9,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 - [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](#jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
 - [Je peux éteindre mais pas allumer la Freebox](#je-peux-éteindre-mais-pas-allumer-ma-freebox)
 - [La Freebox 4K Mini est-elle supportée ?](#la-freebox-4k-mini-est-elle-support%C3%A9e-)
+- [Je suis passé à la Fibre, et depuis ça ne marche plus !](#je-suis-pass%C3%A9-%C3%A0-la-fibre-et-depuis-%C3%A7a-ne-marche-plus-)
 
 Pour le reste, **consultez le menu de droite**.
 
@@ -52,3 +53,15 @@ Pour que l'allumage de la Freebox fonctionne, il faut modifier la gestion de l'�
 Non, car la Freebox 4K Mini est une box Android qui est totalement différente de la Révolution, Delta et One. De fait, la solution technique utilisée pour piloter les autres box ne peut pas s'appliquer à la Mini 4K.
 
 Cependant, comme il s'agit d'une box Android, il est possible qu'elle soit nativement pilotable un jour ou l'autre via Google et son écosystème.
+
+## Je suis passé à la Fibre, et depuis ça ne marche plus !
+
+Lorsque vous passez à la Fibre, vous changez d'adresse IP. Il vous faut donc suivre cette procédure : 
+
+(**les opérations suivantes doivent être faites depuis chez vous en étant connecté à votre réseau/wifi**)
+1. Se rendre sur https://ipv4.kodono.info/ puis noter le groupe de quatre nombres séparés par des points (par exemple : 82.64.12.74)
+2. Aller sur https://assistant.kodono.info/freebox/ et se connecter à son compte
+3. Dans le champs **Votre adresse IPv4**, entrer l'IP fournie à l'étape 1 :    
+    ![copie d'écran montrant le champs IPv4](https://user-images.githubusercontent.com/946315/73340918-e3e3f700-427b-11ea-8feb-04204ba0e5e7.JPG)
+5. Une fois fait, cliquer sur **Modifier**
+6. Les commandes vocales devraient de nouveau fonctionner !
