@@ -9,7 +9,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 - [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](#jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
 - [Je peux éteindre mais pas allumer la Freebox](#je-peux-éteindre-mais-pas-allumer-ma-freebox)
 - [La Freebox 4K Mini est-elle supportée ?](#la-freebox-4k-mini-est-elle-support%C3%A9e-)
-- [Je suis passé à la Fibre, et depuis ça ne marche plus !](#je-suis-pass%C3%A9-%C3%A0-la-fibre-et-depuis-%C3%A7a-ne-marche-plus-)
+- [Depuis mon passage à la Fibre ça ne marche plus !](#depuis-mon-passage-%C3%A0-la-fibre-%C3%A7a-ne-marche-plus-)
 
 Pour le reste, **consultez le menu de droite**.
 
@@ -54,7 +54,7 @@ Non, car la Freebox 4K Mini est une box Android qui est totalement différente d
 
 Cependant, comme il s'agit d'une box Android, il est possible qu'elle soit nativement pilotable un jour ou l'autre via Google et son écosystème.
 
-## Je suis passé à la Fibre, et depuis ça ne marche plus !
+## Depuis mon passage à la Fibre ça ne marche plus !
 
 Lorsque vous passez à la Fibre, vous changez d'adresse IP. Il vous faut donc suivre cette procédure : 
 
