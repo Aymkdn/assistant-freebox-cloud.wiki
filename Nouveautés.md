@@ -1,5 +1,15 @@
 # Nouveautés
 
+**28 janvier 2020**
+
+  - Correction de plusieurs bugs liés à iOS et la Skill Alexa
+  - Correction de plusieurs bugs liés à la connexion avec Amazon et Google
+  - Divers bugs corrigés qui m'ont été remontés
+
+**25 janvier 2020**
+
+  - Version 2 en ligne
+
 **14 janvier 2020**
 
   - Nouvelle numérotation pour les chaines Canal ([source](https://www.universfreebox.com/article/53761/nouvelle-numerotation-dans-l-univers-canal-a-compter-du-14-janvier-prochain))
