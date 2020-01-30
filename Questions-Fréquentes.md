@@ -10,6 +10,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 - [Je peux éteindre mais pas allumer la Freebox](#je-peux-éteindre-mais-pas-allumer-ma-freebox)
 - [La Freebox 4K Mini est-elle supportée ?](#la-freebox-4k-mini-est-elle-support%C3%A9e-)
 - [Depuis mon passage à la Fibre ça ne marche plus !](#depuis-mon-passage-%C3%A0-la-fibre-%C3%A7a-ne-marche-plus-)
+- [Alexa me dit : « Je n'ai trouvé aucune skill vidéo activée qui puisse faire ce que vous voulez »](#alexa-me-dit---je-nai-trouv%C3%A9-aucune-skill-vid%C3%A9o-activ%C3%A9e-qui-puisse-faire-ce-que-vous-voulez-)
 
 Pour le reste, **consultez le menu de droite**.
 
@@ -65,3 +66,7 @@ Lorsque vous passez à la Fibre, vous changez d'adresse IP. Il vous faut donc su
     ![copie d'écran montrant le champs IPv4](https://user-images.githubusercontent.com/946315/73340918-e3e3f700-427b-11ea-8feb-04204ba0e5e7.JPG)
 5. Une fois fait, cliquer sur **Modifier**
 6. Les commandes vocales devraient de nouveau fonctionner !
+
+## Alexa me dit : « Je n'ai trouvé aucune skill vidéo activée qui puisse faire ce que vous voulez »
+
+Il arrive qu'Alexa ne sache pas à quel appareil elle doit parler. Dans ce cas, précisez qu'il s'agit de la Freebox. Par exemple, au lieu de dire _"Mets M6"_, dites lui _"Mets M6 sur Freebox"_
