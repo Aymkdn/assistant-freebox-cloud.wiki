@@ -69,4 +69,8 @@ Lorsque vous passez à la Fibre, vous changez d'adresse IP. Il vous faut donc su
 
 ## Alexa me dit : « Je n'ai trouvé aucune skill vidéo activée qui puisse faire ce que vous voulez »
 
-Il arrive qu'Alexa ne sache pas à quel appareil elle doit parler. Dans ce cas, précisez qu'il s'agit de la Freebox. Par exemple, au lieu de dire _"Mets M6"_, dites lui _"Mets M6 sur Freebox"_
+Il arrive qu'Alexa ne sache pas à quel appareil elle doit parler. Dans ce cas, précisez qu'il s'agit de la Freebox. Par exemple, au lieu de dire _"Mets M6"_, dites lui _"Mets M6 sur Freebox"_.
+
+Consultez aussi les [commandes vocales disponibles pour Alexa](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Commandes-vocales#pour-alexa).
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
