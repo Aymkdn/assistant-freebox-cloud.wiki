@@ -9,6 +9,7 @@ Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebo
 - [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](#jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
 - [Je peux éteindre mais pas allumer la Freebox](#je-peux-éteindre-mais-pas-allumer-ma-freebox)
 - [La Freebox 4K Mini est-elle supportée ?](#la-freebox-4k-mini-est-elle-support%C3%A9e-)
+- [Pourquoi Google m'allume-t-il ma Freebox 4K Mini ?!](#pourquoi-google-mallume-t-il-ma-freebox-4k-mini-)
 - [Depuis mon passage à la Fibre ça ne marche plus !](#depuis-mon-passage-%C3%A0-la-fibre-%C3%A7a-ne-marche-plus-)
 - [Alexa me dit : « Je n'ai trouvé aucune skill vidéo activée qui puisse faire ce que vous voulez »](#alexa-me-dit---je-nai-trouv%C3%A9-aucune-skill-vid%C3%A9o-activ%C3%A9e-qui-puisse-faire-ce-que-vous-voulez-)
 
@@ -54,6 +55,22 @@ Pour que l'allumage de la Freebox fonctionne, il faut modifier la gestion de l'�
 Non, car la Freebox 4K Mini est une box Android qui est totalement différente de la Révolution, Delta et One. De fait, la solution technique utilisée pour piloter les autres box ne peut pas s'appliquer à la Mini 4K.
 
 Cependant, comme il s'agit d'une box Android, il est possible qu'elle soit nativement pilotable un jour ou l'autre via Google et son écosystème.
+
+## Pourquoi Google m'allume-t-il ma Freebox 4K Mini ?!
+
+La Freebox 4K Mini est une box Android : elle est donc nativement gérée par Google. Pour que vos commandes soient gérées par Google pour votre Freebox Révolution, Delta ou One, il va falloir modifier [vos applets IFTTT](https://ifttt.com/my_applets) pour supprimer le mot-clé "Freebox" et le remplacer par le type de votre Freebox.
+
+Par exemple, modifiez l'applet "Allume la Freebox" pour mettre à la place "Allume la Révolution"** : 
+1. Se rendre sur https://ifttt.com/my_applets
+2. Chercher les applets "Allume la Freebox" :   
+![Capture d'écran de la page My Applets](https://user-images.githubusercontent.com/946315/73469461-a91ab580-4386-11ea-8ff7-5e0b2ec2718c.JPG)
+3. Cliquer sur le bouton "settings" en haut à droite :   
+![Capture du bouton settings](https://user-images.githubusercontent.com/946315/73469522-c51e5700-4386-11ea-8ffa-53f74e676b4d.JPG)
+4. Remplacer la phrase "Allume la Freebox" par "Allume la Révolution" (ou "Allume la Delta", mais pas "Allume la télé", ni "Allume la Freebox Delta") :   
+![Capture](https://user-images.githubusercontent.com/946315/73469821-3f4edb80-4387-11ea-85a0-b6ce0b8a265d.JPG)
+5. Cliquer sur **"Save"*
+
+Maintenant Google devrait allume la bonne Freebox.
 
 ## Depuis mon passage à la Fibre ça ne marche plus !
 
