@@ -60,7 +60,7 @@ Cependant, comme il s'agit d'une box Android, il est possible qu'elle soit nativ
 
 La Freebox 4K Mini est une box Android : elle est donc nativement gérée par Google. Pour que vos commandes soient gérées par Google pour votre Freebox Révolution, Delta ou One, il va falloir modifier [vos applets IFTTT](https://ifttt.com/my_applets) pour supprimer le mot-clé "Freebox" et le remplacer par le type de votre Freebox.
 
-Par exemple, modifiez l'applet "Allume la Freebox" pour mettre à la place "Allume la Révolution"** : 
+Par exemple, modifiez l'applet "Allume la Freebox" pour mettre à la place **"Allume la Révolution"** : 
 1. Se rendre sur https://ifttt.com/my_applets
 2. Chercher les applets "Allume la Freebox" :   
 ![Capture d'écran de la page My Applets](https://user-images.githubusercontent.com/946315/73469461-a91ab580-4386-11ea-8ff7-5e0b2ec2718c.JPG)
@@ -68,9 +68,9 @@ Par exemple, modifiez l'applet "Allume la Freebox" pour mettre à la place "Allu
 ![Capture du bouton settings](https://user-images.githubusercontent.com/946315/73469522-c51e5700-4386-11ea-8ffa-53f74e676b4d.JPG)
 4. Remplacer la phrase "Allume la Freebox" par "Allume la Révolution" (ou "Allume la Delta", mais pas "Allume la télé", ni "Allume la Freebox Delta") :   
 ![Capture](https://user-images.githubusercontent.com/946315/73469821-3f4edb80-4387-11ea-85a0-b6ce0b8a265d.JPG)
-5. Cliquer sur **"Save"*
+5. Cliquer sur **"Save"**
 
-Maintenant Google devrait allume la bonne Freebox.
+Maintenant Google devrait allumer la bonne Freebox.
 
 ## Depuis mon passage à la Fibre ça ne marche plus !
 
