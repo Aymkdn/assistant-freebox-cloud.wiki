@@ -27,7 +27,27 @@ Vous pouvez essayer de relancer l'application **Assistant Cloud** sur le Freesto
 Si vous utilisez Google comme Assistant, vérifiez que le problème n'est pas dû à IFTTT / Google en allant sur https://ifttt.com/activity
    ![Capture](https://user-images.githubusercontent.com/946315/54748009-b72d7080-4bd0-11e9-963e-b3d19873dabe.PNG)
 
-### 4. Vérification de l'adresse IP du Freebox Player
+### 4. Vérification de votre adresse IP publique et ports disponibles
+
+Il se peut que votre adresse IPv4 n'ait pas été correctement détectée.
+Pour la vérifier : 
+* Aller sur http://mafreebox.freebox.fr/login.php
+* Se connecter
+* Double-cliquer sur **"État de la Freebox"**
+* Cliquer sur l'onglet **"État Internet"**
+* Dans **"Adresse IPv4"** vous devez avoir votre IP suivie par une information concernant les ports disponibles
+  ![Capture](https://user-images.githubusercontent.com/946315/73920934-b1af4680-48c6-11ea-9b44-1f3cc1e9898d.JPG)  
+* Se rendre sur https://assistant.kodono.info/freebox/ puis vérifier que l'**adresse IP indiquée correspond**, et que le **port de la Freebox correspond** à la plage de ports disponibles :  
+  ![Capture](https://user-images.githubusercontent.com/946315/73920574-f4245380-48c5-11ea-9c68-c1dd22a3c6cb.JPG)
+  ![Capture](https://user-images.githubusercontent.com/946315/73920634-14eca900-48c6-11ea-864f-a3083d3fbce4.JPG)
+
+Ci-dessus on voit que mon IP correspond (_82.64.24.7_), et que le port (_4692_) de ma Freebox est bien compris entre 0 et 65535.
+
+**Si ce problème arrive régulièrement**, alors il est possible que vous n'ayez pas d'adresse IP fixe. Il faut donc faire deux choses : 
+  1. Se connecter à son espace abonnée Free : https://subscribe.free.fr/login/ — à la rubrique **Ma Freebox**, cliquer sur le lien **Disposez d'une adresse IP Fixe** (un délai de 72h est nécessaire);
+  2. Une fois l'adresse IP fixe établie par Free, vous pouvez la modifier sur votre profil Assistant Cloud.
+
+### 5. Vérification de l'adresse IP du Freebox Player
 
 Il se peut que votre box ait changé d'adresse : 
   1. Aller sur http://mafreebox.freebox.fr/ depuis **UN ORDINATEUR** (cela ne fonctionne pas depuis un mobile ou une tablette) et depuis son réseau local  
@@ -59,16 +79,6 @@ Si la Freebox n'était pas sélectionnée, ou si vous êtes obligé de relancer 
     - Repérer la section qui indique les informations ci-dessous :   
        ![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)  
     - Vérifier que la redirection est bien faite en direction de votre **Freebox Player**, sinon éditer l'entrée et choisir le Freebox Player dans la liste déroulante  
-
-### 5. Vérification de votre adresse IP publique
-
-Se rendre sur https://assistant.kodono.info/freebox/ et sur https://ip.lafibre.info/ afin de vérifier que l'adresse IPv4 est la même : 
-![Capture comparative entre les deux sites des IPv4](https://user-images.githubusercontent.com/946315/71782631-a4a7ea80-2fdc-11ea-8f18-b59dab1fe575.JPG)
-
-
-S'il y a une différence, il est possible que vous n'ayez pas d'adresse IP fixe. Il faut donc faire deux choses : 
-  1. Se connecter à son espace abonnée Free : https://subscribe.free.fr/login/ — à la rubrique **Ma Freebox**, cliquer sur le lien **Disposez d'une adresse IP Fixe** (un délai de 72h est nécessaire);
-  2. Une fois l'adresse IP fixe établie par Free, vous pouvez la modifier sur votre profil.
 
 ### 6. Vérification du port de redirection
 
