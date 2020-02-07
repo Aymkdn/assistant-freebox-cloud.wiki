@@ -49,7 +49,6 @@ Des mots-clés qui permettent des actions spéciales :
 - `downLong`: simule un appui _long_ sur la touche <kbd>flèche bas</kbd> de la télécommande
 - `leftLong` : simule un appui _long_ sur la touche <kbd>flèche gauche</kbd> de la télécommande
 - `rightLong` : simule un appui _long_ sur la touche <kbd>flèche droite</kbd> de la télécommande
-- `freeLong` : simule un appui _long_ sur la touche <kbd>Free</kbd> de la télécommande
 - `waitXXXX` : enclenche un timer de XXXX millisecondes
 - `zappe sur ABC` ou `zappe sur la 123` :h permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 (exemple : `freebox_zappe sur la 1` ou `freebox_zappe sur TF1`)
 - `zappelong sur ABC` ou `zappelong sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 en faisant un appui long sur la touche (typiquement cela est utilisé pour le changement de chaine dans "Les Chaines Canal")
