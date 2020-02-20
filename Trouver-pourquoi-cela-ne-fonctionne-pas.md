@@ -49,36 +49,28 @@ Ci-dessus on voit que mon IP correspond (_82.64.24.7_), et que le port (_4692_) 
 
 ### 5. Vérification de l'adresse IP du Freebox Player
 
-Il se peut que votre box ait changé d'adresse : 
-  1. Aller sur http://mafreebox.freebox.fr/ depuis **UN ORDINATEUR** (cela ne fonctionne pas depuis un mobile ou une tablette) et depuis son réseau local  
-  2. Se connecter (afin d'accéder à l'interface Web de la Freebox)  
-  3. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
-  4. Aller dans **Gestion des ports**
-  5. Repérer la section qui indique les informations ci-dessous : 
-      ![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)
-  6. Vérifier que la redirection est bien faite en direction de votre **Freebox Player**, sinon éditer l'entrée et choisir le Freebox Player dans la liste déroulante 
+1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local **et depuis un ordinateur** (cela ne fonctionne pas depuis un smartphone ou une tablette)
+2. Se connecter (afin d'accéder à l'interface Web de la Freebox) : si le mot de passe n'est pas connu, cliquer sur _"J'ai perdu mon mot de passe"_  
+  ![Capture d'écran de la page de connexion de Freebox OS](https://user-images.githubusercontent.com/946315/67637621-9d79a780-f8dc-11e9-979a-3daa974bed36.JPG)
+3. Double-cliquer sur **Périphériques Réseau** :  
+![Capture d'écran de l'interface de Freebox OS avec la partie Périphériques Réseau en surbrillance](https://user-images.githubusercontent.com/946315/74930034-139aa080-53dd-11ea-880b-f1f15af2cf67.png)
+4. Chercher votre Freebox puis double-cliquer dessus :   
+![Capture](https://user-images.githubusercontent.com/946315/74930162-4c3a7a00-53dd-11ea-9344-1cfb7093c51b.png)
+5. Cliquer sur l'onglet **Connectivité** puis repérer l'adresse _joignable_ et _active_ qui **commence par 192.168.** :   
+![Capture](https://user-images.githubusercontent.com/946315/74930321-9cb1d780-53dd-11ea-9a68-371fc2597859.png)
+6. Bien **noter l'adresse** (dans cet exemple il va s'agir de _192.168.0.33_), puis fermer la fenêtre.
+7. Double-cliquer sur **Paramètres de la Freebox**   
+![Capture d'écran de l'interface de Freebox OS avec la partie Paramètres de la Freebox en surbrillance](https://user-images.githubusercontent.com/946315/67637651-e7fb2400-f8dc-11e9-8d5f-513076e0c3ee.JPG)
+8. Cliquer sur l'onglet **Mode avancé**  
+9. Double-cliquer sur **Gestion des ports**  
+![Capture d'écran de l'interface de Freebox OS avec la partie Gestion des ports en surbrillance](https://user-images.githubusercontent.com/946315/67637677-34466400-f8dd-11e9-8192-0a3bb3cb7cf6.JPG)
+10. Repérer la section qui indique les informations ci-dessous :   
+![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)
+11. Cliquer sur l'icône pour modifier, puis vérifier que dans **IP Destination** vous avez la **même chose que l'adresse notée à l'étape 5 et 6** (dans notre exemple, il s'agit de _192.168.0.33_)   
+![Capture d'écran de l'interface de Freebox OS avec les champs d'ajout de redirection qui sont remplis](https://user-images.githubusercontent.com/946315/67637737-cf3f3e00-f8dd-11e9-9b66-c4bb5d839246.JPG)
+12. Si l'adresse est différente, alors modifier **IP Destination** avec la bonne information, puis enregistrer.
 
-##### Mettre un bail statique au Player
-
-Si la Freebox n'était pas sélectionnée, ou si vous êtes obligé de relancer l'application du Freestore après chaque redémarrage, alors il faut s'assurer que le Freebox Player à un bail statique : 
-  1. Aller sur http://mafreebox.freebox.fr/ depuis **UN ORDINATEUR** (cela ne fonctionne pas depuis un mobile ou une tablette), et depuis son réseau local
-  2. Se connecter (afin d'accéder à l'interface Web de la Freebox)  
-  3. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
-  4. Aller dans **DHCP**
-  5. Cliquer sur l'onglet **Baux Actifs**
-  6. Chercher la ligne avec le Freebox Player puis noter l'adresse IP, et vérifier que la colonne **Baux Statique** indique **Non** : il faudra retenir l'**adresse MAC** (qui contient des ":") et l'**adresse IP** (qui contient des ".")
-       ![Capture](https://user-images.githubusercontent.com/946315/55287619-95d83b80-53ab-11e9-9b08-e51b40394ab7.PNG)
-  7. Cliquer sur l'onglet **Baux Statiques**
-  8. Cliquer sur **Ajouter un bail DHCP statique**
-  9. Dans **Adresse MAC**, sélectionner le Freebox Player (en s'assurant que l'adresse MAC correspond à celle repérée dans l'onglet **Baux Actifs**)    
-        ![Capture](https://user-images.githubusercontent.com/946315/55287639-f10a2e00-53ab-11e9-8aba-eb7bbfa2d419.PNG)
-  10. Cliquer sur **Sauvegarder** puis **redémarrer le Freebox Player**
-  11. Finalement, refaire les étapes du paragraphe précédent, c'est-à-dire :  
-    - Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**  
-    - Aller dans **Gestion des ports**  
-    - Repérer la section qui indique les informations ci-dessous :   
-       ![Capture](https://user-images.githubusercontent.com/946315/55190715-aff1fe00-51a0-11e9-8e2f-d03840661a0a.PNG)  
-    - Vérifier que la redirection est bien faite en direction de votre **Freebox Player**, sinon éditer l'entrée et choisir le Freebox Player dans la liste déroulante  
+Si vous constatez que ce problème se répète souvent, alors il peut être nécessaire de [mettre un bail statique à votre Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Mettre-un-bail-statique-au-Player).
 
 ### 6. Vérification du port de redirection
 
