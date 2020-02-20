@@ -30,6 +30,10 @@ Cette collecte est nécessaire pour plusieurs raisons :
   * détecter les abus que certaines personnes tenteraient sur le serveur
   * détecter les commandes incorrectes afin d'améliorer le service
 
+## Tchat en direct
+
+Afin de pouvoir mieux assister les utilisateurs, il y a un tchat en direct d'installé. Il s'agit d'un service fourni par la société [SmartSupp](https://www.smartsupp.com/). Lorsque vous vous rendez sur https://assistant.kodono.info/freebox/ certaines données sont collectées par cette société. De plus, lorsque vous me parlez en direct sur le tchat, [SmartSupp](https://www.smartsupp.com/) va capturer notre conversation. Pour en savoir plus, se reporter [à leur politique de confidentialité](https://www.smartsupp.com/help/privacy/).
+
 ## Qu'en est-il des cookies ?
 
 Un cookie est utilisé afin de conserver votre session lorsque vous vous connectez sur le site https://assistant.kodono.info/freebox/.
