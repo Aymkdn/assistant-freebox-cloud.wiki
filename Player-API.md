@@ -103,6 +103,9 @@ Cette action allumera automatiquement le player s'il ne l'est pas déjà. L'`uui
 > POST https://mafreebox.freebox.fr/api/v6/player/PLAYER_ID/api/PLAYER_API_VERSION/control/open  
 > { "url": "tv://?uuid=uuid-webtv-XXXX" }  
 
+Il est également possible d'envoyer un numéro de chaine :
+> { "url": "tv://?channel=6" }  
+
 Réponse :
 ```json
 {
