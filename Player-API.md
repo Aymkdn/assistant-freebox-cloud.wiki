@@ -109,9 +109,11 @@ Retourne les centaines de chaines avec leur `uuid` :
 }
 ```
 
-## Zapper sur une chaine
+## Lancer un média
 
-Cette action allumera automatiquement le player s'il ne l'est pas déjà. L'`uuid` de la chaine est fourni par `https://mafreebox.freebox.fr/api/v6/tv/channels/`.
+Cette action allumera automatiquement le player s'il ne l'est pas déjà.
+
+Pour les chaines de TV, l'`uuid` est fourni par `https://mafreebox.freebox.fr/api/v6/tv/channels/`.
 
 > POST https://mafreebox.freebox.fr/api/v6/player/PLAYER_ID/api/PLAYER_API_VERSION/control/open  
 > { "url": "tv://?uuid=uuid-webtv-XXXX" }  
