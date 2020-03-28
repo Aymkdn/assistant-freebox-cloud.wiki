@@ -49,7 +49,7 @@ Réponse quand le player est éteint :
 }
 ```
 
-Réponse quand le player est allumé :
+Réponse quand le player est allumé sur une chaine :
 ```json
 {
     "result": {
@@ -64,6 +64,19 @@ Réponse quand le player est allumé :
     "success": true
 }
 ```
+
+### Paramètres
+
+Ces paramètres varient selon où on se trouve (tests faits avec une Révolution) : 
+* Pour une chaine de TV : `"package": "fr.freebox.tv"`, `"package_id": 28`, et `"cur_url":tv://?bouquetId=675&channel=7`
+* Dans les menus : `"package_id":21`, `"package":"fr.freebox.home"`, tandis que `cur_url` varie (par exemple sur l'icône Netflix : `home://?highlight=app%3Acom.netflix%3Fsource_type%3D2`, ou icône "Mes Vidéos" `home://?highlight=filebrowser%3A%2F%2F%3Funiverse%3Dvideo`)
+* Dans "Mes Enregistrements", `"package_id":26`, `"package":"fr.freebox.pvr"` et `cur_url` est vide
+* Dans "Freebox Replay", `"package_id":24`, `"package":"fr.freebox.vodlauncher"` et `cur_url` est vide ; `cur_url` va prendre une valeur selon le programme dans lequel on se rend (par exemple dans "MyTF1" `"cur_url":"vodservice://replay?currentSelectedService=42"`)
+* Dans "Netflix", `"package_id":35`, `"package":"com.netflix"` et `cur_url` est vide
+* Dans le "Guide des Programmes", `"package_id":29`, `"package":"fr.freebox.epg"` et `cur_url` est vide
+* Pendant la lecture d'un enregistrement, `"package_id":6`, `"package":"fr.freebox.mediaplayer"` et `cur_url` est vide
+* Dans "Mes Vidéos", `"package_id":31`, `"package":"fr.freebox.filebrowser"` et `cur_url` est vide ; mais lorsqu'on lit une vidéo du disque dur `cur_url` va indiquer tout un tas de paramètres sur la vidéo
+* Dans "Système" > "Information Freebox", on aura `"package_id":2`, `"package":"fr.freebox.freeboxinfo"` et `cur_url` est vide
 
 ## Récupération des chaines avec leur `uuid`
 
@@ -105,6 +118,15 @@ Cette action allumera automatiquement le player s'il ne l'est pas déjà. L'`uui
 
 Il est également possible d'envoyer un numéro de chaine :
 > { "url": "tv://?channel=6" }  
+
+Ou un service de Replay (par exemple "MYTF1") : 
+> { "url": "vodservice://replay?currentSelectedService=42" }
+
+Ou une radio (par exemple "Radio FG") :
+> { "url": "radio://?currentPathString=%5B%7B%22defaults%22%3A%7B%22parentDatas%22%3A%7B%22directory_content_url%22%3A%22root.json%22%2C%22name%22%3A%22Radios%22%2C%22type%22%3A%22root%22%7D%2C%22currentName%22%3A%22Radios musicales%22%7D%2C%22title%22%3A%22Radios%22%2C%22url%22%3A%22file%3A%2F%2F%2Fusr%2Fshare%2Ffbxqmlapps%2Fradio%2Fviews%2Fradio_page.qml%22%7D%2C%7B%22defaults%22%3A%7B%22parentDatas%22%3A%7B%22directory_content%22%3Anull%2C%22directory_content_count%22%3A19%2C%22directory_content_global_count%22%3A124%2C%22directory_content_global_item_count%22%3A105%2C%22directory_content_item_count%22%3A0%2C%22directory_content_subdir_count%22%3A19%2C%22directory_content_url%22%3A%2219.json%22%2C%22name%22%3A%22Radios musicales%22%2C%22priv%22%3A%7B%22logos%22%3A%5B%7B%22images%22%3A%5B%7B%22height%22%3A%22160%22%2C%22url%22%3A%22logo_2494_1340821817_x160.png%22%2C%22width%22%3Anull%7D%2C%7B%22height%22%3A%22196%22%2C%22url%22%3A%22logo_2494_1340821817_x196.png%22%2C%22width%22%3Anull%7D%2C%7B%22height%22%3A%2280%22%2C%22url%22%3A%22logo_2494_1340821817_x80.png%22%2C%22width%22%3Anull%7D%5D%2C%22ratio%22%3A%5B196%2C196%5D%2C%22type%22%3A%22logo%22%7D%5D%2C%22icon%22%3A%22http%3A%2F%2F172.18.2.31%2Fradiostore%2Fimgs%2Flogo_2494_1340821817_x160.png%22%7D%2C%22type%22%3A%22directory%22%2C%22weight%22%3A76%7D%2C%22currentName%22%3A%22Dance%2FElectro%22%7D%2C%22title%22%3A%22Radios musicales%22%2C%22url%22%3A%22file%3A%2F%2F%2Fusr%2Fshare%2Ffbxqmlapps%2Fradio%2Fviews%2Fradio_page.qml%22%7D%2C%7B%22defaults%22%3A%7B%22parentDatas%22%3A%7B%22directory_content%22%3Anull%2C%22directory_content_count%22%3A9%2C%22directory_content_global_count%22%3A9%2C%22directory_content_global_item_count%22%3A9%2C%22directory_content_item_count%22%3A9%2C%22directory_content_subdir_count%22%3A0%2C%22directory_content_url%22%3A%222.json%22%2C%22name%22%3A%22Dance%2FElectro%22%2C%22priv%22%3A%7B%22logos%22%3Anull%7D%2C%22type%22%3A%22directory%22%2C%22weight%22%3A76%7D%2C%22currentName%22%3A%22Radio FG%22%7D%2C%22title%22%3A%22Dance%2FElectro%22%2C%22url%22%3A%22file%3A%2F%2F%2Fusr%2Fshare%2Ffbxqmlapps%2Fradio%2Fviews%2Fradio_page.qml%22%7D%5D"
+
+Ou une vidéo de votre Disque Dur (par exemple le fichier "Big.Little.Lies.S02E03.720p.WEB.h264-TBS[eztv].mkv" qui se trouve dans "TV" > "BIG LITTLE LIES") – [référence](https://dev.freebox.fr/sdk/os/fs/) : 
+> { "url" : "filebrowser://?currentPathString=%5B%7B%22defaults%22%3A%7B%22nid%22%3A%22fbx-fs%3A%2F%2Ffreebox-gw%253A8091%2FL0Rpc3F1ZSBkdXI%253D%2FL0Rpc3F1ZSBkdXIvVmlkw6lvcw%253D%253D%22%2C%22profileId%22%3A1%2C%22title%22%3A%22Mes vidéos%22%2C%22savedNid%22%3A%22fbx-fs%3A%2F%2Ffreebox-gw%253A8091%2FL0Rpc3F1ZSBkdXI%253D%2FL0Rpc3F1ZSBkdXIvVmlkw6lvcy9UVg%253D%253D%22%7D%2C%22title%22%3A%22Mes vidéos%22%2C%22url%22%3A%22file%3A%2F%2F%2Fusr%2Fshare%2Ffbxqmlapps%2Ffilebrowser%2Fviews%2Fdirectory_page.qml%22%7D%2C%7B%22defaults%22%3A%7B%22nid%22%3A%22fbx-fs%3A%2F%2Ffreebox-gw%253A8091%2FL0Rpc3F1ZSBkdXI%253D%2FL0Rpc3F1ZSBkdXIvVmlkw6lvcy9UVg%253D%253D%22%2C%22profileId%22%3A1%2C%22title%22%3A%22TV%22%2C%22savedNid%22%3A%22fbx-fs%3A%2F%2Ffreebox-gw%253A8091%2FL0Rpc3F1ZSBkdXI%253D%2FL0Rpc3F1ZSBkdXIvVmlkw6lvcy9UVi9CSUcgTElUVExFIExJRVM%253D%22%7D%2C%22title%22%3A%22TV%22%2C%22url%22%3A%22file%3A%2F%2F%2Fusr%2Fshare%2Ffbxqmlapps%2Ffilebrowser%2Fviews%2Fdirectory_page.qml%22%7D%2C%7B%22defaults%22%3A%7B%22nid%22%3A%22fbx-fs%3A%2F%2Ffreebox-gw%253A8091%2FL0Rpc3F1ZSBkdXI%253D%2FL0Rpc3F1ZSBkdXIvVmlkw6lvcy9UVi9CSUcgTElUVExFIExJRVM%253D%22%2C%22profileId%22%3A1%2C%22title%22%3A%22BIG LITTLE LIES%22%2C%22savedNid%22%3A%22fbx-fs%3A%2F%2Ffreebox-gw%253A8091%2FL0Rpc3F1ZSBkdXI%253D%2FL0Rpc3F1ZSBkdXIvVmlkw6lvcy9UVi9CSUcgTElUVExFIExJRVMvQmlnLkxpdHRsZS5MaWVzLlMwMkUwMy43MjBwLldFQi5oMjY0LVRCU1tlenR2XS5ta3Y%253D%22%7D%2C%22title%22%3A%22BIG LITTLE LIES%22%2C%22url%22%3A%22file%3A%2F%2F%2Fusr%2Fshare%2Ffbxqmlapps%2Ffilebrowser%2Fviews%2Fdirectory_page.qml%22%7D%5D"
 
 Réponse :
 ```json
