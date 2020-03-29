@@ -13,7 +13,7 @@ Lors de l'inscription sur le site https://assistant.kodono.info/freebox/, et sui
 * **Adresse IP**
     - Votre IP est utilisée pour que le service sache où il doit rediriger les commandes
 * **Port**
-    - Une *entrée* est ouverte sur votre Freebox Serveur qui permet à Assistant Cloud de pouvoir accéder jusqu'à votre Freebox Player
+    - Une *entrée* est ouverte sur votre Freebox Serveur qui permet à Assistant Cloud de pouvoir accéder jusqu'à votre Freebox Player (seul le serveur d'Assistant Cloud peut se connecter à ce port).
 
 Toutes ces informations sont nécessaires au bon fonctionnement du service.
 
