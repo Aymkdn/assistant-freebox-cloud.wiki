@@ -20,7 +20,9 @@ Vérifiez que le **code télécommande est correct** (cela arrive très souvent 
 
 ### 2. Relancer l'application du Freestore
 
-Vous pouvez essayer de relancer l'application **Assistant Cloud** sur le Freestore depuis le Freebox Player et vérifiez si cela refonctionne. Si vous êtes obligé de faire ça à chaque redémarrage de la Freebox, alors [mettre un bail statique au Player](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Trouver-pourquoi-cela-ne-fonctionne-pas#mettre-un-bail-statique-au-player).
+Vous pouvez essayer de relancer l'application **Assistant Cloud** sur le Freestore depuis le Freebox Player et vérifiez si cela refonctionne. Pour ce faire, [suivez cette procédure](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Reconfigurer-la-Freebox#solution).
+
+Si vous êtes obligé de faire ça à chaque redémarrage de la Freebox, alors [mettre un bail statique au Player](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Trouver-pourquoi-cela-ne-fonctionne-pas#mettre-un-bail-statique-au-player).
 
 ### 3. Vérification de IFTTT (pour Google uniquement)
 
