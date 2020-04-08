@@ -1,6 +1,9 @@
 # Page d'aide pour le contrôle de la Freebox à la voix
 
-Posez vos questions en [cliquant ici](https://github.com/Aymkdn/assistant-freebox-cloud/issues/new) (un compte Github est nécessaire pour pouvoir poster des questions ainsi qu'un niveau minimum en anglais)… Sinon, vous pouvez me contacter par email sur assistant@kodono.info
+Des questions ?
+* Posez-les **dans le tchat** sur la page https://assistant.kodono.info/freebox/
+* Ou via [le forum](https://github.com/Aymkdn/assistant-freebox-cloud/issues/new) (un compte Github est nécessaire pour pouvoir poster des questions ainsi qu'un niveau minimum en anglais)
+* Ou par email sur assistant@kodono.info
 
 # Questions fréquentes
 
