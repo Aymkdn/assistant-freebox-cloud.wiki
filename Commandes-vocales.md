@@ -28,6 +28,6 @@ Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possi
 > Alexa, baisse / diminue le son / volume (de la Freebox)  
 > Alexa, monte / augmente le son / volume (de la Freebox)  
 > Alexa, mets sur pause (la Freebox)  
-> Alexa, mets en lecture (la Freebox)
+> Alexa, mets lecture / remets lecture / reprends la lecture (sur la Freebox)
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
