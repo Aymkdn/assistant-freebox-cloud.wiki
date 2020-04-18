@@ -7,3 +7,5 @@
 5. Il va falloir s'identifier sur le site Assistant Cloud pour Freebox qui s'est ouvert
 6. Une fois correctement identifié, fermer la fenêtre, puis cliquer sur **"Détecter des appareils"**  
    ![Capture d'écran montrant le bouton sur lequel il faut cliquer](https://user-images.githubusercontent.com/946315/70394056-57daef00-19f1-11ea-8032-ca0bced9db25.JPG)
+
+À noter qu'il arrive qu'Alexa indique qu'aucun appareil n'a été détectée. Dans ce cas, aller dans "Appareils" > "Tous les appareils" de l'application Alexa, et vérifier si la Freebox n'apparait pas déjà. Si ce n'est pas le cas, essayez de désactiver et réactiver la skill.
