@@ -219,26 +219,3 @@ media_control_stream_args = {"stream": media_control_stream, "type": "stream"}
 ```javascript
 {"args": media_control_stream_args, "cmd": "pause"}
 ```
-
-## Changer les droits
-
-À noter qu'il est possible de changer les droits d'une application en utilisant le mot de passe de Freebox OS – ainsi on pourrait donner les droits `player` à une application.
-
-> POST https://mafreebox.freebox.fr/api/v6/login/request_perms/  
-> {  
->  "password": "fa0c29b41d6c7adf74090dde053c0d295859de66",  
->   "permissions": {  
->    "player": true  
->   }  
-> }
-
-Le `password` doit être formé de la façon suivante : 
-```javascript
-// javascript en utilisant https://gist.github.com/Seldaek/1730205 pour Crypto.sha1_hmac
-var password = Crypto.sha1_hmac("BS>@45D7=.0&" + session_token + "%3]4vXy24", sha1(password_salt + user_password))
-```
-
-Concernant les paramètres : 
-  - Avec https://mafreebox.freebox.fr/api/v6/login/session/ qui va permettre de récupérer `session_token` et `password_salt`.  
-  - `user_password` étant le mot de passe de l'utilisateur pour se connecter à Freebox OS.  
-  - `"BS>@45D7=.0&"` et `"%3]4vXy24"` sont des chaines statiques.
