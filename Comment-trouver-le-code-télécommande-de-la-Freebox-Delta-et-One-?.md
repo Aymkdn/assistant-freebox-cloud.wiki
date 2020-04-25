@@ -8,4 +8,4 @@ Voici les étapes à suivre pour trouver le code télécommande de la Freebox De
 5. Le code est inscrit sur la droite, à côté du libellé **"Code Télécommande réseau :"**   
 ![Image montrant l'écran de la Freebox avec une flèche qui pointe vers l'emplacement du code télécommande](https://user-images.githubusercontent.com/946315/67633010-ea448a80-f8aa-11e9-895b-d29d2157d9ba.JPG)
 
-(visuels pris sur [https://blanquer.org/freebox/](https://blanquer.org/freebox/))
+<sub><sup>(visuels pris sur [https://blanquer.org/freebox/](https://blanquer.org/freebox/))</sup></sub>
