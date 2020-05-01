@@ -16,7 +16,7 @@ Si l'assistant répond bien à vos injonctions, alors il va falloir creuser un p
 
 ### 1. Vérification du code télécommande
 
-Vérifiez que le **code télécommande est correct** (cela arrive très souvent que les gens se trompent). Si vous vous êtes trompé, vous pouvez le modifier sur [votre profil](https://assistant.kodono.info/freebox/).
+Vérifiez que le **code télécommande est correct** (cela arrive très souvent que les gens se trompent) : [consultez cette page pour le trouver](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Comment-trouver-le-code-t%C3%A9l%C3%A9commande-la-Freebox-%3F). Si vous vous êtes trompé, vous pouvez le modifier sur [votre profil](https://assistant.kodono.info/freebox/).
 
 ### 2. Relancer l'application du Freestore
 
