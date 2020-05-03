@@ -9,6 +9,6 @@
 4. Ensuite, cliquer sur **"Continuer"**  
    ![continuer](https://user-images.githubusercontent.com/946315/78421415-bccceb80-7657-11ea-848e-964c32bdf700.jpg)
 5. Entrer le code d'activation<span><span><span>… Celui-ci se trouve sur https://assistant.kodono.info/freebox/</span></span></span> :  
-   ![code](https://user-images.githubusercontent.com/946315/78421459-2220dc80-7658-11ea-8bec-b03b83d3f1d2.png)
+   ![code](https://user-images.githubusercontent.com/946315/78421459-2220dc80-7658-11ea-8bec-b03b83d3f1d2.png)</span></span></span>
    ![code_activation](https://user-images.githubusercontent.com/946315/78421461-28af5400-7658-11ea-9aeb-17917098e9a2.jpg)
 6. Votre Freebox devrait avoir été reconfigurée !
