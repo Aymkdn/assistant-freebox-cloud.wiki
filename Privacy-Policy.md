@@ -34,6 +34,18 @@ Cette collecte est nécessaire pour plusieurs raisons :
 
 Afin de pouvoir mieux assister les utilisateurs, il y a un tchat en direct d'installé. Il s'agit d'un service fourni par la société [SmartSupp](https://www.smartsupp.com/). Lorsque vous vous rendez sur https://assistant.kodono.info/freebox/ certaines données sont collectées par cette société. De plus, lorsque vous me parlez en direct sur le tchat, [SmartSupp](https://www.smartsupp.com/) va capturer notre conversation. Pour en savoir plus, se reporter [à leur politique de confidentialité](https://www.smartsupp.com/help/privacy/).
 
+## Les droits de l'application sur FreeboxOS
+
+Dans les applications installés sur votre Freebox (http://mafreebox.freebox.fr > "Paramètres de la Freebox" > "Mode Avancé" > "Gestion des Accès" > "Applications"), vous pourriez avoir (disponible à partir de la v3) une application appelée **"Assistant Cloud App (Freebox)"**.
+
+À savoir : 
+  - Les droits de cette application sont les **droits par défaut donnés par Free**, et il **n'est pas possible** de les modifier de façon programmatique… Cela signifie que je ne peux pas demander moins de droits !
+  - L'application a des droits tels que "Accès au journal d'appels" et "Accès à la base de contacts de la Freebox" : veuillez noter qu'**en aucun cas** je n'utilise ces informations ! Vous pouvez tout à fait décocher ces cases.
+
+Cette application ne sera utilisée qu'à partir de la v4 du site Web afin de proposer des fonctionnalités avancées (comme lancer une radio, lancer une chaine avec la TV éteinte, etc). Et pour la faire fonctionner, elle n'aura besoin que du droit "Contrôle du Freebox Player". Une information spécifique sera fournie sur le site au moment de sa disponibilité.
+
+Concernant les droits donnés par défaut à l'application, je vous invite à aller vous plaindre sur le bugtracker de Free : https://dev.freebox.fr/bugs/task/30558
+
 ## Qu'en est-il des cookies ?
 
 Un cookie est utilisé afin de conserver votre session lorsque vous vous connectez sur le site https://assistant.kodono.info/freebox/.
