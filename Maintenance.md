@@ -1,3 +1,3 @@
 # Pourquoi le site est en maintenance ?
 
-En date du 10 mai 2020, la version 3 du site est en cours de déploiement, et avec elle une nouvelle application pour le Freestore. Le site sera de nouveau accessible lorsque Free aura accepté la nouvelle version de l'application Freestore **probablement mardi 12 mai au plus tard**.
+En date du 10 mai 2020, la version 3 du site est en cours de déploiement, et avec elle une nouvelle application pour le Freestore. Le site sera de nouveau accessible lorsque Free aura accepté la nouvelle version de l'application Freestore (**probablement mardi 12 mai au plus tard**).
