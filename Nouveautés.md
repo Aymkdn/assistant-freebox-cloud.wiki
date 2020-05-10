@@ -1,5 +1,13 @@
 # Nouveautés
 
+**11 mai 2020**
+  
+  - Version 3 en ligne
+  - Nouveau parcours de configuration
+  - Nouvelle section d'aide interactive
+  - Nouvelle application sur le Freestore qui devrait être plus performante
+  - Une application sur FreeboxOS est désormais installée (mais pas encore utilisée – pour préparer la v4)
+
 **28 janvier 2020**
 
   - Correction de plusieurs bugs liés à iOS et la Skill Alexa
