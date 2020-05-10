@@ -17,7 +17,7 @@
   ![Capture d'écran de l'interface de Freebox OS avec la partie Gestion des ports en surbrillance](https://user-images.githubusercontent.com/946315/67637677-34466400-f8dd-11e9-8192-0a3bb3cb7cf6.JPG)
 10. Une ligne comme celle ci-dessous doit apparaitre <span><span><span></span></span></span> :    
    a. Dans la colonne **"IP Source"** vous devez avoir **37.187.125.171**   
-   b. Dans la colonne **"Redirection"**, le nombre qui suit **WAN** est votre **numéro de port** (dans cet exemple il s'agit de _44137_)  
+   b. Dans la colonne **"Redirection"**, le nombre qui suit **WAN** est votre **numéro de port** (dans cet exemple il s'agit de _44137_) <span><span><span></span></span></span>  
    c. Cliquer sur **l'icône pour éditer la ligne**   
    ![Capture d'écran de l'interface](https://user-images.githubusercontent.com/946315/81495898-ec54c080-92b3-11ea-96a3-7e5207b1d8f2.png)
 
