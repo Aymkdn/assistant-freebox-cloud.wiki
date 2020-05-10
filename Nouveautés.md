@@ -1,5 +1,3 @@
-# Nouveautés
-
 **11 mai 2020**
   
   - Version 3 en ligne
