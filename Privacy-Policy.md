@@ -39,7 +39,7 @@ Afin de pouvoir mieux assister les utilisateurs, il y a un tchat en direct d'ins
 Dans les applications installés sur votre Freebox (http://mafreebox.freebox.fr > "Paramètres de la Freebox" > "Mode Avancé" > "Gestion des Accès" > "Applications"), vous pourriez avoir (disponible à partir de la v3) une application appelée **"Assistant Cloud App (Freebox)"**.
 
 À savoir : 
-  - Les droits de cette application sont les **droits par défaut donnés par Free**, et il **n'est pas possible** de les modifier de façon programmatique… Cela signifie que je ne peux pas demander moins de droits !
+  - Les permissions de cette application sont celles **par défaut données par Free**, et il **n'est pas possible** de les modifier de façon programmatique… Cela signifie que je ne peux pas en demander moins !
   - L'application a des droits tels que "Accès au journal d'appels" et "Accès à la base de contacts de la Freebox" : veuillez noter qu'**en aucun cas** je n'utilise ces informations ! Vous pouvez tout à fait décocher ces cases.
 
 Cette application ne sera utilisée qu'à partir de la v4 du site Web afin de proposer des fonctionnalités avancées (comme lancer une radio, lancer une chaine avec la TV éteinte, etc). Et pour la faire fonctionner, elle n'aura besoin que du droit "Contrôle du Freebox Player". Une information spécifique sera fournie sur le site au moment de sa disponibilité.
