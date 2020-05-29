@@ -154,9 +154,9 @@ Réponse :
 }
 ```
 
-## Définir le volume (PAS ENCORE DISPONIBLE ?!)
+## Définir le volume
 
-_L'API ci-dessous a été trouvée dans un code Python, mais ne semble pas encore être implémentée… Peut-être dans une future version ?_
+_L'API ci-dessous a été trouvée dans un code Python, mais n'est pas encore disponible pour la Freebox Révolution ; cependant elle pourrait être disponible pour la Freebox Delta (à vérifier)_
 
 > PUT https://mafreebox.freebox.fr/api/v6/player/PLAYER_ID/api/PLAYER_API_VERSION/control/volume  
 > { "volume":50 }  
@@ -166,9 +166,9 @@ Ou :
 > PUT https://mafreebox.freebox.fr/api/v6/player/PLAYER_ID/api/PLAYER_API_VERSION/control/volume  
 > { "mute":true }  
 
-## Contrôle de la lecture (PAS ENCORE DISPONIBLE ?!)
+## Contrôle de la lecture
 
-_L'API partielle ci-dessous a été trouvée dans un code Python, mais ne semble pas encore être implémentée… Peut-être dans une future version ?_
+_L'API partielle ci-dessous a été trouvée dans un code Python, mais n'est pas encore disponible pour la Freebox Révolution ; cependant elle pourrait être disponible pour la Freebox Delta (à vérifier)_
 
 > POST https://mafreebox.freebox.fr/api/v7/player/PLAYER_ID/api/PLAYER_API_VERSION/control/mediactrl   
 > {
