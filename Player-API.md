@@ -219,3 +219,7 @@ media_control_stream_args = {"stream": media_control_stream, "type": "stream"}
 ```javascript
 {"args": media_control_stream_args, "cmd": "pause"}
 ```
+
+## Associer une chaine avec un numéro de chaine
+
+Voir https://github.com/Aymkdn/assistant-freebox-cloud/issues/113#issuecomment-669188691
