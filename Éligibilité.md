@@ -2,6 +2,9 @@
 
 Ces Freebox sont basées sur Android TV, et Free ne fournit pas de moyen pour pouvoir les contrôler. Ainsi elles ne sont pas éligibles pour fonctionner avec Assistant Cloud.
 
+Tout espoir n'est pas perdu puisqu'un développeur Free a suggéré qu'il sera un jour possible de contrôler nativement la Freebox Pop par la voix…
+Aussi, puisque ce sont des Android TV, elles pourraient être un jour nativement contrôlable par Google.
+
 ## Pourquoi la Freebox v5 et Freebox Crystal ne sont pas compatibles ?
 
 Ce sont de très vieilles Freebox qui ne sont plus maintenues.
