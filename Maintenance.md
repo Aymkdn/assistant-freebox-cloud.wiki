@@ -1,3 +1,5 @@
+**FERMETURE DU SITE PENDANT QUELQUES JOURS**
+
 Le site de IFTTT (que les utilisateurs de Google doivent utiliser pour leurs commandes vocales) a changé durant la nuit du 9 au 10 septembre 2020… Désormais il y a une limite de 3 commandes vocales qui peuvent être créées gratuitement (alors qu'il en faut au moins 10 pour bien piloter sa Freebox avec Google).
 
 Ce changement (non annoncé) de leur part à un impact très négatif sur ce site ! En attendant que je trouve une solution, je ferme le site.
