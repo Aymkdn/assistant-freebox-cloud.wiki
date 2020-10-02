@@ -121,6 +121,9 @@ Pour les chaines de TV, l'`uuid` est fourni par `https://mafreebox.freebox.fr/ap
 Il est également possible d'envoyer un numéro de chaine :
 > { "url": "tv://?channel=6" }  
 
+Pour allumer la TV avec la dernière chaine :
+> { "url": "tv://" }  
+
 Ou un service de Replay (par exemple "MYTF1") : 
 > { "url": "vodservice://replay?currentSelectedService=42" }
 
