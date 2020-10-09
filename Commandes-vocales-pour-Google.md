@@ -1,14 +1,16 @@
-_Les commandes vocales pour Google sont définies au moment de la création des applets IFTTT... elles peuvent donc varier si vous les avez modifiées._
+_Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possibles puisqu'elles seront interprétées par Google._
 
-Vous devez prononcer **exactement** la même phrase pour que Google comprenne. Par exemple, si vous oubliez de préciser "Freebox", la commande ne va pas marcher.
+Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
 > OK Google, allume la Freebox  
 > OK Google, éteins la Freebox  
-> OK Google, allume la Freebox et zappe sur …  
-> OK Google, zappe sur …  
-> OK Google, coupe le son de la Freebox  
-> OK Google, remets le son de la Freebox  
-> OK Google, baisse le son de la Freebox  
-> OK Google, augmente le son de la Freebox  
-> OK Google, mets la Freebox sur pause  
-> OK Google, remets la Freebox en lecture  
+> OK Google, zappe sur … / mets la chaine … (sur la Freebox)  
+> OK Google, chaine suivante / chaine précédente   
+> OK Google, coupe le son (de la Freebox)  
+> OK Google, remets le son (de la Freebox)  
+> OK Google, baisse / diminue le son / volume (de la Freebox)  
+> OK Google, monte / augmente le son / volume (de la Freebox)  
+> OK Google, mets sur pause (la Freebox)  
+> OK Google, mets lecture / remets lecture / reprends la lecture (sur la Freebox)
+> OK Google, lance Netflix (sur la Freebox)
+> OK Google, mets la TV (sur la Freebox) 
