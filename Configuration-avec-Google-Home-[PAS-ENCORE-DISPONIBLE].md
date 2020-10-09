@@ -4,10 +4,10 @@
    ![Capture d'écran montrant le signe plus en haut à gauche de l'application](https://user-images.githubusercontent.com/946315/95120080-4798bb00-074d-11eb-9b3a-7d6d64a47012.jpg)
 3. Cliquer sur **"Configurer un appareil"** :    
    ![Capture d'écran montrant le menu](https://user-images.githubusercontent.com/946315/95120333-abbb7f00-074d-11eb-9e7c-478899849b3e.jpg)
-4. Cliquez sur **"Vous avez déjà configuré des appareils ?"** :    
+4. Cliquer sur **"Vous avez déjà configuré des appareils ?"** :    
    ![Capture d'écran montrant le menu](https://user-images.githubusercontent.com/946315/95120603-1d93c880-074e-11eb-8d91-4b7f5822ba2f.jpg)
 4. Chercher **"Kodono Smart Home"** dans la liste, puis cliquer dessus :   
-   CAPTURE D’ÉCRAN À FAIRE
+   ![Capture d'écran montrant Kodono Smart Home dans la liste des services](https://user-images.githubusercontent.com/946315/95586153-8cb83800-0a40-11eb-977f-134e6d05867b.jpg)
 5. Il va falloir s'identifier sur le site Assistant Cloud pour Freebox qui s'est ouvert
 6. Une fois correctement identifié, la Freebox devrait être détectée et apparaître avec vos autres appareils :  
    ![Capture d'écran montrant la Freebox dans l'application](https://user-images.githubusercontent.com/946315/95120905-8b3ff480-074e-11eb-9fa4-2fb406b15444.jpg)
