@@ -1,4 +1,4 @@
-1. Commencer par lancer l'application **Google Home** sur votre téléphone/tablette :  
+1. Lancer l'application **Google Home** sur votre téléphone/tablette :  
    ![capture d'écran du logo de l'application](https://user-images.githubusercontent.com/946315/95119958-1a4c0d00-074d-11eb-8ebb-f4ade85afcb3.jpg)
 2. Appuyer sur le `+` présent en haut à gauche dans l'application :     
    ![Capture d'écran montrant le signe plus en haut à gauche de l'application](https://user-images.githubusercontent.com/946315/95120080-4798bb00-074d-11eb-9b3a-7d6d64a47012.jpg)
