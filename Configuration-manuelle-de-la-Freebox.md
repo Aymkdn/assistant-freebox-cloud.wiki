@@ -1,5 +1,7 @@
 Dans certains cas, il est nécessaire de configurer manuellement sa Freebox. Pour ce faire : 
-1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local **et depuis un ordinateur** (cela ne fonctionne pas depuis un smartphone ou une tablette)
+1. Aller sur http://mafreebox.freebox.fr/ depuis son réseau local – si vous vous connectez depuis un téléphone, cliquez d'abord sur **"Continuer avec la version Web** (ne pas utiliser les applications)     
+![Screenshot_20201012-115324](https://user-images.githubusercontent.com/946315/95733098-ee1b1980-0c81-11eb-8dea-f66c125a2864.jpg)
+
 2. Se connecter (afin d'accéder à l'interface Web de la Freebox) : si le mot de passe n'est pas connu, cliquer sur _"J'ai perdu mon mot de passe"_  
   ![Capture d'écran de la page de connexion de Freebox OS](https://user-images.githubusercontent.com/946315/67637621-9d79a780-f8dc-11e9-979a-3daa974bed36.JPG)
 3. Double-cliquer sur **Périphériques Réseau** :  
