@@ -1,6 +1,14 @@
-Il est nécessaire de désactiver les applets IFTTT créées précédemment.   
+Il est nécessaire de désactiver les applets IFTTT créées précédemment.
 
-<strong>Si vous n'utilisez IFTTT que pour contrôler la Freebox</strong>, alors je vous recommande de supprimer votre compte IFTTT en suivant ces étapes :   
+Pour ce faire, on va manuellement désactiver les applets : 
+1. Se rendre sur https://ifttt.com/home?filter=created_by_me
+2. Cliquer sur chaque boite noire qui est liée à la Freebox et qui indique **"Connected"**. Exemple :   
+   ![Capture](https://user-images.githubusercontent.com/946315/95886770-4e43b580-0d7f-11eb-996b-a3f3bc07876a.PNG)
+3. Une fois l'applet ouverte, cliquer sur **"Connected"** jusqu'à l'affichage de **"Connect"**  
+   ![Capture](https://user-images.githubusercontent.com/946315/95887112-beead200-0d7f-11eb-8274-37c7eb5321f9.PNG)
+4. Répéter cette opération pour chaque applet active
+
+Ensuite, <strong>si vous n'utilisez IFTTT que pour contrôler la Freebox</strong>, alors je vous recommande de supprimer votre compte IFTTT en suivant ces étapes :   
 1. Se rendre <a href="https://ifttt.com/settings/confirm_deletion" target="_blank">sur la page de suppression de compte</a> ; il peut être nécessaire de vous connecter au site avant d'effectuer cette action, et si vous avez suivi mon tutoriel, alors connectez-vous en utilisant **"Connect with Google"**.
 
 2. Une fois sur la page de suppression du compte, cliquez sur **"reset your password first"** :   
