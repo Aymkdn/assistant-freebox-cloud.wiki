@@ -1,5 +1,3 @@
-# Solution
-
 1. Aller sur les applications de la Freebox  
    ![capture d'écran montrant "Mes Applications"](https://user-images.githubusercontent.com/946315/78421290-affbc800-7656-11ea-9ae6-8ea35a75c069.jpg)
 2. Lancer "Assistant Cloud"  
