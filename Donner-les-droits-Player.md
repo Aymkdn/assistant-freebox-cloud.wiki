@@ -13,11 +13,11 @@
 5. Cliquer sur l'onglet "**Applications"** puis repérer l'application qui se nomme **"Assistant Cloud App (Freebox)"** (s'il y en a plusieurs, choisir celle qui se trouve le plus bas dans la liste), puis cliquer sur le bouton pour **Éditer** :   
    ![Capture](https://user-images.githubusercontent.com/946315/95864977-63f8b100-0d66-11eb-9662-ca1a12dd95f1.PNG)
 
-6. Cocher la case **"Contrôle du Freebox Player"**, et vous pouvez aussi vous assurer que les autres cases indiquées ci-dessous sont bien cochées (les autres peuvent être laissées ainsi ou être décochées) : 
-   * Contrôle du Freebox Player
-   * Accès aux fichiers de la Freebox
-   * Modification des réglages de la Freebox
-   * Programmation des enregistrements
-   * Accès au guide TV   
+6. Assurez-vous que les cases indiquées ci-dessous sont bien cochées (les autres peuvent être laissées décochées) : 
+   * Contrôle du Freebox Player – **obligatoire**
+   * Accès aux fichiers de la Freebox – _optionnel_
+   * Modification des réglages de la Freebox – _optionnel_
+   * Programmation des enregistrements – _optionnel_
+   * Accès au guide TV – _optionnel_   
    ![Capture](https://user-images.githubusercontent.com/946315/95865271-c5b91b00-0d66-11eb-9af6-d5a3a567b05a.PNG)
 
