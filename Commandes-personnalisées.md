@@ -64,6 +64,6 @@ Des mots-clés qui permettent des actions spéciales :
 - `netflix` : envoie une séquence permettant d'accéder à Netflix
 - `enregistrements` : envoie une séquence permettant d'accéder aux enregistrements
 - `musiques` : envoie une séquence permettant d'accéder à « Mes Musiques »
-- `photos` : envoie une séquence permettant d'accéder à « Mes Musiques »
+- `photos` : envoie une séquence permettant d'accéder à « Mes Photos »
 - `disques` : envoie une séquence permettant d'accéder à « Mes Disques »
 - `direct` : (seulement pour Freebox Révolution) permettant de remettre le direct après qu'un programme a été mis en pause
