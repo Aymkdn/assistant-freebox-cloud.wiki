@@ -154,8 +154,8 @@ Ou aller dans "Mes Vidéos" :
       "profileId": 1,
 ​​​      "savedNid": "fbx-fs://freebox-gw%3A8091/L0Rpc3F1ZSBkdXI%3D/L0Rpc3F1ZSBkdXIvVmlkw6lvcw%3D%3D",
 ​​​      "title": "vidéos"
-    }
-    "title": "vidéos"
+    },
+    "title": "vidéos",
 ​​    "url": "file:///usr/share/fbxqmlapps/filebrowser/views/directory_page.qml"
   }
 ]
