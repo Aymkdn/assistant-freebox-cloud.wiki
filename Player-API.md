@@ -184,6 +184,8 @@ function fbxUrl (path, title) {
 
   return encodeURIComponent(JSON.stringify(str));
 }
+
+fbxUrl("/Disque dur/Musiques", "Musiques");
 ```
 
 Ou aller dans "Mes Musiques" : 
