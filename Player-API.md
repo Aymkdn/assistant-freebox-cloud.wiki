@@ -149,7 +149,7 @@ Ou aller dans "Mes Vidéos" :
 ```json
 [
   {
-    "defaults: {
+    "defaults": {
       "nid": "fbx-fs://freebox-gw%3A8091/L0Rpc3F1ZSBkdXI%3D/L0Rpc3F1ZSBkdXIvVmlkw6lvcw%3D%3D",​
       "profileId": 1,
 ​​​      "savedNid": "fbx-fs://freebox-gw%3A8091/L0Rpc3F1ZSBkdXI%3D/L0Rpc3F1ZSBkdXIvVmlkw6lvcw%3D%3D",
@@ -159,6 +159,31 @@ Ou aller dans "Mes Vidéos" :
 ​​    "url": "file:///usr/share/fbxqmlapps/filebrowser/views/directory_page.qml"
   }
 ]
+```
+
+Pour faciliter la création du _path_, on peut utiliser la fonction JS ci-dessous : 
+```js
+function fbxUrl (path, title) {
+  let str = [
+    {
+      defaults: {
+        nid: "fbx-fs://freebox-gw%3A8091/L0Rpc3F1ZSBkdXI%3D/",
+        profileId: 1,
+        savedNid: "fbx-fs://freebox-gw%3A8091/L0Rpc3F1ZSBkdXI%3D/",
+        title: ""
+      },
+      title: "",
+      url: "file:///usr/share/fbxqmlapps/filebrowser/views/directory_page.qml"
+    }
+  ];
+
+  str[0].defaults.nid += encodeURIComponent(btoa(path));
+  str[0].defaults.savedNid += encodeURIComponent(btoa(path));
+  str[0].defaults.title = title;
+  str[0].title = title;
+
+  return encodeURIComponent(JSON.stringify(str));
+}
 ```
 
 Ou aller dans "Mes Musiques" : 
