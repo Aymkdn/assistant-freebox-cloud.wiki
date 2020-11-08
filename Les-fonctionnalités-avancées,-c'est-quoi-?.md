@@ -1,7 +1,4 @@
 [NON DISPONIBLE ENCORE]
-
-# À quoi ça sert ?
-
 **Activer les « fonctionnalités avancées » va vous permettre de mieux exploiter votre Freebox**.
 
 Quelques exemples de choses possibles grâce à ça : 
