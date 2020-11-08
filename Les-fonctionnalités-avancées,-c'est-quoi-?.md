@@ -1,4 +1,4 @@
-[NON DISPONIBLE ENCORE]
+[NON DISPONIBLE ENCORE]   
 **Activer les « fonctionnalités avancées » va vous permettre de mieux exploiter votre Freebox**.
 
 Quelques exemples de choses possibles grâce à ça : 
