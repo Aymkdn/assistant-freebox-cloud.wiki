@@ -8,6 +8,10 @@ Pour ce faire, on va manuellement désactiver les applets :
    ![Capture](https://user-images.githubusercontent.com/946315/95887112-beead200-0d7f-11eb-8274-37c7eb5321f9.PNG)
 4. Répéter cette opération pour chaque applet active
 
+Si vous n'avez plus besoin d'IFTTT en interaction avec le service Google, alors supprimez l'accès : 
+1. Se rendre sur https://ifttt.com/google_assistant/settings
+2. Cliquer sur **"Remove Google Assistant"**
+
 Ensuite, <strong>si vous n'utilisez IFTTT que pour contrôler la Freebox</strong>, alors je vous recommande de supprimer votre compte IFTTT en suivant ces étapes :   
 1. Se rendre <a href="https://ifttt.com/settings/confirm_deletion" target="_blank">sur la page de suppression de compte</a> ; il peut être nécessaire de vous connecter au site avant d'effectuer cette action, et si vous avez suivi mon tutoriel, alors connectez-vous en utilisant **"Connect with Google"**.
 
