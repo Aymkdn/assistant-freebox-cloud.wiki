@@ -1,4 +1,5 @@
-Free n'ayant pas encore documenté l'API dédié au player, j'ai dû chercher un moment avant de trouver quelques informations.
+<strike>Free n'ayant pas encore documenté l'API dédié au player, j'ai dû chercher un moment avant de trouver quelques informations.</strike>   
+Free a fini par documenter l'API Player dans la section "Aide" de Freebox OS : [http://mafreebox.freebox.fr/#Fbx.os.app.help.app](http://mafreebox.freebox.fr/#Fbx.os.app.help.app)
 
 Tout d'abord, il est à noter qu'il est nécessaire d'avoir les droits `player` sur Freebox OS pour l'application – ces droits ne pouvant se définir que manuellement :   
 ![Capture](https://user-images.githubusercontent.com/946315/77819610-681bf480-70dc-11ea-8751-d9a906d09872.png)
