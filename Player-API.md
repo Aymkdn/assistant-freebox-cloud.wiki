@@ -137,6 +137,9 @@ Ou ouvrir une page web dans le navigateur :
 Ou lancer l'application Netflix : 
 > { "url": "https://www.netflix.com" }
 
+Ou lancer l'application Amazon Prime : 
+> { "url": "https://www.primevideo.com" }
+
 Ou lancer l'application Youtube : 
 > { "url": "https://www.youtube.com" }
 
