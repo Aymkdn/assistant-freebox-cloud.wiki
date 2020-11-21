@@ -27,8 +27,8 @@ Mots-clés qui simulent un appui sur une touche de la télécommande :
 ## Alias
 
 Mots-clés équivalents :
- - `on` = `power`
- - `off` = `power`
+ - `on` = `power` (*)
+ - `off` = `power`  (*)
  - `soundUp` = `vol_inc`
  - `soundDown` = `vol_dec`
  - `programUp` = `prgm_inc`
@@ -36,6 +36,8 @@ Mots-clés équivalents :
  - `unmute` = `mute`
  - `back` = `red`
  - `pause` = `play`
+
+(*) si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) alors `on` va seulement allumer si la box est éteinte, et `off` va seulement éteindre si elle est allumée
 
 ## Raccourcis
 
