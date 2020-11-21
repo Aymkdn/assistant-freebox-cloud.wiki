@@ -12,5 +12,15 @@ Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin 
 > <span>OK Google, mets plus fort / monte / augmente le son / volume (de la Freebox)</span>  
 > <span>OK Google, mets sur pause (la Freebox)</span>  
 > <span>OK Google, mets lecture / remets lecture / reprends la lecture (sur la Freebox)</span>   
-> <span>OK Google, mets / lance Netflix (sur la Freebox)</span>  
-> <span>OK Google, mets / lance la TV (sur la Freebox)</span>   
+> <span>OK Google, lance Netflix (sur la Freebox)</span>  
+> <span>OK Google, lance Amazon Prime (sur la Freebox)</span>  
+> <span>OK Google, lance la TV (sur la Freebox)</span>   
+
+Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F), alors vous pouvez aussi essayer les commandes suivantes : 
+> <span>OK Google, lance Youtube (sur la Freebox)</span>   
+> <span>OK Google, lance le Replay (sur la Freebox)</span> (va dans la section "Replay")    
+> <span>OK Google, lance Mes Enregistrements (sur la Freebox)</span> (va dans la section "Mes Enregistrements")   
+> <span>OK Google, lance Mes Musiques (sur la Freebox)</span> (va dans la section "Mes Musiques")   
+> <span>OK Google, lance Mes Vidéos (sur la Freebox)</span> (va dans la section "Mes Vidéos")   
+> <span>OK Google, lance Mes Photos (sur la Freebox)</span> (va dans la section "Mes Photos")   
+> <span>OK Google, lance Mes Disques (sur la Freebox)</span> (va dans la section "Mes Disques")   
