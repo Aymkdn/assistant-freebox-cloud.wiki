@@ -1,3 +1,10 @@
+**21 novembre 2020**
+
+  - Version 6 en ligne
+  - Mise en place des [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) pour les utilisateurs de Google qui sont éligibles
+  - Ajout du mot-clé `amazon` maintenant que c'est disponible sur Freebox Révolution
+  - L'application du Freestore permet désormais de configurer plus d'une Freebox
+
 **11 mai 2020**
   
   - Version 3 en ligne
