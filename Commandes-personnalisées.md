@@ -55,13 +55,14 @@ Des mots-clés qui permettent des actions spéciales :
 
 ### Accès aux menus
 
-**ATTENTION** : ces raccourcis ne vont fonctionner que si vous n'avez pas personnalisé votre interface des menus de la Freebox
+**ATTENTION** : ces raccourcis ne vont fonctionner que si vous n'avez pas personnalisé votre interface des menus de la Freebox ou si vous avez activé les [fonctionnalités avancées[(https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F)
 
 - `tv` : envoie une séquence permettant d'accéder aux chaines de télévision
 - `home` : envoie une séquence permettant de revenir au menu principal de l'interface de la box
 - `videos` : envoie une séquence permettant d'accéder aux vidéos stockées sur le disque dur de la Freebox
 - `replay` : envoie une séquence permettant d'accéder au Replay
 - `netflix` : envoie une séquence permettant d'accéder à Netflix
+- `amazon` : envoie une séquence permettant d'accéder à Amazon Prime
 - `enregistrements` : envoie une séquence permettant d'accéder aux enregistrements
 - `musiques` : envoie une séquence permettant d'accéder à « Mes Musiques »
 - `photos` : envoie une séquence permettant d'accéder à « Mes Photos »
