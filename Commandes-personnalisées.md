@@ -37,7 +37,7 @@ Mots-clés équivalents :
  - `back` = `red`
  - `pause` = `play`
 
-(*) si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) alors `on` va seulement allumer si la box est éteinte, et `off` va seulement éteindre si elle est allumée
+(*) si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) alors `on` va seulement allumer si la box est éteinte, et `off` va seulement éteindre si elle est allumée. Pour le moment ces options sont limitées à quelques utilisateurs déjà choisis et cela s'étendra au fur et à mesure : vous serez avertis lorsque vous serez éligible. 
 
 ## Raccourcis
 
