@@ -3,7 +3,7 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
 > <span>OK Google, mets en route / allume la Freebox</span>  
-> <span>OK Google, coupe/ éteins la Freebox</span>  
+> <span>OK Google, coupe / éteins la Freebox</span>  
 > <span>OK Google, mets la chaine … / zappe sur … / affiche … (sur la Freebox)</span>  
 > <span>OK Google, chaine suivante / chaine précédente</span>   
 > <span>OK Google, coupe le son (de la Freebox)</span>  
