@@ -12,6 +12,7 @@ Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin 
 > <span>OK Google, mets plus fort / monte / augmente le son / volume (de la Freebox)</span>  
 > <span>OK Google, mets sur pause (la Freebox)</span>  
 > <span>OK Google, mets lecture / remets lecture / reprends la lecture (sur la Freebox)</span>   
+> <span>OK Google, avance / recule de X minutes (sur Freebox)</span>   
 > <span>OK Google, lance Netflix (sur la Freebox)</span>  
 > <span>OK Google, lance Amazon Prime (sur la Freebox)</span>  
 > <span>OK Google, lance la TV (sur la Freebox)</span>   
