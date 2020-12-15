@@ -5,4 +5,4 @@ Quelques exemples de choses possibles grâce à ça :
 * De fait, dire « éteins la Freebox » ne fonctionnera que si la Freebox est déjà allumée, et vice et versa – _sans l'activation, la box s'allumera si elle est éteinte et que vous lui dites de s'éteindre_ ;
 * Lancer des chaines de TV ou des applications comme Netflix ou Amazon Prime bien **plus rapidement, même si la Freebox est éteinte** – _dans le cas contraire, le lancement est plus laborieux et requiert que la Freebox soit allumée_ ;
 * Modifier **le volume de façon plus précise**, par exemple vous pourrez dire « mets le volume à 60% » – _sans activation le volume n'aura pas de valeur_ ;
-* Lancer des applications supplémentaires comme Youtube, Mes Enregistrements, Mes Vidéos, et autres.
+* Lancer des applications supplémentaires comme Youtube, Mes Enregistrements, Mes Vidéos, et autres – _disponible uniquement pour Google car la version française d'Alexa ne le permet pas pour le moment_.
