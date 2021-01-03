@@ -1,8 +1,6 @@
-Vous tentez de configurer Assistant Cloud sur Alexa pour contrôler votre Freebox Devialet, alors même que cette fonctionnalité existe déjà et a été développée par Free.
+**Il faut maintenant désactiver la Freebox qui pourrait déjà exister dans votre Alexa** – celle ajoutée par Free.   
 
-**Il est donc hautement recommandé d'utiliser la skill développée par Free plutôt que d'utiliser la mienne !**
-
-Si vous souhaitez quand même poursuivre, alors **il faut désactiver la Freebox qui pourrait déjà exister dans votre Alexa**. Pour ce faire : 
+Pour ce faire : 
 1. Ouvrez l'application Alexa sur votre téléphone
 2. Allez dans **Appareils** puis dans **Tous les appareils**   
    ![capture d'écran](https://user-images.githubusercontent.com/946315/103476068-d5b72880-4db2-11eb-8667-45fc5a251ff3.png)
