@@ -1,6 +1,6 @@
 1. Commencer par lancer l'application **Amazon Alexa** sur votre téléphone
-2. Accéder au menu (en haut à gauche) puis **"Skills et jeux"**  
-   ![Capture d'écran du menu](https://user-images.githubusercontent.com/946315/70393938-257cc200-19f0-11ea-9872-81dd86283293.JPG)
+2. Accéder au menu (en bas à droite en cliquant sur **Plus**) puis **"Skills et jeux"**  
+   ![Capture d'écran du menu](https://user-images.githubusercontent.com/946315/103475993-490c6a80-4db2-11eb-892a-5e9a74aeada2.png)
 3. Chercher la skill nommée **"Assistant Cloud pour Freebox"**
 4. Cliquer sur **"Activer pour utilisation"**   
    ![Capture d'écran montrant la page de la skill](https://user-images.githubusercontent.com/946315/70394035-29f5aa80-19f1-11ea-96e0-7bc83e7b28cc.JPG)
