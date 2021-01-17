@@ -7,4 +7,5 @@ Quelques exemples de choses possibles grâce à ça :
 * Modifier **le volume de façon plus précise**, par exemple vous pourrez dire « mets le volume à 60% » – _sans activation le volume n'aura pas de valeur_ ;
 * Lancer des applications(¤) supplémentaires comme Youtube, Mes Enregistrements, Mes Vidéos, et autres.
       
+      
 _(¤) Le lancement d'applications comme Netflix, Amazon Prime, Youtube, Mes Enregistrements, etc **n'est pas encore disponible sur Alexa** car ce n'est pas supporté en français pour le moment._
