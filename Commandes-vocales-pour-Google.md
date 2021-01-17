@@ -18,6 +18,7 @@ Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin 
 > <span>OK Google, lance la TV (sur la Freebox)</span>   
 
 Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F), alors vous pouvez aussi essayer les commandes suivantes : 
+> <span>OK Google, mets le volume à 50% (sur la Freebox)</span>   
 > <span>OK Google, lance Youtube (sur la Freebox)</span>   
 > <span>OK Google, lance la rediffusion / le Replay (sur la Freebox)</span> (va dans la section "Replay")    
 > <span>OK Google, lance Mes Enregistrements (sur la Freebox)</span> (va dans la section "Mes Enregistrements")   
