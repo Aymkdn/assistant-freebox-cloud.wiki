@@ -1,3 +1,3 @@
-**Mise à jour du serveur en cours jusqu'à 10:00 (environ) en ce samedi 12 décembre 2020**
+**Le site est en maintenant jusqu'à 18:00 (environ) en ce dimanche 17 janvier 2021**
 
 Si vous avez un problème ou une question, vous pouvez me contacter via le tchat en bas à droite, ou par email sur assistant@kodono.info
