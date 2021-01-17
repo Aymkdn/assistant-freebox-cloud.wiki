@@ -1,1 +1,1 @@
-https://skills-store.amazon.fr/deeplink/dp/B0844Z6JFP?deviceType=app&share&refSuffix=ss_copy
+https://www.amazon.fr/dp/B08SWF66HN
