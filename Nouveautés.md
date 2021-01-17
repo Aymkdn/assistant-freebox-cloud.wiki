@@ -1,3 +1,9 @@
+**17 janvier 2021**
+
+  - Version 7 en ligne
+  - Mise en ligne d'une nouvelle skill Alexa, baptisée "Kodono Smart Home"  
+  - Mise en place des [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) pour les utilisateurs d'Alexa
+
 **21 novembre 2020**
 
   - Version 6 en ligne
