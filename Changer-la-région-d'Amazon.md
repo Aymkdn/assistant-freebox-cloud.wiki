@@ -12,3 +12,7 @@ Pour changer de région, essayez ceci :
   2. Cette fois vous devriez voir la section "Country/Region Settings" :  
      ![image](https://user-images.githubusercontent.com/946315/104807673-ed45d680-57e0-11eb-8f70-ed0ae49ce134.png)
   3. Sélectionnez la France
+
+Si vous n'y arrivez pas, alors contactez Amazon sur cette page https://www.amazon.fr/gp/help/customer/contact-us?ie=UTF8&ref_=hp_ss_v3_cu_t4& puis utilisez le téléphone ou le tchat :  
+  ![image](https://user-images.githubusercontent.com/946315/105150483-1d54e880-5b05-11eb-878b-0b8ae0250f0a.png)
+
