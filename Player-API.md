@@ -143,6 +143,9 @@ Ou lancer l'application Amazon Prime :
 Ou lancer l'application Youtube : 
 > { "url": "https://www.youtube.com" }
 
+Ou en utilisant `app:` et le nom du package : 
+> { "url": "app:fr.freebox.radio" }
+
 Ou aller dans "Mes Enregistrements" : 
 > { "url": "pvr://" }
 
