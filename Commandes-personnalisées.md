@@ -65,6 +65,8 @@ Des mots-clés qui permettent des actions spéciales :
 - `replay` : envoie une séquence permettant d'accéder au Replay
 - `netflix` : envoie une séquence permettant d'accéder à Netflix
 - `amazon` : envoie une séquence permettant d'accéder à Amazon Prime
+- `ligue1` : lance l'application "Uber Eats Ligue 1"
+- `canalseries` : lance l'application Canal+ Séries
 - `enregistrements` : envoie une séquence permettant d'accéder aux enregistrements
 - `musiques` : envoie une séquence permettant d'accéder à « Mes Musiques »
 - `photos` : envoie une séquence permettant d'accéder à « Mes Photos »
