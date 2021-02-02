@@ -21,7 +21,7 @@ Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/
 > <span>OK Google, mets le volume à 50% (sur la Freebox)</span>   
 > <span>OK Google, lance Youtube (sur la Freebox)</span>   
 > <span>OK Google, lance la Ligue 1 (sur la Freebox)</span>   
-> <span>OK Google, lance Canal+ Séries (sur la Freebox)</span>   
+> <span>OK Google, lance les Séries Canal+ (sur la Freebox)</span>   
 > <span>OK Google, lance la rediffusion / le Replay (sur la Freebox)</span> (va dans la section "Replay")    
 > <span>OK Google, lance Les Enregistrements / Mes Enregistrements (sur la Freebox)</span> (va dans la section "Mes Enregistrements")   
 > <span>OK Google, lance Les Musiques / Mes Musiques (sur la Freebox)</span> (va dans la section "Mes Musiques")   
