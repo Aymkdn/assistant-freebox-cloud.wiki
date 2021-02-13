@@ -12,7 +12,8 @@
 
 5. Chercher **"Kodono Smart Home"** dans la liste, puis cliquer dessus :   
    ![Capture d'écran montrant Kodono Smart Home dans la liste des services](https://user-images.githubusercontent.com/946315/95586153-8cb83800-0a40-11eb-977f-134e6d05867b.jpg)   
-   **Si jamais rien ne se passe lorsque vous cliquez sur "Kodono Smart Home"**, alors c'est probablement que vous avez un téléphone Android avec Chrome qui n'est pas le navigateur par défaut. Dû à un bug de Google, il est nécessaire de mettre Chrome comme navigateur par défaut : [suivre ces explications pour le faire](https://support.google.com/chrome/answer/95417?co=GENIE.Platform%3DAndroid&hl=fr).
+   **Si jamais une fenêtre s'ouvre puis se referme rapidement et que rien d'autre ne se passe**, alors vous devez effacer le cache de Chrome [en suivant ces explications](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Supprimer-le-cache-de-Chrome), et ensuite réessayez.  
+   **Si jamais rien ne se passe du tout (rien ne s'ouvre/ferme) lorsque vous cliquez sur "Kodono Smart Home"**, alors c'est probablement que vous avez un téléphone Android avec Chrome qui n'est pas le navigateur par défaut. Dû à un bug de Google, il est nécessaire de mettre Chrome comme navigateur par défaut : [suivre ces explications pour le faire](https://support.google.com/chrome/answer/95417?co=GENIE.Platform%3DAndroid&hl=fr).
 
 6. Il va falloir s'identifier sur le site Assistant Cloud pour Freebox qui s'est ouvert
 
