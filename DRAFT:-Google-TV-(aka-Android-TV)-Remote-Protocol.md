@@ -99,6 +99,7 @@ $loop->run();
 ## PAIRING_REQUEST(10)
 
 As soon as we are connected to the server, we send a first message – each message is actually the length of the JSON string that will sent, followed by the JSON string itself.
+
 The first message to send is:
 > {"protocol_version":1,"payload":{"service_name":"androidtvremote","client_name":"CLIENT_NAME"},"type":10,"status":200}
 
