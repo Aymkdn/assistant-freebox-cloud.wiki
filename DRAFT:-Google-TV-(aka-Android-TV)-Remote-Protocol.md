@@ -47,7 +47,7 @@ openssl_pkey_export($privkey, $out, $passphrase);
 echo $out;
 ```
 
-It will procude a file called `client.pem` that contains both the public and the private key for our client.
+It will generate a file called `client.pem` that contains both the public and the private key for our client.
 
 ## Connection to the server
 
@@ -94,12 +94,47 @@ $connector->connect('tls://' . $host . ':6467')->then(function (ConnectionInterf
 
 $loop->run();
 ?>
-
 ```
 
 ## PAIRING_REQUEST(10)
 
+As soon as we are connected to the server, we send a first message – each message is actually the length of the JSON string that will sent, followed by the JSON string itself.
+The first message to send is:
+> {"protocol_version":1,"payload":{"service_name":"androidtvremote","client_name":"CLIENT_NAME"},"type":10,"status":200}
 
+The `type` to send is `10`.
+
+The PHP code:
+```php
+<?php
+[…]
+
+$connector->connect('tls://' . $host . ':6467')->then(function (ConnectionInterface $connection) use ($host) {
+  $connection->on('data', function ($data) use ($connection) {
+    $dataLen = strlen($data);
+    echo "data recv => ".$data." (".strlen($data).")\n";
+  });
+  
+  // build the JSON string
+  $json = new stdClass();
+  $json->protocol_version = 1;
+  $json->payload = new stdClass();
+  $json->payload->service_name = "androidtvremote";
+  $json->payload->client_name = "CLIENT_NAME";
+  $json->type = 10;
+  $json->status = 200;
+  $payload = json_encode($json);
+  $payloadLen = strlen($payload);
+
+  // start by sending the size of the message
+  $connection->write(getTaille($payloadLen));
+  // then send the message
+  $connection->write($payload);
+}, 'printf');
+
+$loop->run();
+?>
+```
 
 ## PAIRING_REQUEST_ACK(11)
 
