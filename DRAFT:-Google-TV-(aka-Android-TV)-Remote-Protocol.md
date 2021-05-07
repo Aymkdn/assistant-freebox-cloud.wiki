@@ -308,9 +308,9 @@ $connector->connect('tls://' . $host . ':6467')->then(function (ConnectionInterf
   $payload = json_encode($json);
   $payloadLen = strlen($payload);
 
-  // on envoie la taille du message qui est sur 4 bytes
+  // send the message size
   $connection->write(getLen($payloadLen));
-  // on envoie le message
+  // send the message
   $connection->write($payload);
 }, 'printf');
 
