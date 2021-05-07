@@ -1,6 +1,6 @@
-This page explains how we can pair with a remote Android/Google TV to then send command (like changing the channel, the volume, etc). Thanks to @hubertlejaune for his tremendous help.
+This page explains how we can pair with a remote Android/Google TV to then send commands (like changing the channel, the volume, etc). Thanks to @hubertlejaune for his tremendous help.
 
-The Android TV (aka `server` in this document) should have 2 open ports: 6466 and 6467.
+The Android TV (aka `server` in this document) should have 2 open ports: **6466 and 6467**.
 
 To know more about the Android TV, we can enter the below Linux command:
 > openssl s_client -connect ANDROID_TV_IP:6467 -prexit -state -debug
@@ -50,7 +50,7 @@ openssl_pkey_export($privkey, $out, $passphrase);
 echo $out;
 ```
 
-It will generate a file called `client.pem` that contains both the public and the private key for our client.
+It will generate a file called `client.pem` that contains both the public and the private keys for our client.
 
 ## Connection to the server
 
@@ -63,9 +63,6 @@ use React\EventLoop\Factory;
 use React\Socket\Connector;
 use React\Socket\SecureConnector;
 use React\Socket\ConnectionInterface;
-use phpseclib3\Crypt\PublicKeyLoader;
-use phpseclib3\Crypt\RSA;
-use phpseclib3\Math\BigInteger;
 
 require __DIR__ . '/./vendor/autoload.php';
 
@@ -81,8 +78,7 @@ $connector = new SecureConnector($dnsConnector, $loop, array(
   'verify_peer' => false,
   'verify_peer_name' => false,
   'dns' => false,
-  'local_cert' => 'client.pem',
-  'crypto_method' => STREAM_CRYPTO_METHOD_SSLv23_CLIENT
+  'local_cert' => 'client.pem'
 ));
 
 $connector->connect('tls://' . $host . ':6467')->then(function (ConnectionInterface $connection) use ($host) {
@@ -102,16 +98,19 @@ $loop->run();
 
 ## Protocol
 
+⚠️ Attention, each message is sent as a JSON string, but with two components/parts:
+  -  (first) we send the length of the message (JSON string) on 4 bytes,
+  -  (second) we send the message (JSON string) itself.
+
 ### PAIRING_REQUEST(10)
 
 As soon as we are connected to the server, we send a _PAIRING_REQUEST(10)_ message (`type` = `10`).
 
-Attention, each message is actually the JSON string length that will be sent, followed by the JSON string itself.
-
 The first message to send is:
 > {"protocol_version":1,"payload":{"service_name":"androidtvremote","client_name":"CLIENT_NAME"},"type":10,"status":200}
 
-The server returns a _PAIRING_REQUEST_ACK(11)_ message with `type` is `11` and `status` is `200`.
+The server returns a _PAIRING_REQUEST_ACK(11)_ message with `type` is `11` and `status` is `200`:
+> {"protocol_version":1,"payload":{},"type":11,"status":200}
 
 ### OPTIONS(20)
 
@@ -127,7 +126,7 @@ Then the client replies with a _CONFIGURATION(30)_ message (`type` = `30`):
 
 The server returns a _CONFIGURATION_ACK(31)_ message with type is `31` and `status` is `200`.
 
-**The code appears on the TV screen!**
+🎉 **The code appears on the TV screen!**
 
 ### SECRET(40)
 
@@ -146,7 +145,8 @@ To find the `encodedSecret`:
 
 The result of the hash is then encoded in base64.
 
-The server returns a _SECRET_ACK(41)_ message with type is `41` and `status` is `200`, as well as an encoded secret that permits to verify – we didn't try to decode it, but it's probably the first 2 characters of the code.
+The server returns a _SECRET_ACK(41)_ message with type is `41` and `status` is `200`, as well as an encoded secret that permits to verify – we didn't try to decode it, but it's probably the first 2 characters of the code:
+> {"protocol_version":1,"payload":{"secret":"encodedSecretAck"},"type":41,"status":200}
 
 ## PHP Code
 
@@ -155,5 +155,165 @@ The server returns a _SECRET_ACK(41)_ message with type is `41` and `status` is 
 Here is the related PHP code:
 ```php
 <?php
+use React\EventLoop\Factory;
+use React\Socket\Connector;
+use React\Socket\SecureConnector;
+use React\Socket\ConnectionInterface;
+
+require __DIR__ . '/./vendor/autoload.php';
+
+$host = 'SERVER_IP';
+$loop = Factory::create();
+$tcpConnector = new React\Socket\TcpConnector($loop);
+$dnsResolverFactory = new React\Dns\Resolver\Factory();
+$dns = $dnsResolverFactory->createCached('8.8.8.8', $loop);
+$dnsConnector = new React\Socket\DnsConnector($tcpConnector, $dns);
+
+// get the server's public certificate
+exec("openssl s_client -showcerts -connect ".escapeshellcmd($host).":6467 </dev/null 2>/dev/null|openssl x509 -outform PEM > server.pem");
+
+$connector = new SecureConnector($dnsConnector, $loop, array(
+  'allow_self_signed' => true,
+  'verify_peer' => false,
+  'verify_peer_name' => false,
+  'dns' => false,
+  'local_cert' => 'client.pem'
+));
+
+// return the message's length on 4 bytes
+function getLen($len) {
+  return chr($len>>24 & 0xFF).chr($len>>16 & 0xFF).chr($len>>8 & 0xFF).chr($len & 0xFF);
+}
+
+// connect to the server
+$connector->connect('tls://' . $host . ':6467')->then(function (ConnectionInterface $connection) use ($host) {
+  $connection->on('data', function ($data) use ($connection) {
+    $dataLen = strlen($data);
+    echo "data recv => ".$data." (".strlen($data).")\n";
+
+    // the first response from the server is the message's size on 4 bytes (that looks like a char to convert to decimal) – we can ignore it
+    // only look at messages longer than 4 bytes
+    if ($dataLen > 4) {
+      // decode the JSON string
+      $res = json_decode($data);
+      // check the status is 200
+      if ($res->status === 200) {
+        // check at which step we are
+        switch($res->type) {
+          case 11:{
+            // message to send:
+            // {"protocol_version":1,"payload":{"output_encodings":[{"symbol_length":4,"type":3}],"input_encodings":[{"symbol_length":4,"type":3}],"preferred_role":1},"type":20,"status":200}
+            $json = new stdClass();
+            $json->protocol_version = 1;
+            $json->payload = new stdClass();
+            $json->payload->output_encodings = [];
+            $encoding = new stdClass();
+            $encoding->symbol_length = 4;
+            $encoding->type = 3;
+            array_push($json->payload->output_encodings, $encoding);
+            $json->payload->input_encodings = [];
+            $encoding = new stdClass();
+            $encoding->symbol_length = 4;
+            $encoding->type = 3;
+            array_push($json->payload->input_encodings, $encoding);
+            $json->payload->preferred_role = 1;
+            $json->type = 20;
+            $json->status = 200;
+            $payload = json_encode($json);
+            $payloadLen = strlen($payload);
+            $connection->write(getLen($payloadLen));
+            $connection->write($payload);
+            break;
+          }
+          case 20:{
+            // message to send:
+            // {"protocol_version":1,"payload":{"encoding":{"symbol_length":4,"type":3},"client_role":1},"type":30,"status":200}
+            $json = new stdClass();
+            $json->protocol_version = 1;
+            $json->payload = new stdClass();
+            $json->payload->encoding = new stdClass();
+            $json->payload->encoding->symbol_length = 4;
+            $json->payload->encoding->type = 3;
+            $json->payload->client_role = 1;
+            $json->type = 30;
+            $json->status = 200;
+            $payload = json_encode($json);
+            $payloadLen = strlen($payload);
+            $connection->write(getLen($payloadLen));
+            $connection->write($payload);
+            break;
+          }
+          case 31:{
+            // when we arrive here, the TV screen displays a code with 4 characters
+            // message to send:
+            // {"protocol_version":1,"payload":{"secret":"encodedSecret"},"type":40,"status":200}
+            $json = new stdClass();
+            $json->protocol_version = 1;
+            $json->payload = new stdClass();
+            // get the code... here we'll let the user to enter it in the console
+            $code = readline("Code: ");
+
+            // get the client's certificate
+            $clientPub = openssl_get_publickey(file_get_contents("client.pem"));
+            $clientPubDetails = openssl_pkey_get_details($clientPub);
+            // get the server's certificate
+            $serverPub = openssl_get_publickey(file_get_contents("public.key"));
+            $serverPubDetails = openssl_pkey_get_details($serverPub);
+
+            // get the client's certificate modulus
+            $clientModulus = $clientPubDetails['rsa']['n'];
+            // get the client's certificate exponent
+            $clientExponent = $clientPubDetails['rsa']['e'];
+            // get the server's certificate modulus
+            $serverModulus = $serverPubDetails['rsa']['n'];
+            // get the server's certificate exponent
+            $serverExponent = $serverPubDetails['rsa']['e'];
+
+            // use SHA-256
+            $ctxHash = hash_init('sha256');
+            hash_update($ctxHash, $clientModulus);
+            hash_update($ctxHash, $clientExponent);
+            hash_update($ctxHash, $serverModulus);
+            hash_update($ctxHash, $serverExponent);
+            // only keep the last two characters of the code
+            $codeBin = hex2bin(substr($code, 2));
+            hash_update($ctxHash, $codeBin);
+            $alpha = hash_final($ctxHash, true);
+            
+            // encode in base64
+            $json->payload->secret = base64_encode($alpha);
+            $json->type = 40;
+            $json->status = 200;
+            $payload = json_encode($json);
+            $payloadLen = strlen($payload);
+
+            $connection->write(getLen($payloadLen));
+            $connection->write($payload);
+            break;
+          }
+        }
+      }
+    }
+  });
+
+  // send the first message to the server
+  // {"protocol_version":1,"payload":{"service_name":"androidtvremote","client_name":"TEST"},"type":10,"status":200}
+  $json = new stdClass();
+  $json->protocol_version = 1;
+  $json->payload = new stdClass();
+  $json->payload->service_name = "androidtvremote";
+  $json->payload->client_name = "interface Web";
+  $json->type = 10;
+  $json->status = 200;
+  $payload = json_encode($json);
+  $payloadLen = strlen($payload);
+
+  // on envoie la taille du message qui est sur 4 bytes
+  $connection->write(getLen($payloadLen));
+  // on envoie le message
+  $connection->write($payload);
+}, 'printf');
+
+$loop->run();
 ?>
 ```
