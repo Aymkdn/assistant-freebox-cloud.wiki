@@ -86,6 +86,7 @@ $connector->connect('tls://' . $host . ':6467')->then(function (ConnectionInterf
   $connection->on('data', function ($data) use ($connection) {
     $dataLen = strlen($data);
     echo "data recv => ".$data." (".strlen($data).")\n";
+    // deal with the messages received from the server
   });
   
   // below we can send the first message
@@ -96,54 +97,60 @@ $loop->run();
 ?>
 ```
 
-## PAIRING_REQUEST(10)
+## Protocol
 
-As soon as we are connected to the server, we send a first message – each message is actually the length of the JSON string that will sent, followed by the JSON string itself.
+### PAIRING_REQUEST(10)
+
+As soon as we are connected to the server, we send a _PAIRING_REQUEST(10)_ message (`type` = `10`).
+
+Attention, each message is actually the JSON string length that will be sent, followed by the JSON string itself.
 
 The first message to send is:
 > {"protocol_version":1,"payload":{"service_name":"androidtvremote","client_name":"CLIENT_NAME"},"type":10,"status":200}
 
-The `type` to send is `10`.
+The server returns a _PAIRING_REQUEST_ACK(11)_ message with `type` is `11` and `status` is `200`.
 
-The PHP code:
+### OPTIONS(20)
+
+Then the client replies with a _OPTIONS(20)_ message (`type` = `20`):
+> {"protocol_version":1,"payload":{"output_encodings":[{"symbol_length":4,"type":3}],"input_encodings":[{"symbol_length":4,"type":3}],"preferred_role":1},"type":20,"status":200}
+
+The server returns a _OPTIONS(20)_ message with `type` is `20` and `status` is `200`.
+
+### CONFIGURATION(30)
+
+Then the client replies with a _CONFIGURATION(30)_ message (`type` = `30`):
+> {"protocol_version":1,"payload":{"encoding":{"symbol_length":4,"type":3},"client_role":1},"type":30,"status":200}
+
+The server returns a _CONFIGURATION_ACK(31)_ message with type is `31` and `status` is `200`.
+
+**The code appears on the TV screen!**
+
+### SECRET(40)
+
+Then the client replies with a _SECRET(40)_ message (`type` = `40`):
+> {"protocol_version":1,"payload":{"secret":"encodedSecret"},"type":40,"status":200}
+
+At this stage, the TV screen shows a code with 4 characters (e.g. 4D35).
+
+To find the `encodedSecret`:
+- we use a SHA-256 hash;
+- we add the client public key's `modulus` to the hash;
+- we add the client public key's `exponent` to the hash;
+- we add the server public key's `modulus` to the hash;
+- we add the server public key's `exponent` to the hash;
+- we add the last 2 characters of the code to the hash (in the example it's `35`).
+
+The result of the hash is then encoded in base64.
+
+The server returns a _SECRET_ACK(41)_ message with type is `41` and `status` is `200`, as well as an encoded secret that permits to verify – we didn't try to decode it, but it's probably the first 2 characters of the code.
+
+## PHP Code
+
+(you can find [some Java code](https://github.com/laxathom/google-tv-pairing-protocol/blob/dd60fe0e840c1db3832daaf6b6bc7803b70706be/java/src/com/google/polo/pairing/PairingSession.java#L474) that produces pretty much the same)
+
+Here is the related PHP code:
 ```php
 <?php
-[…]
-
-$connector->connect('tls://' . $host . ':6467')->then(function (ConnectionInterface $connection) use ($host) {
-  $connection->on('data', function ($data) use ($connection) {
-    $dataLen = strlen($data);
-    echo "data recv => ".$data." (".strlen($data).")\n";
-  });
-  
-  // build the JSON string
-  $json = new stdClass();
-  $json->protocol_version = 1;
-  $json->payload = new stdClass();
-  $json->payload->service_name = "androidtvremote";
-  $json->payload->client_name = "CLIENT_NAME";
-  $json->type = 10;
-  $json->status = 200;
-  $payload = json_encode($json);
-  $payloadLen = strlen($payload);
-
-  // start by sending the size of the message
-  $connection->write(getTaille($payloadLen));
-  // then send the message
-  $connection->write($payload);
-}, 'printf');
-
-$loop->run();
 ?>
 ```
-
-## PAIRING_REQUEST_ACK(11)
-
-## OPTIONS(20)
-
-## CONFIGURATION(30)
-
-## CONFIGURATION_ACK(31)
-
-## SECRET(40)
-## SECRET_ACK(41)
