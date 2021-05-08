@@ -317,3 +317,94 @@ $connector->connect('tls://' . $host . ':6467')->then(function (ConnectionInterf
 $loop->run();
 ?>
 ```
+
+# Send Commands
+
+Now that the client is paired with the server, we'll use **port 6466** to send the commands.
+Please, note we'll use an array of bytes for the commands.
+
+## Configuration message
+
+An initial message must be sent:
+> [1,0,0,21,0,0,0,1,0,0,0,1,32,3,0,0,0,0,0,0,4,116,101,115,116]
+
+The server will respond with an array of bytes that should start with `[1,7,0`
+
+## Commands
+
+You must send two messages to execute one command.
+
+The format is:
+> [1,2,0,{SIZE=16},0,0,0,0,0,0,0, {COUNTER} ,0,0,0, {PRESS=0} ,0,0,0,{KEYCODE}]
+> [1,2,0,{SIZE=16},0,0,0,0,0,0,0,{COUNTER+1},0,0,0,{RELEASE=1},0,0,0,{KEYCODE}]
+
+The `{KEYCODE}` can be found on https://developer.android.com/reference/android/view/KeyEvent.
+
+For example, if we want to send a `VOLUME_UP`:
+> [1,2,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24]
+> [1,2,0,16,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,24]
+
+## PHP Code
+
+And here some PHP code:
+```php
+<?php
+use React\EventLoop\Factory;
+use React\Socket\Connector;
+use React\Socket\SecureConnector;
+use React\Socket\ConnectionInterface;
+
+require __DIR__ . '/./vendor/autoload.php';
+
+$host = 'SERVER_IP';
+$loop = Factory::create();
+$tcpConnector = new React\Socket\TcpConnector($loop);
+$dnsResolverFactory = new React\Dns\Resolver\Factory();
+$dns = $dnsResolverFactory->createCached('8.8.8.8', $loop);
+$dnsConnector = new React\Socket\DnsConnector($tcpConnector, $dns);
+
+$connector = new SecureConnector($dnsConnector, $loop, array(
+  'allow_self_signed' => true,
+  'verify_peer' => false,
+  'verify_peer_name' => false,
+  'dns' => false,
+  'local_cert' => 'client.pem'
+));
+
+// convert the array of bytes
+function toMsg($arr) {
+  $chars = array_map("chr", $arr);
+  return join($chars);
+}
+
+// connect to the server
+$connector->connect('tls://' . $host . ':6466')->then(function (ConnectionInterface $connection) use ($host) {
+  $connection->on('data', function ($data) use ($connection) {
+    $dataLen = strlen($data);
+    $arr = [];
+    for ($i=0; $i<$dataLen;$i++) {
+      $arr[] = ord($data[$i]);
+    }
+    $str = "[".implode(",", $arr)."]";
+    echo "data recv => ".$data." ".$str." (".strlen($data).")\n";
+
+    // if we receive [1,20,0,0] it means the server sent a ping
+    if (strpos($str, "[1,20,0,0]") === 0) {
+      // we can reply with a PONG [1,21,0,0] if we want
+      // $connection->write(toMsg([1,21,0,0]));
+    }
+    else if (strpos($str, "[1,7,0,") === 0) {
+      // we can send the command, here it's a VOLUME_UP
+      $connection->write(toMsg([1,2,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24]));
+      $connection->write(toMsg([1,2,0,16,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,24]));
+    }
+  });
+
+  // send the first message (configuration) to the server
+  $arr = [1,0,0,21,0,0,0,1,0,0,0,1,32,3,0,0,0,0,0,0,4,116,101,115,116];
+  $connection->write(toMsg($arr));
+}, 'printf');
+
+$loop->run();
+?>
+```
