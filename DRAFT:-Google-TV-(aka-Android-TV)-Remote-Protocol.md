@@ -320,7 +320,7 @@ $loop->run();
 
 # Send Commands
 
-Now that the client is paired with the server, we'll use **port 6466** to send the commands.
+Now that the client is paired with the server, we'll use **port 6466** to send the commands.   
 Please, note we'll use an array of bytes for the commands.
 
 ## Configuration message
@@ -335,13 +335,13 @@ The server will respond with an array of bytes that should start with `[1,7,0`
 You must send two messages to execute one command.
 
 The format is:
-> [1,2,0,{SIZE=16},0,0,0,0,0,0,0, {COUNTER} ,0,0,0, {PRESS=0} ,0,0,0,{KEYCODE}]
+> [1,2,0,{SIZE=16},0,0,0,0,0,0,0, {COUNTER} ,0,0,0, {PRESS=0} ,0,0,0,{KEYCODE}]    
 > [1,2,0,{SIZE=16},0,0,0,0,0,0,0,{COUNTER+1},0,0,0,{RELEASE=1},0,0,0,{KEYCODE}]
 
 The `{KEYCODE}` can be found on https://developer.android.com/reference/android/view/KeyEvent.
 
 For example, if we want to send a `VOLUME_UP`:
-> [1,2,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24]
+> [1,2,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24]    
 > [1,2,0,16,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,24]
 
 ## PHP Code
@@ -380,6 +380,7 @@ function toMsg($arr) {
 // connect to the server
 $connector->connect('tls://' . $host . ':6466')->then(function (ConnectionInterface $connection) use ($host) {
   $connection->on('data', function ($data) use ($connection) {
+    // convert the data received to an array of bytes
     $dataLen = strlen($data);
     $arr = [];
     for ($i=0; $i<$dataLen;$i++) {
