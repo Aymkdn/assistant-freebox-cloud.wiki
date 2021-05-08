@@ -325,7 +325,7 @@ Please, note we'll use an array of bytes for the commands.
 
 ## Protocol
 
-Each message is an array byte made of three components/parts:
+Each message is an array of byte made of three components/parts:
   -  (first) the type of the message
   -  (second) a separator
   -  (third) the payload
@@ -348,19 +348,19 @@ The payload is different for each type of message but he always have the same sy
 
 ## Configuration message
 
-Configuration id is 0
+Configuration type is `0`
 
 The payload content is :
-  -  1 as an 4 byte integer (2 times)
-  -  32 as a byte
-  -  3 as a byte
-  -  0 as a byte (6 times)
+  -  `1` as an 4 byte integer (2 times)
+  -  `32` as a byte
+  -  `3` as a byte
+  -  `0` as a byte (6 times)
   -  a string device name
 
 The device name is made by :
-  -  (first) converting the string to byte[]
-  -  (second) adding the byte[] length
-  -  (third) adding the byte[]
+1. converting the string to byte[]
+2. adding the byte[] length
+3. adding the byte[]
 
 Here is an example with device name "test"
 
@@ -368,7 +368,56 @@ Here is an example with device name "test"
 
 This is the first message that must be sent before sending command.
 
-The server will respond with an array of bytes that should start with `[1,7,0`
+## Configuration ack
+
+If the configuration message is fine, the server will response with an ack.
+
+Configuration ack type is `7`, so you should receive an array of byte that should start with `[1,7,0`
+
+The payload contains several information splited with separator made of `0,0,0,0`
+- A remote id (integer on 4 byte)
+- An hash (string, first byte is the length)
+- Device informations (string, first byte is the length)
+- Unkown information (string, first byte is the length)
+- Sort device name (string, first byte is the length)
+- Full device name (string, first byte is the length)
+
+Here is an exemple of response :
+> [1,7,0,152,0,0,0,2,0,0,0,0,40,97,100,52,53,101,98,50,51,101,51,100,99,100,55,52,49,102,100,97,48,55,99,98,101,98,97,99,100,48,54,56,54,55,56,52,51,57,55,102,51,0,0,0,0,52,70,114,101,101,98,111,120,47,102,98,120,56,97,109,47,102,98,120,56,97,109,58,57,47,80,73,47,118,57,46,54,46,50,54,58,117,115,101,114,47,114,101,108,101,97,115,101,45,107,101,121,115,0,0,0,0,2,80,73,0,0,0,0,7,70,114,101,101,98,111,120,0,0,0,0,18,70,114,101,101,98,111,120,32,80,108,97,121,101,114,32,80,79,80,0,0,0,28]
+
+
+`0,0,0,2` -> 2
+
+`40` -> String with a length of 40
+
+`97,100,52,53,101,98,50,51,101,51,100,99,100,55,52,49,102,100,97,48,55,99,98,101,98,97,99,100,48,54,56,54,55,56,52,51,57,55,102,51`
+
+-> "ad45eb23e3dcd741fda07cbebacd0686784397f3"
+
+`52` -> String with a length of 52
+
+`70,114,101,101,98,111,120,47,102,98,120,56,97,109,47,102,98,120,56,97,109,58,57,47,80,73,47,118,57,46,54,46,50,54,58,117,115,101,114,47,114,101,108,101,97,115,101,45,107,101,121,115`
+
+-> "Freebox/fbx8am/fbx8am:9/PI/v9.6.26:user/release-keys"
+
+`2` -> String with a length of 2
+
+`80,73`
+
+-> "PI"
+
+`7` -> String with a length of 7
+
+`70,114,101,101,98,111,120`
+
+-> "Freebox"
+
+`18` -> String with a length of 18
+
+`70,114,101,101,98,111,120,32,80,108,97,121,101,114,32,80,79,80`
+
+-> "Freebox Player POP"
+
 
 ## Commands
 
