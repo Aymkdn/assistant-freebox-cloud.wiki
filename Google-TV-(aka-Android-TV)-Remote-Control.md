@@ -323,10 +323,50 @@ $loop->run();
 Now that the client is paired with the server, we'll use **port 6466** to send the commands.   
 Please, note we'll use an array of bytes for the commands.
 
+## Protocol
+
+Each message is an array byte made of three components/parts:
+  -  (first) the type of the message
+  -  (second) a separator
+  -  (third) the payload
+
+### Message type
+
+The message type is two byte length
+  -  (first) the length, it's always 1
+  -  (second) the type of the message
+
+### Separator
+
+The separator is a 0 byte
+
+### Payload
+
+The payload is different for each type of message but he always have the same system :
+  -  (first) the length of the payload
+  -  (second) the payload
+
 ## Configuration message
 
-An initial message must be sent:
+Configuration id is 0
+
+The payload content is :
+  -  1 as an 4 byte integer (2 times)
+  -  32 as a byte
+  -  3 as a byte
+  -  0 as a byte (6 times)
+  -  a string device name
+
+The device name is made by :
+  -  (first) converting the string to byte[]
+  -  (second) adding the byte[] length
+  -  (third) adding the byte[]
+
+Here is an example with device name "test"
+
 > [1,0,0,21,0,0,0,1,0,0,0,1,32,3,0,0,0,0,0,0,4,116,101,115,116]
+
+This is the first message that must be sent before sending command.
 
 The server will respond with an array of bytes that should start with `[1,7,0`
 
