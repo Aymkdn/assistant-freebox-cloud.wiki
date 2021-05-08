@@ -3,12 +3,12 @@ This page explains how we can pair with a remote Android/Google TV to then send 
 The Android TV (aka `server` in this document) should have 2 open ports: **6466 and 6467**.
 
 To know more about the Android TV, we can enter the below Linux command:
-> openssl s_client -connect ANDROID_TV_IP:6467 -prexit -state -debug
+> openssl s_client -connect SERVER_IP:6467 -prexit -state -debug
 
 Which will return some information, including the **server's public certificate**.
 
 If you only want the server's public certificate:
-> openssl s_client -showcerts -connect 82.64.124.77:6467 </dev/null 2>/dev/null|openssl x509 -outform PEM > server.pem
+> openssl s_client -showcerts -connect SERVER_IP:6467 </dev/null 2>/dev/null|openssl x509 -outform PEM > server.pem
 
 # Pairing
 
