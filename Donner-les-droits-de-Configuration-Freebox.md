@@ -11,7 +11,7 @@
   ![Capture d'écran montrant l'icône pour la Gestion des accès](https://user-images.githubusercontent.com/946315/95864739-1d0abb80-0d66-11eb-9372-fa374f2d3d17.PNG)
 
 5. Cliquer sur l'onglet "**Applications"** puis repérer l'application qui se nomme <u>**"Kodono Configuration Freebox (Assistant Cloud)"**</u> (s'il y en a plusieurs, choisir celle qui se trouve le plus bas dans la liste), puis cliquer sur le bouton pour **Éditer** :   
-   ![Capture](https://user-images.githubusercontent.com/946315/99975401-78d35600-2da2-11eb-94da-2da00234751e.PNG)
+   ![Capture](https://user-images.githubusercontent.com/946315/119256823-cfd7ad80-bbc2-11eb-862a-f75adbef6ae8.png)
 
 6. Assurez-vous que la case **Modification des Réglages de la Freebox** soit bien cochée (les autres peuvent être laissées décochées) –    
 _Veuillez noter que Free donne automatiquement de nombreuses autorisations aux applications, <u>sans que l'auteur de l'application puisse les modifier</u>_ :    
