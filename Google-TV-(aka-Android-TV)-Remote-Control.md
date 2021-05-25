@@ -373,7 +373,7 @@ The device name is made by :
 2. adding the byte[] length
 3. adding the byte[]
 
-Here is an example of the message to be sent with a device named "test" (`t`=`116`, `e`=`101`, `s`=`115`, `t`=`116`):
+Here is an example of the message to be sent with a device named "test" (`t`=`116`, `e`=`101`, `s`=`115`, `t`=`116`) – I tried with something else than 'test' but it failed…:
 
 > [1,0,0,21,0,0,0,1,0,0,0,1,32,3,0,0,0,0,0,0,4,116,101,115,116]
 
