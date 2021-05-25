@@ -325,6 +325,8 @@ Please, note we'll use an array of bytes for the commands.
 
 ## Protocol
 
+Before looking at how to send a command, we'll review the content of the array of bytes that will be sent.
+
 Each message is an array of byte made of three components/parts:
   -  (first) the type of the message
   -  (second) a separator
@@ -346,9 +348,18 @@ The payload is different for each type of message but he always have the same sy
   -  (first) the length of the payload
   -  (second) the payload
 
-## Configuration message
+## Steps to send a command
 
-Configuration type is `0`
+To send a command you need:
+  1. Send a configuration message
+  2. Verify the ACK from the server
+  3. Send the command
+
+### Step 1: Configuration message
+
+**This is the first message that must be sent before sending any command.**
+
+The message type is `0`
 
 The payload content is :
   -  `1` as an 4 byte integer (2 times)
@@ -362,17 +373,15 @@ The device name is made by :
 2. adding the byte[] length
 3. adding the byte[]
 
-Here is an example with device name "test"
+Here is an example of the message to be sent with a device named "test" (`t`=`116`, `e`=`101`, `s`=`115`, `t`=`116`):
 
 > [1,0,0,21,0,0,0,1,0,0,0,1,32,3,0,0,0,0,0,0,4,116,101,115,116]
 
-This is the first message that must be sent before sending command.
+### Step 2: Configuration ACK
 
-## Configuration ack
+You need to verify the server's acknowledge.
 
-If the configuration message is fine, the server will response with an ack.
-
-Configuration ack type is `7`, so you should receive an array of byte that should start with `[1,7,0`
+**The message type is `7`, so it looks good when you receive an array of bytes that start with `[1,7,0`.**
 
 The payload contains several information splited with separator made of `0,0,0,0`
 - A remote id (integer on 4 byte)
@@ -400,9 +409,11 @@ Here is an exemple of response :
  - `18` represents the length of the next string;
  - `70,114,101,101,98,111,120,32,80,108,97,121,101,114,32,80,79,80` is the long device name (_"Freebox Player POP"_).
 
-## Commands
+### Step 3: Commands
 
-You must send two messages to execute one command.
+After steps 1 and 2, it's time to send the command.
+
+**You must send two messages to execute one command.**
 
 The format is:
 > [1,2,0,{SIZE=16},0,0,0,0,0,0,0, {COUNTER} ,0,0,0, {PRESS=0} ,0,0,0,{KEYCODE}]    
