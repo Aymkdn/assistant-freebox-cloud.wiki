@@ -13,8 +13,9 @@
 5. Cliquer sur l'onglet "**Applications"** puis repérer l'application qui se nomme <u>**"Assistant Cloud App (Freebox)"**</u> (s'il y en a plusieurs, choisir celle qui se trouve le plus bas dans la liste), puis cliquer sur le bouton pour **Éditer** – **ATTENTION de ne pas confondre avec l'application qui se nomme "Assistant (Freebox Player)"** :   
    ![Capture](https://user-images.githubusercontent.com/946315/99975401-78d35600-2da2-11eb-94da-2da00234751e.PNG)
 
-6. Assurez-vous que la case **Contrôle du Freebox Player** soit bien cochée (les autres peuvent être laissées décochées) –    
-_Veuillez noter que Free donne automatiquement de nombreuses autorisations aux applications, <u>sans que l'auteur de l'application puisse les modifier</u>, mais pour Assistant Cloud seul l'accès au Player est utile pour le moment !_ :    
-   ![image](https://user-images.githubusercontent.com/946315/105692406-ad78a080-5efe-11eb-80f6-1639c082559c.png)
+6. Assurez-vous que les 2 cases suivantes sont bien cochées (les autres peuvent être laissées décochées) – _Veuillez noter que Free donne automatiquement de nombreuses autorisations aux applications, <u>sans que l'auteur de l'application puisse les modifier</u>_: 
+    - **Modification des Réglages de la Freebox**  
+    - **Contrôle du Freebox Player**  
+   ![image](https://user-images.githubusercontent.com/946315/119257239-a455c280-bbc4-11eb-8bf9-4e57f8b9c0aa.png)
 
 
