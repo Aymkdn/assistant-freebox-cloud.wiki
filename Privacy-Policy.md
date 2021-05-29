@@ -42,7 +42,9 @@ Dans les applications installés sur votre Freebox (http://mafreebox.freebox.fr 
   - Les permissions de cette application sont celles **par défaut données par Free**, et il **n'est pas possible** de les modifier de façon programmatique… Cela signifie que je ne peux pas en demander moins !
   - L'application a des droits tels que "Accès au journal d'appels" et "Accès à la base de contacts de la Freebox" : veuillez noter qu'**en aucun cas** je n'utilise ces informations ! Vous pouvez tout à fait décocher ces cases.
 
-Cette application n'est utilisée qu'à partir de la v6 du site Web afin de proposer des [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F). Et pour la faire fonctionner, elle n'a besoin que du droit "Contrôle du Freebox Player". Une information spécifique est fournie sur le site si vous êtes éligible.
+Cette application n'est utilisée qu'à partir de la v6 du site Web afin de proposer des [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F), et à partir de la v8 pour configurer les Freebox Pop/Mini 4K. Pour faire fonctionner l'application, elle a besoin des droits "Modification des Réglages de la Freebox" et "Contrôle du Freebox Player". Une information spécifique est fournie sur le site lorsque ces permissions sont nécessaires.
+
+Veuillez noter que je m'engage à n'utiliser cette application que dans le cadre des services proposés.
 
 Concernant les droits donnés par défaut à l'application, je vous invite à aller vous plaindre sur le bugtracker de Free : https://dev.freebox.fr/bugs/task/30558
 
