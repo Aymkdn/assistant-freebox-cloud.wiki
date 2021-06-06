@@ -381,9 +381,10 @@ Here is an example of the message to be sent with a device named "test" (`t`=`11
 
 You need to verify the server's acknowledge.
 
-**The message type is `7`, so it looks good when you receive an array of bytes that start with `[1,7,0`.**
+**The message type is `7`, so it looks good when you receive an array of bytes that start with `[1,7,0`.   
+Followed by two more acknowledges: `[1,27,0,1,1]` and `[1,38,0,16,0,0,0,12,0,0,0,1,0,0,0,0,0,0,0,1]`**.
 
-The payload contains several information splited with separator made of `0,0,0,0`
+The first payload contains several information splited with separator made of `0,0,0,0`
 - A remote id (integer on 4 byte)
 - An hash (string, first byte is the length)
 - Device informations (string, first byte is the length)
@@ -409,11 +410,13 @@ Here is an exemple of response :
  - `18` represents the length of the next string;
  - `70,114,101,101,98,111,120,32,80,108,97,121,101,114,32,80,79,80` is the long device name (_"Freebox Player POP"_).
 
+**Once the 3 packets received, we can proceed and send commands.**
+
 ### Step 3: Commands
 
 After steps 1 and 2, it's time to send the command.
 
-**You must send two messages to execute one command.**
+**If you simulate a key press, you must send two messages to execute one command.**
 
 The format is:
 > [1,2,0,{SIZE=16},0,0,0,0,0,0,0, {COUNTER} ,0,0,0, {PRESS=0} ,0,0,0,{KEYCODE}]    
@@ -430,6 +433,10 @@ Or if you want to send `10`:
 > [1,2,0,16,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,8]  
 > [1,2,0,16,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,7]  
 > [1,2,0,16,0,0,0,0,0,0,0,3,0,0,0,1,0,0,0,7]
+
+It's also possible to launch an application with `intent`. For example, with Netflix, we send only one message:
+> // intent:#Intent;component=com.netflix.ninja/.MainActivity;end
+> [1,16,0,60,105,110,116,101,110,116,58,35,73,110,116,101,110,116,59,99,111,109,112,111,110,101,110,116,61,99,111,109,46,110,101,116,102,108,105,120,46,110,105,110,106,97,47,46,77,97,105,110,65,99,116,105,118,105,116,121,59,101,110,100]
 
 ## PHP Code
 
@@ -474,17 +481,35 @@ $connector->connect('tls://' . $host . ':6466')->then(function (ConnectionInterf
       $arr[] = ord($data[$i]);
     }
     $str = "[".implode(",", $arr)."]";
-    echo "data recv => ".$data." ".$str." (".strlen($data).")\n";
+    //echo "data recv => ".$data." ".$str." (".strlen($data).")\n";
 
     // if we receive [1,20,0,0] it means the server sent a ping
     if (strpos($str, "[1,20,0,0]") === 0) {
       // we can reply with a PONG [1,21,0,0] if we want
       // $connection->write(toMsg([1,21,0,0]));
-    }
-    else if (strpos($str, "[1,7,0,") === 0) {
-      // we can send the command, here it's a VOLUME_UP
-      $connection->write(toMsg([1,2,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24]));
-      $connection->write(toMsg([1,2,0,16,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,24]));
+    } else if ($str === "[1,27,0,1,1,1,38,0,16,0,0,0,12,0,0,0,1,0,0,0,0,0,0,0,1]" || $str === "[1,38,0,16,0,0,0,12,0,0,0,1,0,0,0,0,0,0,0,1]") {
+      // the server confirmed everything's OK so we can send the command
+      // let's send a 2 VOLUME_UP (press/release)
+      $messages = [
+        [ [1,2,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24], [1,2,0,16,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,24] ], // first VOLUME_UP
+        [ [1,2,0,16,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,24], [1,2,0,16,0,0,0,0,0,0,0,3,0,0,0,1,0,0,0,24] ]  // second VOLUME_UP
+      ];
+      // we need to add delay (300ms) between each command
+      $timer = 0;
+      $end = count($messages) - 1;
+      foreach($messages as $idx => $msg) {
+        $loop->addTimer($timer, function () use ($connection, $msg, $idx, $end) {
+          foreach($msg as $m) {
+            // echo "data sent (".$idx."/".$end.") => [".implode(',',$m)."]";
+            $connection->write(toMsg($m));
+          }
+          // if we reach the last message, we end the connection it
+          if ($idx === $end) {
+            $connection->end();
+          }
+        });
+        $timer += 0.3;
+      }
     }
   });
 
