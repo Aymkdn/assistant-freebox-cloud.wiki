@@ -1,5 +1,5 @@
 Pour mettre un bail statique à le Freebox Player : 
-  1. Aller sur http://mafreebox.freebox.fr/ depuis **UN ORDINATEUR** (cela ne fonctionne pas depuis un mobile ou une tablette), et depuis son réseau local
+  1. Aller sur http://mafreebox.freebox.fr/login.php depuis **UN ORDINATEUR** (cela ne fonctionne pas depuis un mobile ou une tablette), et depuis son réseau local
   2. Se connecter (afin d'accéder à l'interface Web de la Freebox)  
   3. Aller dans **Paramètres de la Freebox**, onglet **Mode avancé**
   4. Aller dans **DHCP**
