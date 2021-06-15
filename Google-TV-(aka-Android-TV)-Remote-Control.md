@@ -10,6 +10,8 @@ Which will return some information, including the **server's public certificate*
 If you only want the server's public certificate:
 > openssl s_client -showcerts -connect SERVER_IP:6467 </dev/null 2>/dev/null|openssl x509 -outform PEM > server.pem
 
+**You need to activatee the `USB Debug` in the `Developer Options` menu of the Android TV.**
+
 # Pairing
 
 **The pairing protocol will happen on port 6467.**
