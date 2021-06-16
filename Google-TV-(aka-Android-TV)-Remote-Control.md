@@ -382,7 +382,7 @@ Here is an example of the message to be sent with a device named "test" (`t`=`11
 You need to verify the server's acknowledge.
 
 **The message type is `7`, so it looks good when you receive an array of bytes that start with `[1,7,0`.   
-Followed by two more acknowledges: `[1,27,0,1,0]` (or `[1,27,0,1,1]` if you have the USB Debug mode activated) and `[1,38,0,16,0,0,0,12,0,0,0,1,0,0,0,0,0,0,0,1]`**.
+Followed by two more acknowledges: `[1,27,0,1,0…` (or `[1,27,0,1,1…` if you have the USB Debug mode activated) and `[1,38,0,16,0,0,0,12,0,0,0,1,0,0,0,0,0,0,0,1]`**.
 
 The first payload contains several information splited with separator made of `0,0,0,0`
 - A remote id (integer on 4 byte)
@@ -487,7 +487,7 @@ $connector->connect('tls://' . $host . ':6466')->then(function (ConnectionInterf
     if (strpos($str, "[1,20,0,0]") === 0) {
       // we can reply with a PONG [1,21,0,0] if we want
       // $connection->write(toMsg([1,21,0,0]));
-    } else if ($str === "[1,27,0,1,1,1,38,0,16,0,0,0,12,0,0,0,1,0,0,0,0,0,0,0,1]" || $str === "[1,27,0,1,0,1,38,0,16,0,0,0,12,0,0,0,1,0,0,0,0,0,0,0,1]" || $str === "[1,38,0,16,0,0,0,12,0,0,0,1,0,0,0,0,0,0,0,1]") {
+    } else if ($str === "[1,27,0,1,1,1,38,0,16,0,0,0,12,0,0,0,1,0,0,0,0,0,0,0,1]" || $str === "[1,27,0,1,0,1,38,0,16,0,0,0,12,0,0,0,1,0,0,0,0,0,0,0,0]" || $str === "[1,38,0,16,0,0,0,12,0,0,0,1,0,0,0,0,0,0,0,1]") {
       // the server confirmed everything's OK so we can send the command
       // let's send a 2 VOLUME_UP (press/release)
       $messages = [
