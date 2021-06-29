@@ -1,6 +1,3 @@
-## Pour un player Révolution / Devialet / One
-
-Pour que l'allumage de la Freebox fonctionne, il faut modifier la gestion de l'énergie : 
 * allumer la Freebox
 * aller dans le menu **Réglages**
 * aller dans **Système**
