@@ -9,7 +9,7 @@ Pour que l'allumage de la Freebox fonctionne, il faut modifier la gestion de l'�
 * aller dans **Gestion de l'énergie**
 * Pour **Action par défaut de la touche d'extinction**, il faut choisir **Mettre en veille**.
 
-## Pour un player Pop / Mini 4k
+## Pour un player Pop
 
 Il faut désactiver la veille profonde :  
 * allumer la Freebox
@@ -18,3 +18,12 @@ Il faut désactiver la veille profonde :
 * aller dans **Paramètres avancés**
 * aller dans **Économie d'énergie**
 * désactiver la **Veille profonde**
+
+## Pour un player Mini 4K
+
+Il faut désactiver la veille profonde :  
+* allumer la Freebox
+* aller dans **Paramètres**
+* Aller dans **Réglages Freebox**
+* Aller dans "Gestion de l'énergie**
+* désactiver la **Mise en veille profonde**
