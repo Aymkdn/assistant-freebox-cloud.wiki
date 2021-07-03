@@ -15,16 +15,24 @@ Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin 
 > <span>OK Google, avance / recule de X minutes (sur Freebox)</span>   
 > <span>OK Google, mets / lance Netflix (sur la Freebox)</span>  
 > <span>OK Google, mets / lance Amazon Prime (sur la Freebox)</span>  
-> <span>OK Google, mets / lance la TV (sur la Freebox)</span>   
+> <span>OK Google, mets / lance Disney+ (sur la Freebox)</span>  
+> <span>OK Google, mets / lance la TV / télévision (sur la Freebox)</span>   
+> <span>OK Google, lance la rediffusion / le Replay (sur la Freebox)</span> (va dans la section "Replay")  
 
-Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F), alors vous pouvez aussi essayer les commandes suivantes : 
-> <span>OK Google, mets le volume à 50% (sur la Freebox)</span>   
-> <span>OK Google, lance Youtube (sur la Freebox)</span>   
-> <span>OK Google, lance la Ligue 1 (sur la Freebox)</span>   
-> <span>OK Google, lance les Séries Canal+ (sur la Freebox)</span>   
-> <span>OK Google, lance la rediffusion / le Replay (sur la Freebox)</span> (va dans la section "Replay")    
-> <span>OK Google, lance Les Enregistrements / Mes Enregistrements (sur la Freebox)</span> (va dans la section "Mes Enregistrements")   
-> <span>OK Google, lance Les Musiques / Mes Musiques (sur la Freebox)</span> (va dans la section "Mes Musiques")   
-> <span>OK Google, lance Les Vidéos / Mes Vidéos (sur la Freebox)</span> (va dans la section "Mes Vidéos")   
+Des commandes sont spécifiques pour les Freebox Révolution, Devialet et One&nbsp;:
+> <span>OK Google, lance Les Enregistrements / Mes Enregistrements (sur la Freebox)</span> (va dans la section "Mes Enregistrements")
+> <span>OK Google, lance Les Musiques / Mes Musiques (sur la Freebox)</span> (va dans la section "Mes Musiques")  
+> <span>OK Google, lance Les Vidéos / Mes Vidéos (sur la Freebox)</span> (va dans la section "Mes Vidéos")  
 > <span>OK Google, lance Les Photos / Mes Photos (sur la Freebox)</span> (va dans la section "Mes Photos")   
-> <span>OK Google, lance Les Disques / Mes Disques (sur la Freebox)</span> (va dans la section "Mes Disques")   
+> <span>OK Google, lance Les Disques / Mes Disques (sur la Freebox)</span> (va dans la section "Mes Disques")
+
+Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) pour les Freebox Révolution, Devialet et One, alors vous pouvez régler plus finalement le volume (le volume affiché pourrait être légèrement différent de celui demandé)&nbsp;: 
+> <span>OK Google, mets le volume à 50% (sur la Freebox) </span>     
+
+Pour les Freebox Révolution, Devialet et One qui ont activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F), ainsi que pour les Freebox Pop&nbsp;: 
+> <span>OK Google, mets / lance Youtube (sur la Freebox)</span>   
+> <span>OK Google, mets / lance la Ligue 1 (sur la Freebox)</span>   
+> <span>OK Google, mets / lance les Séries Canal+ (sur la Freebox)</span>   
+> <span>OK Google, mets / lance Disney+ (sur Freebox)</span>  
+> <span>OK Google, mets / lance VLC (sur Freebox)</span>  
+> <span>OK Google, mets / lance Nova (sur Freebox)</span>  
