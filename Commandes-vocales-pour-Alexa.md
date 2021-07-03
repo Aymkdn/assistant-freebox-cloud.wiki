@@ -11,10 +11,12 @@ Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin 
 > <span>Alexa, baisse / diminue le son / volume (de la Freebox)</span>  
 > <span>Alexa, monte / augmente le son / volume (de la Freebox)</span>  
 > <span>Alexa, mets sur pause (la Freebox)</span>  
-> <span>Alexa, mets lecture / remets lecture / reprends la lecture (sur la Freebox)</span>
-
-Pour lancer Netflix, dites : 
-> <span>Alexa, mets la chaine 130 (sur Freebox)</span>  
-
-Pour lancer Amazon Prime, dites : 
-> <span>Alexa, mets la chaine 131 (sur Freebox)</span>  
+> <span>Alexa, mets lecture / remets lecture / reprends la lecture (sur la Freebox)</span> 
+> <span>Alexa, mets / lance Netflix (sur Freebox)</span>  
+> <span>Alexa, mets / lance Prime Video (sur Freebox)</span>  
+> <span>Alexa, mets / lance Free TV Player (sur Freebox) : pour mettre la télévision</span>  
+> <span>Alexa, mets / lance Youtube (sur Freebox)</span>  
+> <span>Alexa, mets / lance Disney+ (sur Freebox)</span>  
+> <span>Alexa, mets / lance My Canal (sur Freebox) : pour l'application Canal Séries</span>  
+> <span>Alexa, mets / lance l'accueil (sur Freebox) : pour revenir au menu d'accueil</span>  
+> <span>Alexa, mets / lance VLC (sur Freebox)</span>  
