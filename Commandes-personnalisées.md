@@ -37,11 +37,37 @@ Mots-clés équivalents :
  - `back` = `red`
  - `pause` = `play`
 
-(*) si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) alors `on` va seulement allumer si la box est éteinte, et `off` va seulement éteindre si elle est allumée. Pour le moment ces fonctionnalités avancées sont réservées aux utilisateurs de Google Home respectant certains critères, mais cela s'étendra aux utilisateurs d'Alexa plus tard : vous serez averti lorsque vous serez éligible. 
+(*) si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) alors `on` va seulement allumer si la box est éteinte, et `off` va seulement éteindre si elle est allumée. 
 
 ## Raccourcis
 
-Des mots-clés qui permettent des actions spéciales :
+Des mots-clés qui permettent des actions spéciales
+
+### Accès aux menus
+
+**ATTENTION** : ces raccourcis ne vont fonctionner sur les Freebox Devialet et One que si vous n'avez pas personnalisé votre interface des menus ou si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F)
+
+- `tv` : permet de lancer une chaine de télévision
+- `home` : revient au menu principal de l'interface de la box
+- `videos` : accède aux vidéos stockées sur le disque dur de la Freebox – non disponible sur la Freebox Pop
+- `replay` : accède au Replay
+- `netflix` : lance Netflix
+- `amazon` : lance Amazon Prime
+- `disney` : lance l'application Disney+ – uniquement sur la Freebox Pop
+- `ligue1` : lance l'application "Uber Eats Ligue 1"
+- `canalseries` : lance l'application Canal+ Séries
+- `youtube` : lance l'application Youtube
+- `vlc` : lance l'application VLC – uniquement sur la Freebox Pop
+- `nova` : lance l'application Nova – uniquement sur la Freebox Pop
+- `enregistrements` : accède aux enregistrements
+- `musiques` : accède à « Mes Musiques » – non disponible sur la Freebox Pop
+- `photos` : accède à « Mes Photos » – non disponible sur la Freebox Pop
+- `disques` : accède à « Mes Disques » – non disponible sur la Freebox Pop
+- `direct` : remet le direct après qu'un programme ait été mis en pause – uniquement pour Freebox Révolution et Freebox Pop
+
+### Commandes spéciales
+
+#### Pour les Freebox Révolution, Devialet et One
 
 - `soundLongDown` : baisse le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_dec` en simulant un appui long)
 - `soundLongUp` : augmente le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_inc` en simulant un appui long)
@@ -51,24 +77,9 @@ Des mots-clés qui permettent des actions spéciales :
 - `downLong`: simule un appui _long_ sur la touche <kbd>flèche bas</kbd> de la télécommande
 - `leftLong` : simule un appui _long_ sur la touche <kbd>flèche gauche</kbd> de la télécommande
 - `rightLong` : simule un appui _long_ sur la touche <kbd>flèche droite</kbd> de la télécommande
-- `waitXXXX` : enclenche un timer de XXXX millisecondes
-- `zappe sur ABC` ou `zappe sur la 123` :h permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 (exemple : `freebox_zappe sur la 1` ou `freebox_zappe sur TF1`)
-- `zappelong sur ABC` ou `zappelong sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 en faisant un appui long sur la touche (typiquement cela est utilisé pour le changement de chaine dans "Les Chaines Canal")
+- `zappelong sur ABC` ou `zappelong sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 en faisant un appui long sur la touche (cela était autre utilisé pour le changement de chaine dans "Les Chaines Canal")
 
-### Accès aux menus
+#### Pour toutes les Freebox
 
-**ATTENTION** : ces raccourcis ne vont fonctionner que si vous n'avez pas personnalisé votre interface des menus de la Freebox ou si vous avez activé les [fonctionnalités avancées[(https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F)
-
-- `tv` : envoie une séquence permettant d'accéder aux chaines de télévision
-- `home` : envoie une séquence permettant de revenir au menu principal de l'interface de la box
-- `videos` : envoie une séquence permettant d'accéder aux vidéos stockées sur le disque dur de la Freebox
-- `replay` : envoie une séquence permettant d'accéder au Replay
-- `netflix` : envoie une séquence permettant d'accéder à Netflix
-- `amazon` : envoie une séquence permettant d'accéder à Amazon Prime
-- `ligue1` : lance l'application "Uber Eats Ligue 1"
-- `canalseries` : lance l'application Canal+ Séries
-- `enregistrements` : envoie une séquence permettant d'accéder aux enregistrements
-- `musiques` : envoie une séquence permettant d'accéder à « Mes Musiques »
-- `photos` : envoie une séquence permettant d'accéder à « Mes Photos »
-- `disques` : envoie une séquence permettant d'accéder à « Mes Disques »
-- `direct` : (seulement pour Freebox Révolution) permettant de remettre le direct après qu'un programme a été mis en pause
+- `waitXXXX` : enclenche une attente de XXXX millisecondes (par exemple : `wait1000` va attendre 1 seconde)
+- `zappe sur ABC` ou `zappe sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123
