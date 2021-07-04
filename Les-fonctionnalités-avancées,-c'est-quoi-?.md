@@ -1,4 +1,4 @@
-**Activer les « fonctionnalités avancées » va vous permettre de mieux exploiter votre Freebox**. Attention, cette option n'est disponible que pour les Freebox Révolution, Devialet et One.
+**Activer les « fonctionnalités avancées » va vous permettre de mieux exploiter votre Freebox**. Attention, cette option n'est disponible que pour les **Freebox Révolution, Devialet et One**.
 
 Quelques exemples de choses possibles grâce à ça : 
 * Votre assistant (Google ou Alexa) **connaitra le statut de votre Freebox** (donc si elle est allumée, éteinte, en cours de lecture, …) – _ce qui n'est pas possible sans cette activation_ ;
