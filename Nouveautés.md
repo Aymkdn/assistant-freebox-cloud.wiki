@@ -1,3 +1,9 @@
+**6 juillet 2021**
+
+  - Version 8
+  - Support de la Freebox Pop
+  - Ajout du lancement d'applications avec Alexa
+
 **17 janvier 2021**
 
   - Version 7 en ligne
