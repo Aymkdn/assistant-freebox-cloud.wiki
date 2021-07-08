@@ -54,6 +54,7 @@ Des mots-clés qui permettent des actions spéciales
 - `netflix` : lance Netflix
 - `amazon` : lance Amazon Prime
 - `disney` : lance l'application Disney+ – uniquement sur la Freebox Pop
+- `ocs` : permet de lancer l'application OCS – uniquement sur la Freebox Pop
 - `ligue1` : lance l'application "Uber Eats Ligue 1"
 - `canalseries` : lance l'application Canal+ Séries
 - `youtube` : lance l'application Youtube
@@ -78,10 +79,6 @@ Des mots-clés qui permettent des actions spéciales
 - `leftLong` : simule un appui _long_ sur la touche <kbd>flèche gauche</kbd> de la télécommande
 - `rightLong` : simule un appui _long_ sur la touche <kbd>flèche droite</kbd> de la télécommande
 - `zappelong sur ABC` ou `zappelong sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 en faisant un appui long sur la touche (cela était autre utilisé pour le changement de chaine dans "Les Chaines Canal")
-
-#### Pour la Freebox Pop
-
-- `ocs` : permet de lancer l'application OCS
 
 #### Pour toutes les Freebox
 
