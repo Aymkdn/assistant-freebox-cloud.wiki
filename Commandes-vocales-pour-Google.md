@@ -4,7 +4,7 @@ Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin 
 
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
-> <span>OK Google, zappe sur … / affiche … (sur la Freebox)</span>  
+> <span>OK Google, zappe sur … (sur la Freebox)</span>  
 > <span>OK Google, chaine suivante / chaine précédente</span>   
 > <span>OK Google, coupe le son (de la Freebox)</span>  
 > <span>OK Google, remets le son (de la Freebox)</span>  
