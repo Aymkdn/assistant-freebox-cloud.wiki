@@ -2,9 +2,11 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
+ATTENTION : il existe actuellement **un bug avec Google qui fait qu'il comprend mal le nom des chaines (« désolé, je ne comprends pas »)**, par contre cela **fonctionne avec le numéro de la chaine**. Le problème a été remonté à Google…
+
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
-> <span>OK Google, zappe sur … (sur la Freebox)</span>  
+> <span>OK Google, mets la chaine … / zappe sur … / affiche … (sur la Freebox)</span>  
 > <span>OK Google, chaine suivante / chaine précédente</span>   
 > <span>OK Google, coupe le son (de la Freebox)</span>  
 > <span>OK Google, remets le son (de la Freebox)</span>  
