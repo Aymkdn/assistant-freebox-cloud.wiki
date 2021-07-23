@@ -6,7 +6,7 @@ ATTENTION : il existe actuellement **un bug avec Google** qui fait qu'il **compr
 
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
-> <span>OK Google, mets … / zappe sur … / affiche … (sur la Freebox)</span>  
+> <span>OK Google, mets … / zappe sur … (sur la Freebox)</span>  
 > <span>OK Google, chaine suivante / chaine précédente</span>   
 > <span>OK Google, coupe le son (de la Freebox)</span>  
 > <span>OK Google, remets le son (de la Freebox)</span>  
