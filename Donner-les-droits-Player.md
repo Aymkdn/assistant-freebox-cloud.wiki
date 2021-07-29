@@ -14,7 +14,7 @@
    **ATTENTION de ne pas confondre avec l'application qui se nomme "Assistant (Freebox Player)"** :   
    ![Capture](https://user-images.githubusercontent.com/946315/99975401-78d35600-2da2-11eb-94da-2da00234751e.PNG)
 
-6. Assurez-vous que les 2 cases suivantes sont bien cochées (les autres peuvent être laissées décochées) – _Veuillez noter que Free donne automatiquement de nombreuses autorisations aux applications, <u>sans que l'auteur de l'application puisse les modifier</u>_: 
+6. Assurez-vous que les 2 cases suivantes sont bien cochées (les autres peuvent être laissées décochées) – _Veuillez noter que Free donne automatiquement de nombreuses autorisations aux applications, <u>sans que l'auteur de l'application puisse les modifier</u>_ ([en savoir plus](https://assistant.kodono.info/freebox/doc/wiki.php?page=Privacy-Policy#les-droits-de-lapplication-sur-freeboxos))&nbsp;: 
     - **Modification des Réglages de la Freebox**  
     - **Contrôle du Freebox Player**  
    ![image](https://user-images.githubusercontent.com/946315/119257239-a455c280-bbc4-11eb-8bf9-4e57f8b9c0aa.png)
