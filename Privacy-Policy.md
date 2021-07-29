@@ -36,7 +36,7 @@ Afin de pouvoir mieux assister les utilisateurs, il y a un tchat en direct d'ins
 
 ## Les droits de l'application sur FreeboxOS
 
-Dans les applications installés sur votre Freebox (http://mafreebox.freebox.fr/login.php > "Paramètres de la Freebox" > "Mode Avancé" > "Gestion des Accès" > "Applications"), vous pourriez avoir une application appelée **"Assistant Cloud App (Freebox)"**.
+Dans les applications installées sur votre Freebox (http://mafreebox.freebox.fr/login.php > "Paramètres de la Freebox" > "Mode Avancé" > "Gestion des Accès" > "Applications"), vous pourriez avoir une application appelée **"Assistant Cloud App (Freebox)"**.
 
 À savoir : 
   - Les permissions de cette application sont celles **par défaut données par Free**, et il **n'est pas possible** de les modifier de façon programmatique… Cela signifie que je ne peux pas en demander moins&nbsp;!
