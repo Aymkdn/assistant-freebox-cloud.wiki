@@ -17,7 +17,7 @@ Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin 
 > <span>Alexa, mets / lance Free TV Player (sur Freebox) : <em>pour mettre la télévision</em></span>  
 
 
-Pour les Freebox Révolution, Devialet et One qui ont activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F), ainsi que pour les Freebox Pop&nbsp;: 
+Pour les Freebox Révolution, Devialet et One qui ont activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F), ainsi que pour les Freebox Pop/Mini 4K&nbsp;: 
 > <span>Alexa, mets / lance Youtube / l'application Youtube (sur Freebox)</span>  
 > <span>Alexa, mets / lance Disney+ (sur Freebox)</span>  
 > <span>Alexa, mets / lance My Canal (sur Freebox) : <em>pour l'application Canal Séries</em></span>  
