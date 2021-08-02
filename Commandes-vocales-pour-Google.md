@@ -31,7 +31,7 @@ Des commandes sont spécifiques pour les Freebox Révolution, Devialet et One&nb
 Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) pour les Freebox Révolution, Devialet et One, alors vous pouvez régler plus finalement le volume (le volume affiché pourrait être légèrement différent de celui demandé)&nbsp;: 
 > <span>OK Google, mets le volume à 50% (sur la Freebox) </span>     
 
-Pour les Freebox Révolution, Devialet et One qui ont activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F), ainsi que pour les Freebox Pop&nbsp;: 
+Pour les Freebox Révolution, Devialet et One qui ont activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F), ainsi que pour les Freebox Pop/Mini 4K&nbsp;: 
 > <span>OK Google, mets / lance Youtube (sur la Freebox)</span>   
 > <span>OK Google, mets / lance la Ligue 1 (sur la Freebox)</span>   
 > <span>OK Google, mets / lance les Séries Canal+ (sur la Freebox)</span>   
