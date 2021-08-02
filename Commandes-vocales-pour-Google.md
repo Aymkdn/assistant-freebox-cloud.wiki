@@ -19,14 +19,14 @@ ATTENTION : il existe actuellement **un bug avec Google** qui fait qu'il **compr
 > <span>OK Google, mets / lance Amazon Prime (sur la Freebox)</span>  
 > <span>OK Google, mets / lance Disney+ (sur la Freebox)</span>  
 > <span>OK Google, mets / lance la TV / télévision (sur la Freebox)</span>   
-> <span>OK Google, lance la rediffusion / le Replay (sur la Freebox)</span> (va dans la section "Replay")  
+> <span>OK Google, lance la rediffusion / le Replay (sur la Freebox)</span> _(pour aller dans la section "Replay")_  
 
 Des commandes sont spécifiques pour les Freebox Révolution, Devialet et One&nbsp;:
-> <span>OK Google, lance Les Enregistrements / Mes Enregistrements (sur la Freebox)</span> (va dans la section "Mes Enregistrements")
-> <span>OK Google, lance Les Musiques / Mes Musiques (sur la Freebox)</span> (va dans la section "Mes Musiques")  
-> <span>OK Google, lance Les Vidéos / Mes Vidéos (sur la Freebox)</span> (va dans la section "Mes Vidéos")  
-> <span>OK Google, lance Les Photos / Mes Photos (sur la Freebox)</span> (va dans la section "Mes Photos")   
-> <span>OK Google, lance Les Disques / Mes Disques (sur la Freebox)</span> (va dans la section "Mes Disques")
+> <span>OK Google, lance Les Enregistrements / Mes Enregistrements (sur la Freebox)</span> _(pour aller dans la section "Mes Enregistrements")_
+> <span>OK Google, lance Les Musiques / Mes Musiques (sur la Freebox)</span> _(pour aller dans la section "Mes Musiques")_  
+> <span>OK Google, lance Les Vidéos / Mes Vidéos (sur la Freebox)</span> _(pour aller dans la section "Mes Vidéos")_  
+> <span>OK Google, lance Les Photos / Mes Photos (sur la Freebox)</span> _(pour aller dans la section "Mes Photos")_   
+> <span>OK Google, lance Les Disques / Mes Disques (sur la Freebox)</span> _(pour aller dans la section "Mes Disques")_
 
 Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) pour les Freebox Révolution, Devialet et One, alors vous pouvez régler plus finalement le volume (le volume affiché pourrait être légèrement différent de celui demandé)&nbsp;: 
 > <span>OK Google, mets le volume à 50% (sur la Freebox) </span>     
