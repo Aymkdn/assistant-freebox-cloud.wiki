@@ -22,7 +22,7 @@ ATTENTION : il existe actuellement **un bug avec Google** qui fait qu'il **compr
 > <span>OK Google, lance la rediffusion / le Replay (sur la Freebox)</span> : _pour aller dans la section "Replay"_  
 
 Des commandes sont spécifiques pour les Freebox Révolution, Devialet et One&nbsp;:
-> <span>OK Google, lance Les Enregistrements / Mes Enregistrements (sur la Freebox)</span> _pour aller dans la section "Mes Enregistrements"_
+> <span>OK Google, lance Les Enregistrements / Mes Enregistrements (sur la Freebox)</span> _pour aller dans la section "Mes Enregistrements"_   
 > <span>OK Google, lance Les Musiques / Mes Musiques (sur la Freebox)</span> : _pour aller dans la section "Mes Musiques"_  
 > <span>OK Google, lance Les Vidéos / Mes Vidéos (sur la Freebox)</span> : _pour aller dans la section "Mes Vidéos"_  
 > <span>OK Google, lance Les Photos / Mes Photos (sur la Freebox)</span> : _pour aller dans la section "Mes Photos"_   
