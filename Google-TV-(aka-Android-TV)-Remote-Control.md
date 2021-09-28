@@ -1,3 +1,5 @@
+**Attention, this method only works with a version < 5 of the "[Android TV Remote Service](https://play.google.com/store/apps/details?id=com.google.android.tv.remote.service)"**
+
 This page explains how we can pair with a remote Android/Google TV to then send commands (like changing the channel, the volume, etc). Thanks to [@hubertlejaune](https://github.com/hubertlejaune) for his tremendous help.
 
 The Android TV (aka `server` in this document) should have 2 open ports: **6466 and 6467**.
