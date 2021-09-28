@@ -17,7 +17,16 @@ Pour ce faire :
     - Sélectionner l'application pour l'ouvrir   
     - Se déplacer à l'aide des flèches de la télécommande puis cliquer sur la description avec la touche OK  
       ![image](https://user-images.githubusercontent.com/946315/135145278-acecb001-7357-4292-92f0-fd8bbb3edc08.png)
-  4. Vérifiez la version : si elle commence par _4._ alors c'est tout bon, mais si elle commence par _5._ alors ça ne va pas   
+  4. Vérifier la version : **si elle commence par _4._ alors c'est tout bon**, mais si elle commence par _5._ alors ça ne va pas   
      ![image](https://user-images.githubusercontent.com/946315/135145830-6ba772e0-1fd9-433d-b511-8bc33445448c.png)
-  5. Si vous avez la version 5, il faut revenir à l'écran précédent, puis cliquez sur **"Désinstaller"**, qui va alors désinstaller la mise à jour    
-     
+     - **Si vous avez la version 5**, il faut revenir à l'écran précédent, puis cliquez sur **"Désinstaller"**, qui va alors désinstaller la mise à jour    
+     ![image](https://user-images.githubusercontent.com/946315/135146248-ceeb55dc-0651-4376-b438-4ba999a1526a.png)
+  5. Désactiver les mises à jour automatiques :   
+     - Se déplacer sur le cercle en haut à droite de l'interface Play Store (votre avatar) et cliquer dessus   
+     - Aller dans **Paramètres**  
+     - Aller dans **Mise à jour automatique des applis**  
+       ![image](https://user-images.githubusercontent.com/946315/135147011-e3fe577a-3853-4e83-9099-4dc59a6359bc.png)
+     - Choisir **Ne pas mettre automatiquement à jour les applications**   
+       ![image](https://user-images.githubusercontent.com/946315/135147219-2c50b14b-2e0a-43c0-aa16-3b33b06dce62.png)
+
+  
