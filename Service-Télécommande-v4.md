@@ -20,7 +20,8 @@ Pour ce faire :
 4. Vérifier la version : **si elle commence par _4._ alors c'est tout bon**, mais si elle commence par _5._ alors ça ne va pas   
      ![image](https://user-images.githubusercontent.com/946315/135145830-6ba772e0-1fd9-433d-b511-8bc33445448c.png)
      - **Si vous avez la version 5**, il faut revenir à l'écran précédent, puis cliquez sur **"Désinstaller"**, qui va alors désinstaller la mise à jour    
-     ![image](https://user-images.githubusercontent.com/946315/135146248-ceeb55dc-0651-4376-b438-4ba999a1526a.png)
+     ![image](https://user-images.githubusercontent.com/946315/135146248-ceeb55dc-0651-4376-b438-4ba999a1526a.png)   
+     - Il est possible que le programme continue à afficher la version 5 après cette manipulation, mais pour autant l'association devrait maintenant fonctionner et les commandes vocales également. 
 5. Désactiver les mises à jour automatiques :   
      - Se déplacer sur le cercle en haut à droite de l'interface Play Store (votre avatar) et cliquer dessus   
      - Aller dans **Paramètres**  
