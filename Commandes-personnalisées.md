@@ -16,6 +16,7 @@ Mots-clés qui simulent un appui sur une touche de la télécommande :
 - `free` : simule l'appui sur la touche <kbd>Free</kbd> de la télécommande
 - `mute` : simule l'appui sur la touche <kbd>muet</kbd> de la télécommande
 - `play` : simule l'appui sur la touche <kbd>lecture</kbd> / <kbd>pause</kbd> de la télécommande
+- `rec` : simule l'appui sur la touche <kbd>rec</kbd> de la télécommande
 - `fwd` : simule l'appui sur la touche <kbd>avance rapide</kbd> de la télécommande
 - `bwd` : simule l'appui sur la touche <kbd>retour rapide</kbd> de la télécommande
 - `vol_inc` : simule l'appui sur la touche <kbd>volume plus</kbd> de la télécommande
