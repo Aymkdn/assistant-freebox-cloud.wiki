@@ -1,4 +1,4 @@
-Si vous possédez une Freebox Delta, vous pourriez déjà avoir avec un appareil appelé "Freebox" dans Alexa et qui est ajoutée par Free. **Il faut donc soit la désactiver soit la renommer pour éviter tout problème de compréhension de la part d'Alexa**.
+Si vous possédez une Freebox Delta, vous pourriez déjà avoir avec un appareil appelé "Freebox" dans Alexa et qui est ajouté par Free. **Il faut donc soit la désactiver soit la renommer pour éviter tout problème de compréhension de la part d'Alexa**.
 
 Pour ce faire : 
 1. Ouvrez l'application Alexa sur votre téléphone
