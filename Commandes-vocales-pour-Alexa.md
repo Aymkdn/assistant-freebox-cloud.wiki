@@ -12,6 +12,8 @@ Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin 
 > <span>Alexa, monte / augmente le son / volume (de la Freebox)</span>  
 > <span>Alexa, mets sur pause (la Freebox)</span>  
 > <span>Alexa, mets lecture / remets lecture / reprends la lecture / retire la pause (sur la Freebox)</span>   
+> <span>Alexa, avance de X minutes</span>    
+> <span>Alexa, rembobine de X minutes</span>    
 > <span>Alexa, mets / lance Netflix (sur Freebox)</span>  
 > <span>Alexa, mets / lance Prime (sur Freebox) : <em>permet de lancer Amazon Prime Vidéo</em></span>  
 > <span>Alexa, mets / lance Free TV Player (sur Freebox) : <em>pour mettre la télévision</em></span>  
