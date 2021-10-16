@@ -8,7 +8,6 @@ Comment
   - [Comment créer une commande vocale personnalisée avec Google ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Cr%C3%A9er-une-applet-IFTTT-pour-Google)
   - [Comment créer une commande vocale personnalisée avec Alexa ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Cr%C3%A9er-une-applet-IFTTT-pour-Alexa)
   - [Comment faire fonctionner avec Siri ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Comment-faire-fonctionner-avec-Siri-%3F)
-  - [Comment configurer manuellement la Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Configuration-manuelle-de-la-Freebox)
   - [Comment supprimer mon compte ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Comment-supprimer-mon-compte-%3F)
 
 Commandes
