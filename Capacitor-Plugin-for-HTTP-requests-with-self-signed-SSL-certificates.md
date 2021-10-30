@@ -161,6 +161,8 @@ public class HttpClientPlugin extends Plugin {
 }
 ```
 
+Register the plugin in `MainActivity.java` (see the [documentation](https://capacitorjs.com/docs/android/custom-code)).
+
 In our JavaScript web app, we create a file called `HttpClient.js`:
 ```js
 import { registerPlugin } from '@capacitor/core';
