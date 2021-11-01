@@ -2,7 +2,7 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
-ATTENTION : il peut arriver que Google comprenne mal le nom des chaines (« désolé, je ne comprends pas »)**, par contre cela **fonctionne avec le numéro de la chaine**.
+Remarque : il peut arriver que Google comprenne mal le nom des chaines (« désolé, je ne comprends pas »)**, par contre cela **fonctionne avec le numéro de la chaine**.
 
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
