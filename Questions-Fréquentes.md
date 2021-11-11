@@ -13,7 +13,7 @@ Des questions ?
 - [La Freebox 4K Mini ou Pop sont-elle supportées ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/%C3%89ligibilit%C3%A9)
 - [Depuis mon passage à la Fibre ça ne marche plus !](#depuis-mon-passage-%C3%A0-la-fibre-%C3%A7a-ne-marche-plus-)
 - [Alexa me dit : « Je n'ai trouvé aucune skill vidéo activée qui puisse faire ce que vous voulez »](#alexa-me-dit---je-nai-trouv%C3%A9-aucune-skill-vid%C3%A9o-activ%C3%A9e-qui-puisse-faire-ce-que-vous-voulez-)
-- [Google me dit : « Je ne peux pas lire ce contenu sur cet appareil mais vous pouvez me demander de le faire sur l'un de vos autres appareils »]()
+- [Google me dit : « Je ne peux pas lire ce contenu sur cet appareil mais vous pouvez me demander de le faire sur l'un de vos autres appareils »](#google-me-dit---je-ne-peux-pas-lire-ce-contenu-sur-cet-appareil-mais-vous-pouvez-me-demander-de-le-faire-sur-lun-de-vos-autres-appareils-)
 
 Pour le reste, **consultez le menu de droite** (ou le **menu tout en bas** si vous êtes sur mobile). 
 
