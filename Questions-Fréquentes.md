@@ -13,6 +13,7 @@ Des questions ?
 - [La Freebox 4K Mini ou Pop sont-elle supportées ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/%C3%89ligibilit%C3%A9)
 - [Depuis mon passage à la Fibre ça ne marche plus !](#depuis-mon-passage-%C3%A0-la-fibre-%C3%A7a-ne-marche-plus-)
 - [Alexa me dit : « Je n'ai trouvé aucune skill vidéo activée qui puisse faire ce que vous voulez »](#alexa-me-dit---je-nai-trouv%C3%A9-aucune-skill-vid%C3%A9o-activ%C3%A9e-qui-puisse-faire-ce-que-vous-voulez-)
+- [Google me dit : « Je ne peux pas lire ce contenu sur cet appareil mais vous pouvez me demander de le faire sur l'un de vos autres appareils »]()
 
 Pour le reste, **consultez le menu de droite** (ou le **menu tout en bas** si vous êtes sur mobile). 
 
@@ -44,5 +45,13 @@ Lorsque vous passez à la Fibre, vous changez d'adresse IP. Il vous faut donc re
 Il arrive qu'Alexa ne sache pas à quel appareil elle doit parler. Dans ce cas, précisez qu'il s'agit de la Freebox. Par exemple, au lieu de dire _"Mets M6"_, dites lui _"Mets M6 sur Freebox"_.
 
 Consultez aussi les [commandes vocales disponibles pour Alexa](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Commandes-vocales#pour-alexa).
+
+## Google me dit : « Je ne peux pas lire ce contenu sur cet appareil mais vous pouvez me demander de le faire sur l'un de vos autres appareils »
+
+Si cela arrive même en précisant **« sur Freebox »**, alors essayez ces conseils qui proviennent d'un agent de Google : 
+1. Désactivez puis réactivez les résultats personnalisés en [suivant ce lien](https://support.google.com/googlenest/answer/7684543?hl=fr) ;
+2. Ajouter la langue « Anglais (Etats-Unis) » à votre Assistant Google. Pour ce faire, appuyez sur votre compte en haut à droite, puis sur **Paramètres de l'Assistant Google**, là cherchez **Langues** puis sélectionnez la. Cette langue s'ajoutera au français ;
+3. Tentez de nouveau la commande vocale après ces manipulations.
+
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
