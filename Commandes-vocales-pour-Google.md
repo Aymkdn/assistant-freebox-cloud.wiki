@@ -38,3 +38,4 @@ Pour les Freebox Révolution, Devialet et One qui ont activé les [fonctionnalit
 > <span>OK Google, mets / lance Disney+ (sur Freebox)</span>  
 > <span>OK Google, mets / lance VLC (sur Freebox)</span>  
 > <span>OK Google, mets / lance Nova (sur Freebox)</span>  
+> <span>OK Google, mets / lance Molotov (sur Freebox)</span>  
