@@ -45,7 +45,7 @@ We respond with the below payload:
   - `8`: it's the **tag type**??
   - `3`: it's the **encoding type** (`0` for `ENCODING_TYPE_UNKNOWN`, `1` for `ENCODING_TYPE_ALPHANUMERIC`, `2` for `ENCODING_TYPE_NUMERIC`, `3` for `ENCODING_TYPE_HEXADECIMAL`, `4` for `ENCODING_TYPE_QRCODE`)
   - `16`: it's the **size tag**??
-  - `6`: it's the **size**??
+  - `6`: it's the **symbol length**??
   - `24`: it's the **preferred role tag**??
   - `1`: it's the **preferred role** (`1` for `ROLE_TYPE_INPUT`)
 
@@ -70,7 +70,7 @@ We respond with the below payload:
   - `8`: it's the **type tag**
   - `3`: it's the **protocol encoding** (`0` for `ENCODING_TYPE_UNKNOWN`, `1` for `ENCODING_TYPE_ALPHANUMERIC`, `2` for `ENCODING_TYPE_NUMERIC`, `3` for `ENCODING_TYPE_HEXADECIMAL`, `4` for `ENCODING_TYPE_QRCODE`)
   - `16`: it's the **size tag**??
-  - `6`: ??
+  - `6`: it's the **symbol length**??
   - `16`: it's the **preferred role tag**??
   - `1`: it's the **preferred role** (`1` for `ROLE_TYPE_INPUT`)
 
