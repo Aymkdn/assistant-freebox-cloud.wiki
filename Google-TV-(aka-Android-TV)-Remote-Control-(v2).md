@@ -45,7 +45,7 @@ We respond with the below payload:
   - `16`: it's the **size tag**??
   - `6`: it's the **size**??
   - `24`: it's the **preferred role tag**??
-  - `1`: it's the **preferred role** (`1` for `ROLE_TYPE_INPUT`
+  - `1`: it's the **preferred role** (`1` for `ROLE_TYPE_INPUT`)
 
 So we need to send a first message with the size of our payload, and then the payload:
 > [ 16 ]    
@@ -59,8 +59,18 @@ The server acknowledges with the 2 messages, one that is the size, and then the 
 
 We respond with the below payload:
   - `8, 2`: it's the **protocol version** 2
-  - `16, 200`: it's the **status code** 200
-  - `1, 242, 1, 8, 10, 4, 8, 3, 16, 6, 16, 1`: in that crap we have the **type of message** (that should be 30 for `MESSAGE_TYPE_CONFIGURATION`), the **encoding type** (that should be 3 for `ENCODING_TYPE_HEXADECIMAL`), and the **client role** (that should be 1 for `ROLE_TYPE_INPUT`)
+  - `16, 200, 1`: it's the **status code** 200
+  - `242`: it's the **message tag**??
+  - `1`: ??
+  - `8`: it's the **encoding tag**??
+  - `10`: ??
+  - `4`: it's the **size**??
+  - `8`: it's the **type tag**
+  - `3`: it's the **protocol encoding** (`0` for `ENCODING_TYPE_UNKNOWN`, `1` for `ENCODING_TYPE_ALPHANUMERIC`, `2` for `ENCODING_TYPE_NUMERIC`, `3` for `ENCODING_TYPE_HEXADECIMAL`, `4` for `ENCODING_TYPE_QRCODE`)
+  - `16`: it's the **size tag**??
+  - `6`: ??
+  - `16`: it's the **preferred role tag**??
+  - `1`: it's the **preferred role** (`1` for `ROLE_TYPE_INPUT`)
 
 So we need to send a first message with the size of our payload, and then the payload:
 > [ 16 ]    
