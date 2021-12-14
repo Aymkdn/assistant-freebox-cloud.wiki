@@ -8,11 +8,13 @@ Note: if you get a negative number, then you must convert the unsigned decimal t
 
 We need to build the payload with an **array of bytes**:
   - `8, 2`: it's the **protocol version** 2
-  - `16, 200`: it's the **status code** 200
-  - `1, 82, 43, 10`: it's the [type of message](https://android.googlesource.com/platform/external/google-tv-pairing-protocol/+/refs/heads/sdk-release/proto/polo.proto), with `10` as `MESSAGE_TYPE_PAIRING_REQUEST`
+  - `16, 200, 1`: it's the **status code** `OK`
+  - `82`: it's the **message tag**
+  - `43`: it's the **length of the message**
+  - `10`: it's the **service name tag**
   - `LENGTH_OF_NEXT_STRING, BYTES_OF_THE_STRING_THAT_IS_THE_SERVICE_NAME`: it's the **service name**    
     e.g. `[21, 105,110,102,111,46,107,111,100,111,110,111,46,97,115,115,105,115,116,97,110,116]`, with `21` the size, and `105,110,102,111,46,107,111,100,111,110,111,46,97,115,115,105,115,116,97,110,116` for `info.kodono.assistant`
-  - `18`: separator
+  - `18`: it's the **tag device name**
   - `LENGTH_OF_NEXT_STRING, BYTES_OF_THE_STRING_THAT_IS_THE_CLIENT_NAME`: it's the **client name**    
     e.g. `[13, 105, 110, 116, 101, 114, 102, 97, 99, 101, 32, 119, 101, 98]`, with `13` the size, and `105, 110, 116, 101, 114, 102, 97, 99, 101, 32, 119, 101, 98` for `interface web`
 
@@ -24,12 +26,26 @@ The server acknowledges with the 2 messages, one that is the size, and then the 
 > [ 7 ]   
 > [ 8, 2, 16, 200, 1, 90, 0 ]
 
+We can split the response:
+  - `8, 2`: it's the **protocol version** 2
+  - `16, 200, 1`: it's the **status code** `OK` (it could be `16, 144, 3` for `ERROR`, or `16, 145, 3` for `BAD_CONFIGURATION`)
+
 # 2) Send the Option message
 
 We respond with the below payload:
   - `8, 2`: it's the **protocol version** 2
-  - `16, 200`: it's the **status code** 200
-  -  `1, 162, 1, 8, 10, 4, 8, 3, 16, 6, 24, 1`: in that crap we have the **type of message** (that should be 20 for `MESSAGE_TYPE_OPTIONS`), the **output encoding type** (that should be 3 for `ENCODING_TYPE_HEXADECIMAL`), and the **preferred role** (that should be 1 for `ROLE_TYPE_INPUT`).
+  - `16, 200, 1`: it's the **status code** `OK`
+  - `162`: it's the **message tag**??
+  - `1`: ??
+  - `8`: it's the **encoding output**??
+  - `10`: ??
+  - `4`: the **size**??
+  - `8`: it's the **tag type**??
+  - `3`: it's the **encoding type** (`0` for `ENCODING_TYPE_UNKNOWN`, `1` for `ENCODING_TYPE_ALPHANUMERIC`, `2` for `ENCODING_TYPE_NUMERIC`, `3` for `ENCODING_TYPE_HEXADECIMAL`, `4` for `ENCODING_TYPE_QRCODE`)
+  - `16`: it's the **size tag**??
+  - `6`: it's the **size**??
+  - `24`: it's the **preferred role tag**??
+  - `1`: it's the **preferred role** (`1` for `ROLE_TYPE_INPUT`
 
 So we need to send a first message with the size of our payload, and then the payload:
 > [ 16 ]    
