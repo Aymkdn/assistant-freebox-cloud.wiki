@@ -1,12 +1,110 @@
-Since September 2021, Google deployed version 2 of its Remote Service.
-
 # Draft
 
-Note:
+This page explains the protocol **ATV Remote v2** (used since September 2021 by Google with its Remote Service v5): how we can pair with a remote Android/Google TV and how to send commands (like changing the channel, the volume, etc).
+Thanks to [@hubertlejaune](https://github.com/hubertlejaune) for his tremendous help.
+
+# Requirements
+
+The Android TV (aka `server` in this document) should have 2 open ports: **6466 and 6467**.
+
+To know more about the Android TV, we can enter the below Linux command:
+> openssl s_client -connect SERVER_IP:6467 -prexit -state -debug
+
+Which will return some information, including the **server's public certificate** that we'll need later.
+
+If you only want the server's public certificate:
+> openssl s_client -showcerts -connect SERVER_IP:6467 </dev/null 2>/dev/null|openssl x509 -outform PEM > server.pem
+
+# Note
+
 * if you get a negative number, then you must convert the unsigned decimal to a signed one, using https://onlinetoolz.net/unsigned-signed#base=10&value=-14&bits=8. For example, `-56` is actually `200`.
 * you can use https://www.rapidtables.com/convert/number/ascii-hex-bin-dec-converter.html to convert between decimal and ascii.
 
 # Pairing 
+
+**The pairing protocol will happen on port 6467.**
+
+## Client's certificate
+
+It's required to generate our own (client) certificate.
+
+In PHP we can do it with the below code:
+```php
+<?php
+// the commande line is: php generate_key.php > client.pem
+
+// certificate details (Distinguished Name)
+// (OpenSSL applies defaults to missing fields)
+$dn = array(
+  "commonName" => "atvremote",
+  "countryName" => "US",
+  "stateOrProvinceName" => "California",
+  "localityName" => "Montain View",
+  "organizationName" => "Google Inc.",
+  "organizationalUnitName" => "Android",
+  "emailAddress" => "example@google.com"
+);
+
+// create certificate which is valid for ~10 years
+$privkey = openssl_pkey_new();
+$cert = openssl_csr_new($dn, $privkey);
+$cert = openssl_csr_sign($cert, null, $privkey, 3650);
+
+// export public key
+openssl_x509_export($cert, $out);
+echo $out;
+
+// export private key
+$passphrase = null;
+openssl_pkey_export($privkey, $out, $passphrase);
+echo $out;
+```
+
+It will generate a file called `client.pem` that contains both the public and the private keys for our client.
+
+## Connection to the server
+
+You need to open a TLS/SSL connection to the server using port 6467.
+
+In PHP, you could use https://github.com/reactphp/socket:
+```php
+<?php
+use React\EventLoop\Factory;
+use React\Socket\Connector;
+use React\Socket\SecureConnector;
+use React\Socket\ConnectionInterface;
+
+require __DIR__ . '/./vendor/autoload.php';
+
+$host = 'SERVER_IP';
+$loop = Factory::create();
+$tcpConnector = new React\Socket\TcpConnector($loop);
+$dnsResolverFactory = new React\Dns\Resolver\Factory();
+$dns = $dnsResolverFactory->createCached('8.8.8.8', $loop);
+$dnsConnector = new React\Socket\DnsConnector($tcpConnector, $dns);
+
+$connector = new SecureConnector($dnsConnector, $loop, array(
+  'allow_self_signed' => true,
+  'verify_peer' => false,
+  'verify_peer_name' => false,
+  'dns' => false,
+  'local_cert' => 'client.pem'
+));
+
+$connector->connect('tls://' . $host . ':6467')->then(function (ConnectionInterface $connection) use ($host) {
+  $connection->on('data', function ($data) use ($connection) {
+    $dataLen = strlen($data);
+    echo "data recv => ".$data." (".strlen($data).")\n";
+    // deal with the messages received from the server
+  });
+  
+  // below we can send the first message
+  $connection->write(/* first message here */);
+}, 'printf');
+
+$loop->run();
+?>
+```
 
 ## 1) Send the Pairing message
 
@@ -191,6 +289,28 @@ The server replies with the same kind of encoding, because we're supposed to ver
   - `16, 200, 1`: it's the **status code** `OK`
   - several bytes…
 
-# Communication
+# Send commands
 
-Once the pairing is done, we can communicate with the server.
+Now that the client is paired with the server, we'll use **port 6466** to send the commands.   
+
+Three steps are required to send a command:
+  1. Send a configuration message
+  2. Verify the ACK from the server
+  3. Send the command
+
+## Step 1: Configuration message
+
+This is the first message that must be sent before any command:
+  - `10, 65, 8, 238, 4, 18, 60, 10`: ??
+  - `SIZE_OF_MODEL_NAME`
+  - `MODEL_NAME`: e.g. `SM-G960F` becomes `83, 77, 45, 71, 55, 56, 49, 48`
+  - `SIZE_OF_VENDOR_NAME`
+  - `VENDOR_NAME`: e.g. `Samsung` becomes `83, 97, 109, 115, 117, 110, 103`
+  - `24, 1, 34, 2, 49, 49, 42, 25, 102, 114, 46, 114, 48, 114, 111`: ??
+  - `SIZE_OF_PACKAGE_NAME`
+  - `APP_NAME`: e.g. `info.kodono.assistant` becomes `105,110,102,111,46,107,111,100,111,110,111,46,97,115,115,105,115,116,97,110,116`
+  - `SIZE_OF_APP_VERSION`
+  - `APP_VERSION`: e.g. `1.2.0` becomes `49,46,50,46,48`
+
+Example of a valid payload:
+> [ 10, 65, 8, 238, 4, 18, 60, 10, 15, 65, 115, 115, 105, 115, 116, 97, 110, 116, 32, 67, 108, 111, 117, 100, 6, 75, 111, 100, 111, 110, 111, 24, 1, 34, 2, 49, 49, 42, 25, 102, 114, 46, 114, 48, 114, 111, 21, 105, 110, 102, 111, 46, 107, 111, 100, 111, 110, 111, 46, 97, 115, 115, 105, 115, 116, 97, 110, 116, 5, 49, 46, 48, 46, 48 ] 
