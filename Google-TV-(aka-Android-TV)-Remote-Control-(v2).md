@@ -294,13 +294,13 @@ The server replies with the same kind of encoding, because we're supposed to ver
 Now that the client is paired with the server, we'll use **port 6466** to send the commands.   
 
 Three steps are required to send a command:
-  1. Send a configuration message
-  2. Verify the ACK from the server
+  1. Send the 1st configuration message
+  2. Send the 2nd configuration message
   3. Send the command
 
-## Step 1: Configuration message
+## 1st Configuration Message
 
-This is the first message that must be sent before any command:
+This is the first message that must be sent:
   - `10, 65, 8, 238, 4, 18, 60, 10`: ??
   - `SIZE_OF_MODEL_NAME`
   - `MODEL_NAME`: e.g. `SM-G960F` becomes `83, 77, 45, 71, 55, 56, 49, 48`
@@ -312,9 +312,25 @@ This is the first message that must be sent before any command:
   - `SIZE_OF_APP_VERSION`
   - `APP_VERSION`: e.g. `1.2.0` becomes `49,46,50,46,48`
 
-And a second message:
+We first send the size, and then the payload. Example of a valid message:
+> [ 74 ]    
+> [ 10, 65, 8, 238, 4, 18, 60, 10, 15, 65, 115, 115, 105, 115, 116, 97, 110, 116, 32, 67, 108, 111, 117, 100, 6, 75, 111, 100, 111, 110, 111, 24, 1, 34, 2, 49, 49, 42, 25, 102, 114, 46, 114, 48, 114, 111, 21, 105, 110, 102, 111, 46, 107, 111, 100, 111, 110, 111, 46, 97, 115, 115, 105, 115, 116, 97, 110, 116, 5, 49, 46, 48, 46, 48 ]    
+
+The server returns:
+> [ 5, 10, 3, 8, 255, 4 ]
+
+## 2nd Configuration Message
+
+After the response from the server, we send a second payload:
   - `18, 3, 8, 238, 4`: ??
 
-Example of a valid payload:
-> [ 10, 65, 8, 238, 4, 18, 60, 10, 15, 65, 115, 115, 105, 115, 116, 97, 110, 116, 32, 67, 108, 111, 117, 100, 6, 75, 111, 100, 111, 110, 111, 24, 1, 34, 2, 49, 49, 42, 25, 102, 114, 46, 114, 48, 114, 111, 21, 105, 110, 102, 111, 46, 107, 111, 100, 111, 110, 111, 46, 97, 115, 115, 105, 115, 116, 97, 110, 116, 5, 49, 46, 48, 46, 48 ]    
-> [ 18, 3, 8, 238, 4 ]
+We send the size first, and the payload:
+> [ 5 ]    
+> [ 18, 3, 8, 238, 4 ]
+
+The server will respond with several messages (that may vary because they provided the server's name and the current application, e.g. `111,114,103,46,100,114,111,105,100,116,118,46,112,108,97,121,116,118` for `org.droidtv.playtv`):
+> [2,18,0]   
+> [5,194,2,2,8,1,25,162,1,22,10,20,98,18,111,114,103,46,100,114,111,105,100,116,118,46,112,108,97,121,116,118]   
+> [18,146,3,15,8,9,16,10,26,7,84,80,77,49,55,49,69,32,1]   
+
+
