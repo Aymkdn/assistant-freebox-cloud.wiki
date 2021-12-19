@@ -317,7 +317,8 @@ We first send the size, and then the payload. Example of a valid message:
 > [ 10, 65, 8, 238, 4, 18, 60, 10, 15, 65, 115, 115, 105, 115, 116, 97, 110, 116, 32, 67, 108, 111, 117, 100, 6, 75, 111, 100, 111, 110, 111, 24, 1, 34, 2, 49, 49, 42, 25, 102, 114, 46, 114, 48, 114, 111, 21, 105, 110, 102, 111, 46, 107, 111, 100, 111, 110, 111, 46, 97, 115, 115, 105, 115, 116, 97, 110, 116, 5, 49, 46, 48, 46, 48 ]    
 
 The server returns:
-> [ 5, 10, 3, 8, 255, 4 ]
+> [ 5 ]   
+> [ 10, 3, 8, 255, 4 ]
 
 ## 2nd Configuration Message
 
@@ -329,22 +330,27 @@ We send the size first, and the payload:
 > [ 18, 3, 8, 238, 4 ]
 
 The server will respond with several messages (that may vary because they provided the server's name and the current application, e.g. `111,114,103,46,100,114,111,105,100,116,118,46,112,108,97,121,116,118` for `org.droidtv.playtv`):
-> [2,18,0]   
-> [5,194,2,2,8,1,25,162,1,22,10,20,98,18,111,114,103,46,100,114,111,105,100,116,118,46,112,108,97,121,116,118]   
-> [18,146,3,15,8,9,16,10,26,7,84,80,77,49,55,49,69,32,1]   
+> [ 2 ]   
+> [ 18,0 ]   
+> [ 5 ]  
+> [ 194, 2, 2, 8, 1, ]
+> [ 25 ]
+> [ 162, 1, 22, 10, 20, 98, 18, 111, 114, 103, 46, 100, 114, 111, 105, 100, 116, 118, 46, 112, 108, 97, 121, 116, 118 ]   
+> [ 18 ] 
+> [ 146, 3, 15, 8, 9, 16, 10, 26, 7, 84, 80, 77, 49, 55, 49, 69, 32, 1 ]   
 
 ## Send the command
 
 2 messages (and their size) must be send for each command:
   - `82,4,8`: the **command tag**
   - `KEY_EVENT`: the **constant value** from https://developer.android.com/reference/android/view/KeyEvent (e.g. `24` for `KEYCODE_VOLUME_UP`)
-  - `1` for `press` or `2` for release
+  - `16, 1` for `press` or `16, 2` for release
 
 For example, to increase the volume:
 > [ 6 ]   
-> [ 82, 4, 8, 24, 1 ]   
+> [ 82, 4, 8, 24, 16, 1 ]   
 > [ 6 ]   
-> [ 82, 4, 8, 24, 2 ]
+> [ 82, 4, 8, 24, 16, 2 ]
 
 ## Ping/Pong
 
