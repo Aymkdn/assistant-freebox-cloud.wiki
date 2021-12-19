@@ -333,4 +333,21 @@ The server will respond with several messages (that may vary because they provid
 > [5,194,2,2,8,1,25,162,1,22,10,20,98,18,111,114,103,46,100,114,111,105,100,116,118,46,112,108,97,121,116,118]   
 > [18,146,3,15,8,9,16,10,26,7,84,80,77,49,55,49,69,32,1]   
 
+## Send the command
 
+2 messages (and their size) must be send for each command:
+  - `82,4,8`: the **command tag**
+  - `KEY_EVENT`: the **constant value** from https://developer.android.com/reference/android/view/KeyEvent (e.g. `24` for `KEYCODE_VOLUME_UP`)
+  - `1` for `press` or `2` for release
+
+For example, to increase the volume:
+> [ 6 ]   
+> [ 82, 4, 8, 24, 1 ]   
+> [ 6 ]   
+> [ 82, 4, 8, 24, 2 ]
+
+## Ping/Pong
+
+Please, note that the server will send 3 pings and if no pong is received, the connection will be closed.
+
+A ping packet will start with `[8,66,6`, and you'll have to respond with `[74, 2, 8, 25]` (no need to send the size).
