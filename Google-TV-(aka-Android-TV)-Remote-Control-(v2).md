@@ -328,6 +328,8 @@ The server returns:
 
 ## 2nd Configuration Message
 
+Note: I had to add a 100ms delay before sending the second configuration message.
+
 After the response from the server, we send a second payload:
   - `18, 3, 8, 238, 4`: ??
 
@@ -347,7 +349,7 @@ The server will respond with several messages (that may vary because they provid
 
 ## Send the command
 
-2 messages (and their size) must be send for each command:
+2 messages (and their size) must be sent for each command:
   - `82,4,8`: the **command tag**
   - `KEY_EVENT`: the **constant value** from https://developer.android.com/reference/android/view/KeyEvent (e.g. `24` for `KEYCODE_VOLUME_UP`)
   - `16, 1` for `press` or `16, 2` for release
