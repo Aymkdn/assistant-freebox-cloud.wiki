@@ -2,7 +2,7 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
-Remarque : depuis décembre 2021, Google ne comprend plus correctement le numéro des chaines… il faudra alors dire le nom de la chaine.
+**Remarque : depuis décembre 2021, Google ne comprend plus correctement le changement de chaines suite à une mise à jour foireuse de leur intelligence artificielle… Pour changer de chaine, essayez de `« mets NOM_DE_LA_CHAINE »`, ou si ça ne marche pas, essayez `« mets la chaine numéro X »` (avec `X` étant le numéro). Par exemple : « OK Google, mets la chaine numéro 1 sur Freebox ».**
 
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
