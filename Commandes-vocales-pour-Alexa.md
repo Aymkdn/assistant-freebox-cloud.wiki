@@ -24,7 +24,7 @@ Pour les Freebox Révolution, Devialet et One qui ont activé les [fonctionnalit
 > <span>Alexa, mets / lance Disney+ (sur Freebox)</span>  
 > <span>Alexa, mets / lance My Canal (sur Freebox) : <em>pour l'application Canal Séries</em></span>  
 > <span>Alexa, mets / lance l'accueil (sur Freebox) : <em>pour revenir au menu d'accueil</em></span>  
-> <span>Alexa, mets / lance VLC (sur Freebox)</span> 
+> <span>Alexa, mets / lance VLC (sur Freebox)</span>   
 > <span>Alexa, mets / lance Molotov TV (sur Freebox)</span> 
 
 Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) pour les Freebox Révolution, Devialet et One, alors vous pouvez régler plus finalement le volume (le volume affiché pourrait être légèrement différent de celui demandé)&nbsp;: 
