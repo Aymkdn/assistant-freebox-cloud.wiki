@@ -1,4 +1,4 @@
-**Attention, this method only works with a version < 5 of the "[Android TV Remote Service](https://play.google.com/store/apps/details?id=com.google.android.tv.remote.service)"**
+**Attention, this method if for the ATV Remote Protocol v1. You can find the documentation for the v2 [here](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Google-TV-(aka-Android-TV)-Remote-Control-(v2)).**
 
 This page explains how we can pair with a remote Android/Google TV to then send commands (like changing the channel, the volume, etc). Thanks to [@hubertlejaune](https://github.com/hubertlejaune) for his tremendous help.
 
