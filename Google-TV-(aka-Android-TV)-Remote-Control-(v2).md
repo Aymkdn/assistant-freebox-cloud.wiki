@@ -1,5 +1,3 @@
-# Draft
-
 This page explains the protocol **ATV Remote v2** (used since September 2021 by Google with its Remote Service v5): how we can pair with a remote Android/Google TV and how to send commands (like changing the channel, the volume, etc).
 Thanks to [@hubertlejaune](https://github.com/hubertlejaune) for his tremendous help.
 
