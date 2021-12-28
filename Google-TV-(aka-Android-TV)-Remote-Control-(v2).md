@@ -374,7 +374,7 @@ To launch an application:
   - `SIZE_CONTENT`
   - `CONTENT`
 
-With `CONTENT` that is a deeplink (the deeplink should appear in the AndroidManifest.xml).
+With `CONTENT` that is a deeplink (the deeplink should appear in the AndroidManifest.xml with the value `android:host`).
 
 Example to launch Netflix, we use the deeplink `https://www.netflix.com/title.*`:
   - [ 36 ] 
