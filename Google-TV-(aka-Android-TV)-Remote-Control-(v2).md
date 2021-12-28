@@ -364,3 +364,18 @@ For example, to increase the volume:
 Please, note that the server will send 3 pings and if no pong is received, the connection will be closed.
 
 A ping packet will start with `[8,66,6`, and you'll have to respond with `[74, 2, 8, 25]` (no need to send the size).
+
+## Start an application
+
+To launch an application:
+  - `210,5`: the **command tag**
+  - `SIZE_WHOLE_MESSAGE`  
+  - `10`: tag
+  - `SIZE_CONTENT`
+  - `CONTENT`
+
+With `CONTENT` that is a deeplink (the deeplink should appear in the AndroidManifest.xml).
+
+Example to launch Netflix, we use the deeplink `https://www.netflix.com/title.*`:
+  - [ 36 ] 
+  - [ 210, 5, 33, 10, 31, 104, 116, 116, 112, 115, 58, 47, 47, 119, 119, 119, 46, 110, 101, 116, 102, 108, 105, 120, 46, 99, 111, 109, 47, 116, 105, 116, 108, 101, 46, 42 ]
