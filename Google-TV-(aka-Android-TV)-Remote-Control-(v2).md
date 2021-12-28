@@ -17,6 +17,7 @@ If you only want the server's public certificate:
 
 * if you get a negative number, then you must convert the unsigned decimal to a signed one, using https://onlinetoolz.net/unsigned-signed#base=10&value=-14&bits=8. For example, `-56` is actually `200`.
 * you can use https://www.rapidtables.com/convert/number/ascii-hex-bin-dec-converter.html to convert between decimal and ascii.
+* you can find a JavaScript implementation there: https://github.com/louis49/homebridge-plugin-androidtv
 
 # Pairing 
 
