@@ -299,7 +299,9 @@ Three steps are required to send a command:
 
 ## 1st Configuration Message
 
-This is the first message that must be sent:
+Two messages must be sent.
+
+This is the first one:
   - `10`: tag
   - `SIZE_OF_THE_WHOLE_MESSAGE`
   - `8, 238, 4, 18`: ??
@@ -317,9 +319,14 @@ This is the first message that must be sent:
   - `SIZE_OF_APP_VERSION`
   - `APP_VERSION`: e.g. `1.0.0` becomes `49, 46, 48, 46, 48`
 
+And the second one:
+   - `82 2 16 3`: for `{"remoteKeyInject":{"direction":"SHORT"}}`
+
 We first send the size, and then the payload. Example of a valid message:
 > [ 74 ]    
 > [ 10, 73, 8, 238, 4, 18, 60, 10, 15, 65, 115, 115, 105, 115, 116, 97, 110, 116, 32, 67, 108, 111, 117, 100, 18, 6, 75, 111, 100, 111, 110, 111, 24, 1, 34, 2, 49, 48, 42, 21, 105, 110, 102, 111, 46, 107, 111, 100, 111, 110, 111, 46, 97, 115, 115, 105, 115, 116, 97, 110, 116, 5, 49, 46, 48, 46, 48 ]
+> [ 5 ]  
+> [ 82, 2, 16, 3 ]
 
 The server returns:
 > [ 5 ]   
