@@ -334,8 +334,6 @@ The server returns:
 
 ## 2nd Configuration Message
 
-Note: I had to add a 100ms delay before sending the second configuration message.
-
 After the response from the server, we send a second payload:
   - `18, 3, 8, 238, 4`: ??
 
