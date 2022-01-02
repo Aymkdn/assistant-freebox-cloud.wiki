@@ -320,7 +320,7 @@ This is the first one:
   - `APP_VERSION`: e.g. `1.0.0` becomes `49, 46, 48, 46, 48`
 
 And the second one:
-   - `82 2 16 3`: for `{"remoteKeyInject":{"direction":"SHORT"}}`
+   - `82, 2, 16, 3`: for `{"remoteKeyInject":{"direction":"SHORT"}}`
 
 We first send the size, and then the payload. Example of a valid message:
 > [ 74 ]    
@@ -345,11 +345,11 @@ The server will respond with several messages (that may vary because they provid
 > [ 2 ]   
 > [ 18,0 ]   
 > [ 5 ]  
-> [ 194, 2, 2, 8, 1, ]   
+> [ 194, 2, 2, 8, 1 ]   // '1' indicates it's powered, and '0' would indicate it's off
 > [ 25 ]   
-> [ 162, 1, 22, 10, 20, 98, 18, 111, 114, 103, 46, 100, 114, 111, 105, 100, 116, 118, 46, 112, 108, 97, 121, 116, 118 ]   
+> [ 162, 1, 22, 10, 20, 98, 18, 111, 114, 103, 46, 100, 114, 111, 105, 100, 116, 118, 46, 112, 108, 97, 121, 116, 118 ]   // indicates the current app
 > [ 18 ]   
-> [ 146, 3, 15, 8, 9, 16, 10, 26, 7, 84, 80, 77, 49, 55, 49, 69, 32, 1 ]   
+> [ 146, 3, 15, 8, 9, 16, 10, 26, 7, 84, 80, 77, 49, 55, 49, 69, 32, 1 ]   // indicates the player name and the volume level
 
 ## Send the command
 
