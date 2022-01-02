@@ -341,7 +341,7 @@ We send the size first, and the payload:
 > [ 5 ]    
 > [ 18, 3, 8, 238, 4 ]
 
-The server will respond with several messages (that may vary because they provided the server's name and the current application, e.g. `111,114,103,46,100,114,111,105,100,116,118,46,112,108,97,121,116,118` for `org.droidtv.playtv`):
+The server will respond with several messages providing server's info:
 > [ 2 ]   
 > [ 18,0 ]   
 > [ 5 ]  
