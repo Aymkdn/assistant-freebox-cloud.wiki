@@ -323,21 +323,21 @@ We first send the size, and then the payload. Example of a valid message:
 
 The server returns:
 > [ 5 ]   
-> [ 10, 3, 8, 255, 4 ]
+> [ 10, 3, 8, 255, 4 ]     
+> [ 2 ]   
+> [ 18,0 ]  
 
 ## 2nd Configuration Message
 
-After the response from the server, we send a second payload:
-  - `18, 3, 8, 238, 4`: ??
+After the response `[18, 0]` from the server, we send a second payload:
+  - `18, 3, 8, 238, 4`
 
 We send the size first, and the payload:
 > [ 5 ]    
 > [ 18, 3, 8, 238, 4 ]
 
-The server will respond with several messages providing server's info:
-> [ 2 ]   
-> [ 18,0 ]   
-> [ 5 ]  
+The server will respond with 3 messages (that could arrive in a different order) providing server's info:
+ > [ 5 ]  
 > [ 194, 2, 2, 8, 1 ]   // '1' indicates it's powered, and '0' would indicate it's off    
 > [ 25 ]   
 > [ 162, 1, 22, 10, 20, 98, 18, 111, 114, 103, 46, 100, 114, 111, 105, 100, 116, 118, 46, 112, 108, 97, 121, 116, 118 ]   // indicates the current app    
@@ -356,6 +356,10 @@ For example, to increase the volume:
 > [ 82, 4, 8, 24, 16, 1 ]   
 > [ 6 ]   
 > [ 82, 4, 8, 24, 16, 2 ]
+
+Some commands, like [`KEYCODE_CHANNEL_UP`](https://developer.android.com/reference/android/view/KeyEvent#KEYCODE_CHANNEL_UP) and [`KEYCODE_CHANNEL_DOWN`](https://developer.android.com/reference/android/view/KeyEvent#KEYCODE_CHANNEL_DOWN) will need only one message:
+> [ 7 ]    
+> [ 82, 5, 8, $code, 1, 16, 3 ]    // $code is e.g. 166 for `KEYCODE_CHANNEL_UP`
 
 ## Ping/Pong
 
