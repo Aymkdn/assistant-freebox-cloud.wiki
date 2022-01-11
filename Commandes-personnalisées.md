@@ -69,6 +69,11 @@ Des mots-clés qui permettent des actions spéciales
 
 ### Commandes spéciales
 
+#### Pour toutes les Freebox
+
+- `waitXXXX` : enclenche une attente de XXXX millisecondes (par exemple : `wait1000` va attendre 1 seconde)
+- `zappe sur ABC` ou `zappe sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123
+
 #### Pour les Freebox Révolution, Devialet et One
 
 - `soundLongDown` : baisse le son de 30 points (utile pour ceux qui utilisent des barres de son) (envoie la commande `vol_dec` en simulant un appui long)
@@ -79,9 +84,3 @@ Des mots-clés qui permettent des actions spéciales
 - `downLong` : simule un appui _long_ sur la touche <kbd>flèche bas</kbd> de la télécommande
 - `leftLong` : simule un appui _long_ sur la touche <kbd>flèche gauche</kbd> de la télécommande
 - `rightLong` : simule un appui _long_ sur la touche <kbd>flèche droite</kbd> de la télécommande
-- `zappelong sur ABC` ou `zappelong sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123 en faisant un appui long sur la touche (cela était autre utilisé pour le changement de chaine dans "Les Chaines Canal")
-
-#### Pour toutes les Freebox
-
-- `waitXXXX` : enclenche une attente de XXXX millisecondes (par exemple : `wait1000` va attendre 1 seconde)
-- `zappe sur ABC` ou `zappe sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123
