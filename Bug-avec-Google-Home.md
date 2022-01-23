@@ -1,0 +1,3 @@
+Lorsque Google ne répond pas correctement, alors dites "Ok Google, envoyer un commentaire" en utilisant les mots "réponse incorrect" dans votre commentaire. Si une grande quantité de personne utilise cette commande pour la même réponse incorrect cela peut avoir un impact plus important.
+
+En plus de cette procédure, vous pouvez aller dans l'application Google Home puis cliquez en haut à droite sur le profil, puis sur "Commentaires", et y expliquer le bug à Google. 
