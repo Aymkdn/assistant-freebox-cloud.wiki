@@ -2,7 +2,7 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
-**Remarque : Google ne semble plus comprendre les formulations de type _`« mets la X »`_ avec `X` un chiffre… il faudra à la place utiliser la phrase `« mets la chaine numéro X »` (en indiquant le mot `numéro`). Par exemple : _« OK Google, mets la chaine numéro 1 sur Freebox »_.**
+**Remarque : depuis le 20 janvier 2022, Google ne comprend plus le changement de chaîne, je vous invite à [informer Google](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Bug-avec-Google-Home) au sujet de ce bug pour qu'il soit résolu au plus tôt.**
 
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
