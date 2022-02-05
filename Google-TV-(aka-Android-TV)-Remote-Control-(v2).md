@@ -304,7 +304,7 @@ As soon as you're connected to the server, **it will send you a message that con
 The received message should look like the below:
   - `10`: tag
   - `SIZE_OF_THE_WHOLE_MESSAGE`
-  - `8, 255, 4, 18`: ??
+  - `8, 255, 4, 18` or `8, 239, 4, 18`: ??
   - `SIZE_OF_THE_SUB_MESSAGE`
   - `10`: tag
   - `SIZE_OF_MODEL_NAME`
