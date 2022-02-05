@@ -299,7 +299,29 @@ Three steps are required to send a command:
 
 ## 1st Configuration Message
 
-The message to send:
+As soon as you're connected to the server, **it will send you a message that contains some information about the server**. 
+
+The received message should look like the below:
+  - `10`: tag
+  - `SIZE_OF_THE_WHOLE_MESSAGE`
+  - `8, 255, 4, 18`: ??
+  - `SIZE_OF_THE_SUB_MESSAGE`
+  - `10`: tag
+  - `SIZE_OF_MODEL_NAME`
+  - `MODEL_NAME_OF_TV`
+  - `18`: tag
+  - `SIZE_OF_VENDOR_NAME`
+  - `VENDOR_NAME`
+  - `24, 1, 34`: ??
+  - `SIZE_OF_SOMETHING_VERSION`
+  - `VERSION_NUMBER`
+  - `42`: tag
+  - `SIZE_OF_PACKAGE_NAME`
+  - `APP_NAME`
+  - `SIZE_OF_APP_VERSION`
+  - `APP_VERSION`
+
+You now have to send your own configuration with the same kind of message:
   - `10`: tag
   - `SIZE_OF_THE_WHOLE_MESSAGE`
   - `8, 238, 4, 18`: ??
@@ -310,7 +332,9 @@ The message to send:
   - `18`: tag
   - `SIZE_OF_VENDOR_NAME`
   - `VENDOR_NAME`: e.g. `Kodono` becomes `75, 111, 100, 111, 110, 111`
-  - `24, 1, 34, 2, 49, 48`: ??
+  - `24, 1, 34`
+  - `SIZE_OF_YOUR_APP_VERSION`
+  - `YOUR_APP_VERSION_NUMBER`: e.g. `10` becomes `49, 48`
   - `42`: tag
   - `SIZE_OF_PACKAGE_NAME`
   - `APP_NAME`: e.g. `info.kodono.assistant` becomes `105,110,102,111,46,107,111,100,111,110,111,46,97,115,115,105,115,116,97,110,116`
