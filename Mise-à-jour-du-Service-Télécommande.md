@@ -15,5 +15,5 @@ Pour ce faire :
     - Taper à l'aide du clavier virtuel le nom **"service telecommande"**    
       ![image](https://user-images.githubusercontent.com/946315/135143843-96ca2213-7344-4dd4-b7eb-249317174f9b.png)
     - Sélectionner l'application pour l'ouvrir  
-4. Si un bouton **Mise à jour** est présent, alors le sélectionner pour effectuer la mise à jour :    
+4. Si un bouton **"Mise à jour"** est présent, alors le sélectionner pour effectuer la mise à jour, **si le bouton indique "Désinstaller"** alors tout est OK :    
      ![update_remote](https://user-images.githubusercontent.com/946315/147591505-0b8fee55-9c7f-41b0-b040-70253eff353f.jpg)
