@@ -1,3 +1,8 @@
+**6 février 2022**
+
+  - Version 10
+  - Prise en charge de la nouvelle version du Service Télécommande d'Android TV
+
 **6 juillet 2021**
 
   - Version 8
