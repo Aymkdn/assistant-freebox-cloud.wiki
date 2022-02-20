@@ -2,8 +2,6 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
-**Remarque : depuis le 20 janvier 2022, Google ne comprend plus le changement de chaîne, je vous invite à [informer Google](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Bug-avec-Google-Home) au sujet de ce bug pour qu'il soit résolu au plus tôt.**
-
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
 > <span>OK Google, mets … / zappe sur … (sur la Freebox)</span>  
