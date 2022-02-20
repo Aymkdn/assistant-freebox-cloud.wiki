@@ -1,0 +1,3 @@
+1. Vérifiez que le service télécommande est bien à jour comme expliqué là : [https://assistant.kodono.info/freebox/doc/wiki.php?page=Mise-%C3%A0-jour-du-Service-T%C3%A9l%C3%A9commande](https://assistant.kodono.info/freebox/doc/wiki.php?page=Mise-%C3%A0-jour-du-Service-T%C3%A9l%C3%A9commande)
+2. Vérifiez que les mises à jour automatiques sont enclenchées : [https://assistant.kodono.info/freebox/doc/wiki.php?page=Activer-les-mises-%C3%A0-jour-automatiques](https://assistant.kodono.info/freebox/doc/wiki.php?page=Activer-les-mises-%C3%A0-jour-automatiques)
+3. Débranchez puis rebranchez votre Freebox Player (le décodeur qui est connecté à la TV)
