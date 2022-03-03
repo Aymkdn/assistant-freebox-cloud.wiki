@@ -2,9 +2,11 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
+**Edit mars 2022**: encore une fois Google bugue pour le changement de chaîne. Ce qui semble fonctionner en ce moment est de dire dites "**mets la chaîne France 3**" au lieu de "mets France 3".
+
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
-> <span>OK Google, mets … / zappe sur … (sur la Freebox)</span>  
+> <span>OK Google, mets la chaîne … / zappe sur la chaîne … (sur la Freebox)</span>  
 > <span>OK Google, chaine suivante / chaine précédente</span>   
 > <span>OK Google, coupe le son (de la Freebox)</span>  
 > <span>OK Google, remets le son (de la Freebox)</span>  
