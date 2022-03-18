@@ -2,7 +2,7 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
-**Edit mars 2022**: encore une fois Google bugue pour le changement de chaîne. Ce qui semble fonctionner en ce moment est de dire dites "**mets la chaîne France 3**" au lieu de "mets France 3".
+**Edit mars 2022**: encore une fois Google bugue pour le changement de chaîne. Ce qui semble fonctionner en ce moment est de dire dites "**mets la chaîne numéro X**" avec "X" étant un chiffre. Bien dire "**la chaine numéro**" suivi d'un chiffre. Par exemple, _« OK Google, mets la chaine numéro 6 »_
 
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
