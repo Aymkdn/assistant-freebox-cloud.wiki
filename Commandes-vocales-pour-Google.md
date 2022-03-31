@@ -2,7 +2,7 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
-**Edit mars 2022**: encore une fois Google bugue pour le changement de chaîne. Ce qui semble fonctionner en ce moment est de dire "**mets la chaîne numéro X**" avec "X" étant un chiffre. Bien dire "**la chaine numéro**" suivi d'un chiffre. Par exemple, _« OK Google, mets la chaine numéro 6 »_
+**Edit mars 2022**: encore une fois Google bugue pour le changement de chaîne. [Lisez cette information pour en savoir plus.](https://assistant.kodono.info/freebox/doc/wiki.php?page=Bug-avec-Google-Home)
 
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
