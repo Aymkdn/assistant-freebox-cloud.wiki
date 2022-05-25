@@ -4,6 +4,7 @@ Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin 
 
 **Edit mars 2022**: encore une fois Google bugue pour le changement de chaîne. [Lisez cette information pour en savoir plus.](https://assistant.kodono.info/freebox/doc/wiki.php?page=Bug-avec-Google-Home)   
 **Edit avril 2022**: il semble que Google ait corrigé le bug. 
+**Edit mai 2022**: le bug est de nouveau présent… 
 
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
