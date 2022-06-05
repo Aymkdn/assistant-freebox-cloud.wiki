@@ -6,6 +6,6 @@ Pour résoudre ce bug, vous avez plusieurs solutions.
 
   2. Sinon, placez la Freebox dans un groupe/pièce (par exemple "salon"), puis dites la commande "Alexa mets TF1 sur **salon**".
 
-  3. La dernière solution consiste à renommer la Freebox sur https://assistant.kodono.info/freebox(par exemple en l'appelant "décodeur" ou "la Pop") puis de supprimer la Freebox de la liste des appareils d'Alexa, et de dire "Alexa découvre les appareils" : le nouvel appareil sera ajouté et vous pourrez ensuite l'utiliser ; exemple : "Alexa mets TMC sur la Pop"
+  3. La dernière solution consiste à renommer la Freebox sur https://assistant.kodono.info/freebox (par exemple en l'appelant "décodeur" ou "la Pop") puis de supprimer la Freebox de la liste des appareils d'Alexa, et de dire "Alexa découvre les appareils" : le nouvel appareil sera ajouté et vous pourrez ensuite l'utiliser ; exemple : "Alexa mets TMC sur la Pop"
 
 En attendant une résolution de ce bug de la part d'Amazon, vous pouvez utiliser une des solutions expliquées ci-dessus. 
