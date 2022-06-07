@@ -3,7 +3,7 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
 **Edit mars 2022**: encore une fois Google bugue pour le changement de chaîne. [Lisez cette information pour en savoir plus.](https://assistant.kodono.info/freebox/doc/wiki.php?page=Bug-avec-Google-Home)   
-**Edit avril 2022**: il semble que Google ait corrigé le bug. 
+**Edit avril 2022**: il semble que Google ait corrigé le bug.    
 **Edit mai 2022**: le bug est de nouveau présent… 
 
 > <span>OK Google, mets en route / allume la Freebox</span>  
@@ -30,7 +30,7 @@ Des commandes sont spécifiques pour les Freebox Révolution, Devialet et One&nb
 > <span>OK Google, lance Les Photos / Mes Photos (sur la Freebox)</span> : _pour aller dans la section "Mes Photos"_   
 > <span>OK Google, lance Les Disques / Mes Disques (sur la Freebox)</span> : _pour aller dans la section "Mes Disques"_
 
-Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) pour les Freebox Révolution, Devialet et One, alors vous pouvez régler plus finalement le volume (le volume affiché pourrait être légèrement différent de celui demandé)&nbsp;: 
+Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) pour les Freebox Révolution, Devialet et One  (également sur certaines Pop/Mini 4K si vous n'êtes pas en HDMI CEC), alors vous pouvez régler plus finalement le volume (le volume affiché pourrait être légèrement différent de celui demandé)&nbsp;: 
 > <span>OK Google, mets le volume à 50% (sur la Freebox) </span>     
 
 Pour les Freebox Révolution, Devialet et One qui ont activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F), ainsi que pour les Freebox Pop/Mini 4K&nbsp;: 
