@@ -27,5 +27,5 @@ Pour les Freebox Révolution, Devialet et One qui ont activé les [fonctionnalit
 > <span>Alexa, mets / lance VLC (sur Freebox)</span>   
 > <span>Alexa, mets / lance Molotov TV (sur Freebox)</span> 
 
-Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) pour les Freebox Révolution, Devialet et One, alors vous pouvez régler plus finalement le volume (le volume affiché pourrait être légèrement différent de celui demandé)&nbsp;: 
+Si vous avez activé les [fonctionnalités avancées](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Les-fonctionnalit%C3%A9s-avanc%C3%A9es,-c'est-quoi-%3F) pour les Freebox Révolution, Devialet et One (également sur certaines Pop/Mini 4K si vous n'êtes pas en HDMI CEC), alors vous pouvez régler plus finalement le volume (le volume affiché pourrait être légèrement différent de celui demandé)&nbsp;: 
 > <span>Alexa, mets le volume à 50% (sur la Freebox)</span>     
