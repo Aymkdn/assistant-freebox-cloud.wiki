@@ -1,6 +1,6 @@
 _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possibles puisqu'elles seront interprétées par Alexa._
 
-**ATTENTION** : depuis début mai 2022, **certaines vocales ne fonctionnent plus correctement** sur certains appareils (principalement les Echo Dot)… j'essaie actuellement de joindre les développeurs d'Alexa pour qu'ils corrigent ce bug qui est indépendant de ma skill. [Cliquez ici pour voir les solutions](https://assistant.kodono.info/freebox/doc/wiki.php?page=Bug-avec-Alexa).
+**ATTENTION** : depuis début mai 2022, le changement de chaîne et lancement d'applications (Netflix,...) ne fonctionnent plus à cause d'un bug d'Alexa. J'essaie actuellement de joindre les développeurs d'Alexa pour avoir un correctif. 
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin qu'Alexa comprenne que vous parlez de la Freebox**.
 
