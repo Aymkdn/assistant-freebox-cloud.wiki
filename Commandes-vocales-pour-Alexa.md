@@ -1,6 +1,6 @@
 _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possibles puisqu'elles seront interprétées par Alexa._
 
-**ATTENTION** : depuis début mai 2022, **le changement de chaîne et lancement d'applications (Netflix,...) ne fonctionnent plus à cause d'un bug d'Alexa**. J'essaie actuellement de joindre les développeurs d'Alexa pour avoir un correctif. Une solution qui fonctionne est de dire _« Alexa mets la NUMÉRO sur Freebox »_
+**ATTENTION** : depuis début mai 2022, **le changement de chaîne et lancement d'applications (Netflix,...) ne fonctionnent plus à cause d'un bug d'Alexa**. J'essaie actuellement de joindre les développeurs d'Alexa pour avoir un correctif. Il existe une technique de contournement à [lire ici](https://assistant.kodono.info/freebox/doc/wiki.php?page=Bug-Alexa-pour-le-changement-de-cha%C3%AEne).
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin qu'Alexa comprenne que vous parlez de la Freebox**.
 
