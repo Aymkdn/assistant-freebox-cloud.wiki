@@ -1,6 +1,8 @@
+**!!! ATTENTION CETTE SOLUTION NE FONCTIONNE PLUS DEPUIS DÉBUT JUIN 2022 !!!**
+
 Depuis début mai 2022, un bug impacte Alexa. Lorsqu'on demande une commande "sur Freebox", elle répond "je peux jouer cela sur Freebox ou Freebox, que préférez vous ?"
 
-Pour résoudre ce bug, vous avez plusieurs solutions.
+Pour résoudre ce bug, vous avez plusieurs solutions :
 
   1. Ne dites plus "sur Freebox", par exemple "Alexa zappe sur M6".
 
