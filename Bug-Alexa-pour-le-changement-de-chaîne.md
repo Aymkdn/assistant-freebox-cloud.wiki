@@ -5,7 +5,7 @@ Lorsqu'on demande de changer de chaîne à Alexa (par exemple : « Alexa, mets T
 Essayez les étapes suivantes : 
 1. Ouvrez l'application Alexa sur votre téléphone
 2. Allez dans **"Plus"**
-3. Allez puis dans **"Paramètres"**
+3. Allez dans **"Paramètres"**
 4. Allez dans **"TV et Vidéo**
 5. Cherchez **"Kodono Smart Home"** dans la liste, et cliquez dessus
 6. Cliquez sur le bouton bleu **"Associer ou gérer des appareils"**
