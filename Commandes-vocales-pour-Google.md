@@ -2,13 +2,13 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
-**Edit mars 2022**: encore une fois Google bugue pour le changement de chaîne. [Lisez cette information pour en savoir plus.](https://assistant.kodono.info/freebox/doc/wiki.php?page=Bug-avec-Google-Home)   
-**Edit avril 2022**: il semble que Google ait corrigé le bug.    
-**Edit mai 2022**: le bug est de nouveau présent… 
+**Depuis mars 2022**: Google bugue pour le changement de chaîne. [Lisez cette information pour en savoir plus.](https://assistant.kodono.info/freebox/doc/wiki.php?page=Bug-avec-Google-Home)   
+Les commandes vocales pour changer de chaîne sont (exemple avec M6) : **« OK Google, change M6 »** ou **« OK Google, mets la chaine numéro 6 »**
 
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
-> <span>OK Google, mets la chaîne … / zappe sur la chaîne … (sur la Freebox)</span>  
+> <span>**!! NE FONCTIONNE PLUS !!** OK Google, mets la chaîne … / zappe sur la chaîne … (sur la Freebox)</span>  
+> <span>OK Google, change NOM-DE-LA-CHAINE … / mets la chaine numéro X … (sur la Freebox)</span>  
 > <span>OK Google, chaine suivante / chaine précédente</span>   
 > <span>OK Google, coupe le son (de la Freebox)</span>  
 > <span>OK Google, remets le son (de la Freebox)</span>  
