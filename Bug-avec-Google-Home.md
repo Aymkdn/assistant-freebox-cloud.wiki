@@ -10,5 +10,8 @@ Lorsque Google ne répond pas correctement, alors dites : **« Ok Google, envoye
 
 En plus de cette procédure, vous pouvez aller dans **l'application Google Home** puis cliquez en haut à droite sur le profil, puis sur **"Commentaires"**, et y expliquer le bug à Google. 
 
-En attendant, si votre enceinte ne comprend pas le nom d'une chaine, essayez de dire à la place : **« OK Google, mets la chaine numéro X »**.  
-Par exemple, au lieu de dire « OK Google, mets M6 », dites « OK Google, mets la chaine numéro 6 ».
+En attendant, si votre enceinte ne comprend pas, alors essayez une autre variante parmi celles-ci (exemple avec TMC) :  
+ - « OK Google, mets TMC sur Freebox » 
+ - « OK Google, zappe sur TMC sur Freebox » 
+ -  « OK Google, change TMC sur Freebox » 
+ - « OK Google, mets la chaine numéro 10 »
