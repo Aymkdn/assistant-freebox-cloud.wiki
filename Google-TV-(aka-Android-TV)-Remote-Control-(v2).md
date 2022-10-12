@@ -195,7 +195,7 @@ To find the encoded secret:
 - we add the client public key's `exponent` to the hash;
 - we add the server public key's `modulus` to the hash;
 - we add the server public key's `exponent` to the hash;
-- we add the last 2 characters of the code (the one displayed on the TV screen) to the hash.
+- we add the last 4 characters of the code (the one displayed on the TV screen) to the hash.
 
 In Java, the function looks like that:
 ```java
