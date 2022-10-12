@@ -262,7 +262,7 @@ hash_update($ctxHash, $clientModulus);
 hash_update($ctxHash, $clientExponent);
 hash_update($ctxHash, $serverModulus);
 hash_update($ctxHash, $serverExponent);
-// only keep the last two characters of the code
+// only keep the last four characters of the code
 $codeBin = hex2bin(substr($code, 2, 4));
 hash_update($ctxHash, $codeBin);
 $alpha = hash_final($ctxHash, true);
