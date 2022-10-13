@@ -283,7 +283,10 @@ We send it with the below payload:
   - `32`: it's the *size of the encoded secret**
   - `THE_ENCODED_SECRET_ON_32_BYTES`
 
+Don't forget to send the size of the message first (`42`), before sending the payload.
+
 The server replies with the same kind of encoding, because we're supposed to verify we're dealing with the correct server:
+  - `42`: the size of the message
   - `8, 2`: it's the **protocol version** 2
   - `16, 200, 1`: it's the **status code** `OK`
   - several bytes…
