@@ -1,6 +1,3 @@
-Afin de permettre au serveur Kodono de communiquer avec votre Freebox, il est nécessaire d'autoriser l'accès distant.
-
-Pour cela : 
 1. Se rendre sur FreeboxOS depuis son réseau local via http://mafreebox.freebox.fr/login.php – si vous vous connectez depuis un téléphone, cliquez d'abord sur "Continuer avec la version Web" (ne pas utiliser les applications)    
 ![Screenshot_20201012-115324](https://user-images.githubusercontent.com/946315/124360248-058f9d80-dc29-11eb-9768-17c18a5fa148.png)
 
