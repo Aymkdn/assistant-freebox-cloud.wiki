@@ -18,4 +18,6 @@ Pour cela :
 
 6. Valider en cliquant sur le bouton **"OK"**
 
+7. Un redémarrage du Freebox Serveur (celui qui indique l'heure) est nécessaire pour que les modifications soient bien prises en compte.
+
 Et c'est tout !
