@@ -14,6 +14,7 @@ Des questions ?
 - [Depuis mon passage à la Fibre ça ne marche plus !](#depuis-mon-passage-%C3%A0-la-fibre-%C3%A7a-ne-marche-plus-)
 - [Alexa me dit : « Je n'ai trouvé aucune skill vidéo activée qui puisse faire ce que vous voulez »](#alexa-me-dit---je-nai-trouv%C3%A9-aucune-skill-vid%C3%A9o-activ%C3%A9e-qui-puisse-faire-ce-que-vous-voulez-)
 - [Google me dit : « Je ne peux pas lire ce contenu sur cet appareil mais vous pouvez me demander de le faire sur l'un de vos autres appareils »](#google-me-dit---je-ne-peux-pas-lire-ce-contenu-sur-cet-appareil-mais-vous-pouvez-me-demander-de-le-faire-sur-lun-de-vos-autres-appareils-)
+- [L'application Freebox Pop/Mini 4K indique « »]()
 
 Pour le reste, **consultez le menu de droite** (ou le **menu tout en bas** si vous êtes sur mobile). 
 
@@ -53,5 +54,12 @@ Si cela arrive même en précisant **« sur Freebox »**, alors essayez ces cons
 2. Ajouter la langue « Anglais (Etats-Unis) » à votre Assistant Google. Pour ce faire, appuyez sur votre compte en haut à droite, puis sur **Paramètres de l'Assistant Google**, là cherchez **Langues** puis sélectionnez la. Cette langue s'ajoutera au français ;
 3. Tentez de nouveau la commande vocale après ces manipulations.
 
+## L'application Freebox Pop/Mini 4K indique « la Freebox n'a pas retourné les informations attendues » 
+
+Essayez les solutions suivantes :
+   1. vérifiez que le disque dur de votre Freebox n'est pas plein : si c'est le cas, effacez des fichiers
+   2. si ça n'est toujours pas le problème, alors vérifiez que vous autorisez les applications sur votre Freebox : https://assistant.kodono.info/freebox/doc/wiki.php?page=Autoriser-les-applications-sur-Freebox-OS
+   3. si ce n'est pas ça, suivez ces instructions (si vous ne l'avez pas déjà fait) : https://assistant.kodono.info/freebox/doc/wiki.php?page=Autoriser-l%27acc%C3%A8s-distant
+ 
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
