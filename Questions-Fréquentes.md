@@ -58,8 +58,8 @@ Si cela arrive même en précisant **« sur Freebox »**, alors essayez ces cons
 
 Essayez les solutions suivantes :
    1. vérifiez que le disque dur de votre Freebox n'est pas plein : si c'est le cas, effacez des fichiers
-   2. si ça n'est toujours pas le problème, alors vérifiez que vous autorisez les applications sur votre Freebox : https://assistant.kodono.info/freebox/doc/wiki.php?page=Autoriser-les-applications-sur-Freebox-OS
-   3. si ce n'est pas ça, suivez ces instructions (si vous ne l'avez pas déjà fait) : https://assistant.kodono.info/freebox/doc/wiki.php?page=Autoriser-l%27acc%C3%A8s-distant
+   2. si non, alors vérifiez que vous autorisez les applications sur votre Freebox : https://assistant.kodono.info/freebox/doc/wiki.php?page=Autoriser-les-applications-sur-Freebox-OS
+   3. si ce n'est pas ça, suivez ces instructions : https://assistant.kodono.info/freebox/doc/wiki.php?page=Autoriser-l%27acc%C3%A8s-distant
  
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
