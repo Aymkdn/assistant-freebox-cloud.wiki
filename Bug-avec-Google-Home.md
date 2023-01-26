@@ -15,3 +15,7 @@ En attendant, si votre enceinte ne comprend pas, alors essayez une autre variant
  - « OK Google, zappe sur TMC sur Freebox » 
  -  « OK Google, change TMC sur Freebox » 
  - « OK Google, mets la chaine numéro 10 »
+
+## Ce qui marche parfois…
+
+Certains utilisateurs ont indiqué que ça refonctionnait après avoir placé la Freebox dans une pièce/groupe dans Google Home, d'autres cela a refonctionné en supprimant la Freebox et le service "Kodono Smart Home" de leur Google Home puis après l'avoir réassocié.
