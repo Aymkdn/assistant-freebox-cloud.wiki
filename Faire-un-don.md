@@ -6,6 +6,6 @@ Sachez que vos dons sont anonymes, **je ne peux donc pas vous remercier personne
 
 ## Moyen de paiement
 
-Vous pouvez utiliser Paypal, ou une carte bancaire, via le lien ci-dessous : 
+Vous pouvez utiliser Paypal, ou une carte bancaire, via le bouton ci-dessous : 
 
 %PAYMENT%
