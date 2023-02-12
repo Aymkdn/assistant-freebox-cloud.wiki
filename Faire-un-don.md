@@ -6,6 +6,6 @@ Sachez que les **dons sont anonymes**, je ne peux donc pas vous remercier person
 
 ## Moyen de paiement
 
-Vous avez le choix selon votre préférence : 
+Vous pouvez utiliser Paypal, ou une carte bancaire, via le lien ci-dessous : 
 
 %PAYMENT%
