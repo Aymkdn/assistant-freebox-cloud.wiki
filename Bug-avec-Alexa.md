@@ -1,4 +1,4 @@
-Lorsqu'Alexa répond « Mmmhh je ne sais pas » ou bien _« je peux jouer cela sur Freebox ou Freebox, que préférez vous ? »_, alors essayez les étapes suivantes : 
+Lorsqu'Alexa répond _« Mmmhh je ne sais pas »_ ou bien _« je peux jouer cela sur Freebox ou Freebox, que préférez vous ? »_, alors essayez les étapes suivantes : 
 1. Ouvrez l'application Alexa sur votre téléphone
 2. Allez dans **"Plus"**
 3. Allez dans **"Paramètres"**
