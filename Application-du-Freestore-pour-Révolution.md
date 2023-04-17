@@ -1,5 +1,5 @@
 1. Allumer la Freebox
-2. Se rendre dans la section **"Mes Applications"**
+2. Se rendre dans la section **"Applications"**
 3. Puis dans le menu **"Freestore"** :  
    ![capture d'écran de la Freebox avec le menu Freestore en surbrillance](https://user-images.githubusercontent.com/946315/97799877-bc69f280-1c30-11eb-84f4-ceecf45b1dd2.jpg)
 4. Trouver l'application nommée **"Assistant Cloud"** dans la section **Applications** > **Tous**
