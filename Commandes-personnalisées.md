@@ -61,7 +61,7 @@ Des mots-clés qui permettent des actions spéciales
 - `youtube` : lance l'application Youtube
 - `vlc` : lance l'application VLC – uniquement sur la Freebox Pop
 - `nova` : lance l'application Nova – uniquement sur la Freebox Pop
-- `popfiles` : lance l'application [Pop Files](https://play.google.com/store/apps/details?id=info.kodono.pop_files), et on peut passer un argument, par exemple pour aller dans le répertoire `/Disque Dur/Enregistrements` on appellera `popfiles /Disque Dur/Enregistrements` – uniquement sur la Freebox Pop
+- `popfiles` : lance l'application [Pop Files](https://play.google.com/store/apps/details?id=info.kodono.pop_files), et on peut passer un argument qui per met d'aller directement dans un répertoire (par exemple `popfiles /Disque Dur/Enregistrements`) – uniquement sur la Freebox Pop  
 - `enregistrements` : accède aux enregistrements – pour la Freebox Pop cela ouvre les enregistremens dans OQEE
 - `musiques` : accède à « Mes Musiques » – non disponible sur la Freebox Pop
 - `photos` : accède à « Mes Photos » – non disponible sur la Freebox Pop
