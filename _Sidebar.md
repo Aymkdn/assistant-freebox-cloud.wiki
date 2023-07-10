@@ -5,8 +5,8 @@ Aide
 Comment
   - [Comment trouver le code télécommande ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Comment-trouver-le-code-t%C3%A9l%C3%A9commande-la-Freebox-%3F)
   - [Comment trouver mon IPv4 ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Comment-trouver-mon-adresse-IPv4-%3F)
-  - [Comment créer une commande vocale personnalisée avec Google ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Cr%C3%A9er-une-applet-IFTTT-pour-Google)
-  - [Comment créer une commande vocale personnalisée avec Alexa ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Cr%C3%A9er-une-applet-IFTTT-pour-Alexa)
+  - [Comment créer une commande vocale personnalisée avec Google ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Commande-personnalisée-pour-Google)
+  - [Comment créer une commande vocale personnalisée avec Alexa ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Commande-personnalisée-pour-Alexa)
   - [Comment faire fonctionner avec Siri ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Comment-faire-fonctionner-avec-Siri-%3F)
   - [Comment supprimer mon compte ?](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Comment-supprimer-mon-compte-%3F)
 
