@@ -8,7 +8,7 @@ Je vous propose deux solutions :
   * soit l'utilisation d'une skill Alexa
   * soit l'utilisation de IFTTT
 
-# Utilisation d'URL Switch
+# Solution 1 : Utilisation d'URL Switch
 
 Il existe [la skill "URL Switch"](https://www.amazon.fr/Virtual-Smart-Home-URL-Switch/dp/B0BD8PP22L) qui permet de créer des objets connectés qui vont ensuite appeler un lien.
 
@@ -20,7 +20,7 @@ Commencez par activer [la skill "URL Switch"](https://www.amazon.fr/Virtual-Smar
 
 On va maintenant créer un objet _"bouton dernier enregistrement"_ en allant sur https://www.virtualsmarthome.xyz/url_switch/ – pour ce qui est de l'URL à appeler, voir ci-après.
 
-### Récupération de l'URL
+## Récupération de l'URL
 
 Via le site https://assistant.kodono.info/freebox/ vous avez une section – nommée _« Pour les utilisateurs avancés, créez vos propres actions »_ – pour créer des commandes personnalisées.
 
@@ -71,7 +71,7 @@ La routine apparait ensuite dans la liste de vos routines :
 Vous pouvez tester en disant : 
 > « Alexa, lance le dernier enregistrement »
 
-# Utilisation de IFTTT
+# Solution 2 : Utilisation de IFTTT
 
 ## Compte IFTTT
 
@@ -149,8 +149,8 @@ Elle répondra alors :
 
 Les étapes ci-dessous ne sont pas nécessaires, mais permettent d'avoir une interaction plus fluide avec Alexa.
 
-Ouvrir l'application Amazon Alexa, puis cliquez sur le menu en haut à gauche, et sur **Routines** :   
-![capture d'écran avec le menu d'Alexa ouvert et routines cerclé de rouge](https://user-images.githubusercontent.com/946315/87218319-ddd96280-c351-11ea-822a-1954b99e72e4.png)
+Ouvrir l'application Amazon Alexa, puis cliquez sur le menu en bas à droit, et sur **Routines** :   
+![capture d'écran avec le menu d'Alexa ouvert et routines cerclé de rouge](https://github.com/Aymkdn/assistant-freebox-cloud/assets/946315/067ef437-94b5-4be3-966f-5fd8897a7878)
 
 **Ajouter une routine** en cliquant sur le ✚ :    
 ![capture d'écran montrant l'écran des routines avec le plus cerclé en rouge](https://user-images.githubusercontent.com/946315/87218320-de71f900-c351-11ea-90c4-bc9e3c4325cd.png)
