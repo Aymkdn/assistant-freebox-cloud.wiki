@@ -61,8 +61,7 @@ Choisir **Maison connectée** puis **Tous les appareils** :
 ![capture d'écran avec IFTTT cerclé de rouge](https://github.com/Aymkdn/assistant-freebox-cloud/assets/946315/1cc77834-0687-4763-9b90-450c6dee95ed)
 
 Dans l'écran suivant vous devriez voir l'appareil _"bouton dernier enregistrement"_. Cliquer dessus pour le sélectionner, puis choisissez d'activer l'alimentation :    
-![capture d'écran]()
-
+![capture d'écran](https://github.com/Aymkdn/assistant-freebox-cloud/assets/946315/d6ef3049-673d-4b55-9bfe-8164a998951f)
 
 Il ne reste plus qu'à **Enregistrer** – en option, il est possible d'ajouter une action supplémentaire avec "Alexa dit" puis de choisir une phrase personnalisée, comme « OK, je lance le dernier enregistrement ».
 
