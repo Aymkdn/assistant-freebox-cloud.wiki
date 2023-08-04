@@ -324,29 +324,24 @@ The received message should look like the below:
   - `SIZE_OF_APP_VERSION`
   - `APP_VERSION`
 
-You now have to send your own configuration with the same kind of message:
+You now have to send a configuration message:
   - `10`: tag
   - `SIZE_OF_THE_WHOLE_MESSAGE`
-  - `8, 238, 4, 18`: ??
+  - `8, 238, 4, 18`
   - `SIZE_OF_THE_SUB_MESSAGE`
-  - `10`: tag
-  - `SIZE_OF_MODEL_NAME`
-  - `MODEL_NAME`: e.g. `Assistant Cloud` becomes `65, 115, 115, 105, 115, 116, 97, 110, 116, 32, 67, 108, 111, 117, 100`
-  - `18`: tag
-  - `SIZE_OF_VENDOR_NAME`
-  - `VENDOR_NAME`: e.g. `Kodono` becomes `75, 111, 100, 111, 110, 111`
-  - `24, 1, 34`
+  - `24, 1, 34, 1`
   - `SIZE_OF_YOUR_APP_VERSION`
-  - `YOUR_APP_VERSION_NUMBER`: e.g. `10` becomes `49, 48`
+  - `YOUR_APP_VERSION_NUMBER`: e.g. `1` becomes `49`
   - `42`: tag
   - `SIZE_OF_PACKAGE_NAME`
-  - `APP_NAME`: e.g. `info.kodono.assistant` becomes `105,110,102,111,46,107,111,100,111,110,111,46,97,115,115,105,115,116,97,110,116`
+  - `97, 110, 100, 114, 111, 105, 116, 118, 45, 114, 101, 109, 111, 116, 101`: that is `androidtv-remote`
+  - `50`: tag
   - `SIZE_OF_APP_VERSION`
   - `APP_VERSION`: e.g. `1.0.0` becomes `49, 46, 48, 46, 48`
 
 We first send the size, and then the payload. Example of a valid message:
-> [ 74 ]    
-> [ 10, 73, 8, 238, 4, 18, 60, 10, 15, 65, 115, 115, 105, 115, 116, 97, 110, 116, 32, 67, 108, 111, 117, 100, 18, 6, 75, 111, 100, 111, 110, 111, 24, 1, 34, 2, 49, 48, 42, 21, 105, 110, 102, 111, 46, 107, 111, 100, 111, 110, 111, 46, 97, 115, 115, 105, 115, 116, 97, 110, 116, 5, 49, 46, 48, 46, 48 ]   
+> [ 36 ]    
+> [ 10, 34, 8, 238, 4, 18, 29, 24, 1, 34, 1, 49, 42, 15, 97, 110, 100, 114, 111, 105, 116, 118, 45, 114, 101, 109, 111, 116, 101, 50, 5, 49, 46, 48, 46, 48 ]   
 
 The server returns:
 > [ 5 ]   
