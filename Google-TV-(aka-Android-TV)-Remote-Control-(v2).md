@@ -329,7 +329,7 @@ You now have to send a configuration message:
   - `SIZE_OF_THE_WHOLE_MESSAGE`
   - `8, 238, 4, 18`
   - `SIZE_OF_THE_SUB_MESSAGE`
-  - `24, 1, 34, 1`
+  - `24, 1, 34`
   - `SIZE_OF_YOUR_APP_VERSION`
   - `YOUR_APP_VERSION_NUMBER`: e.g. `1` becomes `49`
   - `42`: tag
