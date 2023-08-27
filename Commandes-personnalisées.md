@@ -74,6 +74,7 @@ Des mots-clés qui permettent des actions spéciales
 
 - `waitXXXX` : enclenche une attente de XXXX millisecondes (par exemple : `wait1000` va attendre 1 seconde)
 - `zappe sur ABC` ou `zappe sur la 123` : permet de zapper sur la chaine ABC ou sur la chaine dont le numéro est 123
+- `info` : permet d'avoir des informations sur le programme en cours et volume (retourne une `JSON`, et le format retourné dépend du type de player)
 
 #### Pour les Freebox Révolution, Devialet et One
 
