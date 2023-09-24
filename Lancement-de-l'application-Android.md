@@ -12,7 +12,7 @@
             </ul>
           </li>
           <li>Lancer l'application <b>"Kodono Configuration Freebox"</b></li>
-          <li>Suivre les instructions à l'écran !<ul><li>Si l'application est bloquée sur <em>« Chargement… »</em>, alors la désinstaller puis la résinstaller.</li><li>Si l'application retourne l'erreur <em>« la Freebox n'a pas retourné les informations attendues »</em>, alors <a href="https://assistant.kodono.info/freebox/doc/wiki.php?page=Lancement-de-l%27application-Android" target="_blank">vérifier ici</a> si les applications sur FreeboxOS sont autorisés.</li></ul></li>
+          <li>Suivre les instructions à l'écran !<ul><li>Si l'application est bloquée sur <em>« Chargement… »</em>, alors la désinstaller puis la résinstaller.</li><li>Si l'application retourne l'erreur <em>« la Freebox n'a pas retourné les informations attendues »</em>, alors <a href="https://assistant.kodono.info/freebox/doc/wiki.php?page=Lancement-de-l%27application-Android" target="_blank">vérifier ici</a> si les applications sur FreeboxOS sont autorisées.</li></ul></li>
           <li>Un <b>code d'activation</b> pourrait vous être demandé. Il s'agit de celui-ci :
               <div style="width:300px;text-align:center;letter-spacing:5px;font-size:2em;"><span><span><span>code_activation</span></span></span></div>
           </li>
