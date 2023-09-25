@@ -387,7 +387,7 @@ Some commands, like [`KEYCODE_CHANNEL_UP`](https://developer.android.com/referen
 
 Please, note that the server will send 3 pings and if no pong is received, the connection will be closed.
 
-A ping packet will start with `[8,66,6`, and you'll have to respond with `[74, 2, 8, 25]` (no need to send the size).
+A ping packet will start with `[66,6`, and you may have to respond with `[74, 2, 8, 25]` (no need to send the size).
 
 ## Start an application
 
