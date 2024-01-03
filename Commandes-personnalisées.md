@@ -62,10 +62,11 @@ Des mots-clés qui permettent des actions spéciales
 - `vlc` : lance l'application VLC – uniquement sur la Freebox Pop
 - `nova` : lance l'application Nova – uniquement sur la Freebox Pop
 - `popfiles` : lance l'application [Pop Files](https://play.google.com/store/apps/details?id=info.kodono.pop_files), et on peut passer un argument qui per met d'aller directement dans un répertoire (par exemple `popfiles /Disque Dur/Enregistrements`) – uniquement sur la Freebox Pop  
-- `enregistrements` : accède aux enregistrements – pour la Freebox Pop cela ouvre les enregistremens dans OQEE
-- `musiques` : accède à « Mes Musiques » – non disponible sur la Freebox Pop
-- `photos` : accède à « Mes Photos » – non disponible sur la Freebox Pop
-- `disques` : accède à « Mes Disques » – non disponible sur la Freebox Pop
+- `enregistrements` : accède aux enregistrements – pour la Freebox Pop cela ouvre les enregistrements dans OQEE
+- `musiques` : accède à « Mes Musiques » – uniquement sur la Freebox Révolution/Devialet
+- `photos` : accède à « Mes Photos » – uniquement sur la Freebox Révolution/Devialet
+- `radios` : accède à « Radios » – uniquement sur la Freebox Révolution/Devialet
+- `disques` : accède à « Mes Disques » – uniquement sur la Freebox Révolution/Devialet
 - `direct` : remet le direct après qu'un programme ait été mis en pause – uniquement pour Freebox Révolution et Freebox Pop
 
 ### Commandes spéciales
