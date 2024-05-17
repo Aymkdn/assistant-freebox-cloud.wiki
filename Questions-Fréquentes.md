@@ -15,6 +15,7 @@ Des questions ?
 - [Alexa me dit : « Je n'ai trouvé aucune skill vidéo activée qui puisse faire ce que vous voulez »](#alexa-me-dit---je-nai-trouv%C3%A9-aucune-skill-vid%C3%A9o-activ%C3%A9e-qui-puisse-faire-ce-que-vous-voulez-)
 - [Google me dit : « Je ne peux pas lire ce contenu sur cet appareil mais vous pouvez me demander de le faire sur l'un de vos autres appareils »](#google-me-dit---je-ne-peux-pas-lire-ce-contenu-sur-cet-appareil-mais-vous-pouvez-me-demander-de-le-faire-sur-lun-de-vos-autres-appareils-)
 - [L'application Freebox Pop/Mini 4K indique « la Freebox n'a pas retourné les informations attendues »](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Questions-Fr%C3%A9quentes#lapplication-freebox-popmini-4k-indique--la-freebox-na-pas-retourn%C3%A9-les-informations-attendues-)
+- [Lorsque je veux associer la skill Alexa j'ai le message : « Impossible de lier les comptes. Votre application Alexa a besoin d'une mise à jour. »](https://fr.amazonforum.com/s/feed/0D56Q0000DGVOJVSQ5) 
 
 Pour le reste, **consultez le menu de droite** (ou le **menu tout en bas** si vous êtes sur mobile). 
 
