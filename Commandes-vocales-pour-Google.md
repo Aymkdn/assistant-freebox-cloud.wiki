@@ -2,8 +2,6 @@ _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont poss
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
 
-**Depuis mars 2022**: Google bugue aléatoirement. Certaines commandes de changement de chaine vont marcher et d'autres non. [Lisez cette information pour en savoir plus.](https://assistant.kodono.info/freebox/doc/wiki.php?page=Bug-avec-Google-Home)   
-
 > <span>OK Google, mets en route / allume la Freebox</span>  
 > <span>OK Google, coupe / éteins la Freebox</span>  
 > <span>OK Google, mets la chaîne … / zappe sur la chaîne … / change NOM-DE-LA-CHAINE … / mets la chaine numéro X … (sur la Freebox)</span>  
