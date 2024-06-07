@@ -4,7 +4,7 @@
 3. Chercher la skill nommée **"Kodono Smart Home"**
 4. Cliquer sur **"Activer pour utilisation"**   
    ![image](https://user-images.githubusercontent.com/946315/102390968-5fa27b80-3fd5-11eb-8585-a15317d0ed94.png)
-5. Il va falloir s'identifier sur le site Assistant Cloud pour Freebox qui s'est ouvert
+5. Il va falloir s'identifier sur le site Assistant Cloud pour Freebox qui s'est ouvert – si vous obtenez une erreur indiquant **« Impossible de lier les comptes, votre application Alexa doit être mise à jour. »**, alors essayez d'activer la [skill via ce lien](https://www.amazon.fr/Kodono-Smart-Home/dp/B08SWF66HN/) ou de suivre [l'aide d'Amazon](https://fr.amazonforum.com/s/feed/0D56Q0000DGVOJVSQ5)  
 6. Une fois correctement identifié, fermer la fenêtre, puis cliquer sur **"Détecter des appareils"**  
    ![Capture d'écran montrant le bouton sur lequel il faut cliquer](https://user-images.githubusercontent.com/946315/70394056-57daef00-19f1-11ea-8032-ca0bced9db25.JPG)
 
