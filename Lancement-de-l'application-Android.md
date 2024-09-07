@@ -1,5 +1,5 @@
 <ol>
-          <li>Allumer le <b>player <span><span><span>player</span></span></span></b></li>
+          <li>Allumer <b><span><span><span>player</span></span></span></b></li>
           <li>Se rendre dans le <b>"Play Store"</b> :
             <ul>
               <li>Appuyer sur la touche "maison" de la télécommande : <br><img src="https://user-images.githubusercontent.com/946315/118103813-a062bd00-b3da-11eb-99e1-21a93fc29a2e.png" alt="représentation de la touche" /></li>
