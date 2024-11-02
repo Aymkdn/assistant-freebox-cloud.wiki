@@ -2,7 +2,7 @@
           <li>Allumer <b><span><span><span>player</span></span></span></b></li>
           <li>Se rendre dans le <b>"Play Store"</b> :
             <ul>
-              <li>Appuyer sur la touche "maison" de la télécommande du Player : <br><img src="https://user-images.githubusercontent.com/946315/118103813-a062bd00-b3da-11eb-99e1-21a93fc29a2e.png" alt="représentation de la touche" /></li>
+              <li>Appuyer sur la touche "maison" de la télécommande de Free : <br><img src="https://user-images.githubusercontent.com/946315/118103813-a062bd00-b3da-11eb-99e1-21a93fc29a2e.png" alt="représentation de la touche" /></li>
               <li>Cliquer sur <b>"Play Store"</b> dans <b>"Toutes les applications"</b> : <br><img src="https://user-images.githubusercontent.com/946315/231267094-2b9d3085-d9a5-49d4-849f-2945b3f5cb00.png" /></li>
               <li>Déplacer le curseur sur la loupe / zone de recherche :<br>
                 <img src="https://user-images.githubusercontent.com/946315/118108290-1b7aa200-b3e0-11eb-9af6-34f3eaee4614.png" />
