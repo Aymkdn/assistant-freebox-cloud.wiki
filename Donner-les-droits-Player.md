@@ -1,4 +1,5 @@
 1. Aller sur http://mafreebox.freebox.fr/login.php depuis son réseau local – si vous vous connectez depuis un téléphone, cliquez d'abord sur **"Continuer avec la version Web"** (ne pas utiliser les applications)     
+   Si vous utilisez un **iPhone** et que le site n'est pas accessible, veillez [à désactiver « le relai privé »](https://support.apple.com/fr-fr/guide/iphone/iph499d287c2/ios) sinon vous ne pourrez pas accéder à votre Freebox  
 ![Screenshot_20201012-115324](https://user-images.githubusercontent.com/946315/124360248-058f9d80-dc29-11eb-9768-17c18a5fa148.png)
 
 2. Se connecter (afin d'accéder à l'interface Web de la Freebox) : si le mot de passe n'est pas connu, cliquer sur _"J'ai perdu mon mot de passe"_  
