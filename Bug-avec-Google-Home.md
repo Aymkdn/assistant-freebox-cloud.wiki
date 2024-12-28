@@ -6,7 +6,7 @@ De plus, si vous avez un Google Nest avec un écran, alors Google pourrait compr
 
 J'ai essayé de joindre Google pour qu'ils corrigent ce bug, mais rien n'avance : voir mon message sur leur [bug tracker](https://issuetracker.google.com/issues/210367188) et leur [communauté](https://support.google.com/websearch/thread/157180908/google-ne-comprend-plus-le-nom-des-chaines?hl=fr).
 
-Google m'a conseillé de demander aux utilisateurs ayant des problèmes comme celui-là de **les contacter par téléphone au 08 05 98 04 15**.
+Google m'a conseillé de demander aux utilisateurs ayant des problèmes comme celui-là de **les contacter par téléphone au 08 05 98 04 15** (numéro gratuit).
 
 ## Mes conseils
 
