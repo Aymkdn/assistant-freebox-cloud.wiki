@@ -403,3 +403,7 @@ With `CONTENT` that is a deeplink (the deeplink should appear in the AndroidMani
 Example to launch Netflix, we use the deeplink `https://www.netflix.com/title.*`:
   - [ 36 ] 
   - [ 210, 5, 33, 10, 31, 104, 116, 116, 112, 115, 58, 47, 47, 119, 119, 119, 46, 110, 101, 116, 102, 108, 105, 120, 46, 99, 111, 109, 47, 116, 105, 116, 108, 101, 46, 42 ]
+
+## Text input from keyboard
+
+I didn't implement the text input, so no need to ask me. However, there is a [JavaScript](https://github.com/louis49/androidtv-remote/pull/46) and a [Python implementation](https://github.com/tronikos/androidtvremote2/pull/25) that could help you.
