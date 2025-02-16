@@ -406,4 +406,6 @@ Example to launch Netflix, we use the deeplink `https://www.netflix.com/title.*`
 
 ## Text input from keyboard
 
-I didn't implement the text input, so no need to ask me. However, there is a [JavaScript](https://github.com/louis49/androidtv-remote/pull/46) and a [Python implementation](https://github.com/tronikos/androidtvremote2/pull/25) that could help you.
+I didn't implement the text input, so no need to ask me about it.
+
+However, there is a [JavaScript](https://github.com/louis49/androidtv-remote/pull/46) and a [Python](https://github.com/tronikos/androidtvremote2/pull/25) implementation of it that could help you.
