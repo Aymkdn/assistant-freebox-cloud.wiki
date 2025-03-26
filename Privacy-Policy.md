@@ -8,7 +8,7 @@ Lors de l'inscription sur le site https://assistant.kodono.info/freebox/, et sui
     - L'email est votre identifiant sur le site
     - L'email permet de vous contacter en cas de besoin (comme lors d'annonces importantes)
     - L'email **ne** sera **pas** utilisé à des fins commerciales, ni partagé avec qui que ce soit
-* **Code télécommande de la Freebox**
+* **Code télécommande de la Freebox** (uniquement pour la Révolution et la Devialet)
     - Ce code est une clé permettant de piloter la Freebox, sans ça le service ne peut pas fonctionner
 * **Adresse IP**
     - Votre IP est utilisée pour que le service sache où il doit rediriger les commandes
@@ -29,6 +29,8 @@ Cette collecte est nécessaire pour plusieurs raisons :
   * limiter le nombre d'appels par minute pour des raisons de sécurité et de performance
   * détecter les abus que certaines personnes tenteraient sur le serveur
   * détecter les commandes incorrectes afin d'améliorer le service
+
+Ces informations sont strictement confidentielles, et rien n'est pas partagé avec qui que ce soit.
 
 ## Tchat en direct
 
