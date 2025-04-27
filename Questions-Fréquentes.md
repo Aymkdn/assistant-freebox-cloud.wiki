@@ -21,12 +21,12 @@ Pour le reste, **consultez le menu de droite** (ou le **menu tout en bas** si vo
 
 ## La chaine XYZ n'est pas reconnue... Que faire ?
 
-Il y a plus de 180 chaines dans la base de données. J'ai délibérément importé que les plus "fréquentes", laissant les chaines un peu plus exotiques de côté. J'en rajoute régulièrement selon ce que je vois dans les logs.
+Il y a plus de 180 chaines dans la base de données. J'ai délibérément importé que les plus "fréquentes", laissant les chaines un peu plus exotiques de côté.   
 Si une chaine semble manquante et que vous souhaitez qu'elle soit supportée, il suffit de m'en informer.
 
 Si jamais vous utilisez **Alexa**, il est possible que certaines chaines ne soient pas bien reconnues. Dans ce cas, utilisez plutôt le numéro de la chaine (par exemple : `zappe sur la 27` pour FranceInfo).
 
-## J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal
+## J'utilise Freebox TV sur Révolution mais aussi les Chaines Canal, et le changement de chaine fonctionne mal
 
 Il faut savoir que :
  * si on se trouve dans **"Freebox TV"** sur la Freebox, le zapping a besoin d'un **"appui court"** pour changer de chaine
@@ -36,11 +36,11 @@ Donc, quand vous regardez des chaines, il faudra toujours les regarder au même 
 
 En sélectionnant **"Les Chaines CANAL"** sur [votre profil](https://assistant.kodono.info/freebox/), vous indiquez au système que vous souhaitez que le changement de chaine se fasse toujours par un **"appui long"**. Donc cela ne fonctionnera bien **QUE** si vous zappez à partir des "Chaines CANAL".
 
-Prenons maintenant l'exemple d'une personne qui n'utilise "Les Chaines CANAL" que pour regarder du rugby, et qui utilise "Freebox TV" pour tout le reste. Dans ce cas, il est conseillé de tout laisser en **mode "Freebox TV"**, mais de se créer une applet personnalisée (avec [Google+IFTTT](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Cr%C3%A9er-une-applet-IFTTT-pour-Google) ou avec [Alexa+IFTTT](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Cr%C3%A9er-une-applet-IFTTT-pour-Alexa)) du genre `Zappe sur le rugby` qui ira dans "les Chaines CANAL" et utilisera l'appui long grâce à la commande spéciale `zappelong` (au lieu de `zappe`).
+Prenons maintenant l'exemple d'une personne qui n'utilise "Les Chaines CANAL" que pour regarder du rugby, et qui utilise "Freebox TV" pour tout le reste. Dans ce cas, il est conseillé de tout laisser en **mode "Freebox TV"**, mais de se créer une commande personnalisée (avec [Google](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Commande-personnalis%C3%A9e-pour-Google) ou avec [Alexa](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Commande-personnalis%C3%A9e-pour-Alexa)) du genre `Zappe sur le rugby` qui ira dans "les Chaines CANAL" et utilisera l'appui long grâce à la commande spéciale `zappelong` (au lieu de `zappe`).
 
 ## Depuis mon passage à la Fibre ça ne marche plus !
 
-Lorsque vous passez à la Fibre, vous changez d'adresse IP. Il vous faut donc relancer [l'application sur votre Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Lancer-l'application-du-Freestore).
+Lorsque vous passez à la Fibre, vous changez d'adresse IP. Il vous faut donc reprendre la configuration depuis le début.  
 
 ## Alexa me dit : « Je n'ai trouvé aucune skill vidéo activée qui puisse faire ce que vous voulez »
 
