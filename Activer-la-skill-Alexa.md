@@ -1,8 +1,10 @@
 **ATTENTION : si vous avez déjà la skill d'installée**, alors [suivez ces autres instructions en cliquant ici](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/R%C3%A9activer-la-skill-Alexa). 
 
 Si vous n'avez **pas encore la skill**, alors suivez les instructions ci-dessous : 
-1. Cliquez sur **Plus**, puis sur **Skills et jeux**   
-![copie d'écran avec skills et jeux cerclé en rouge](https://user-images.githubusercontent.com/946315/125206386-520d5580-e287-11eb-8edd-39a9ce1bde70.png)
+1. Cliquez sur l'icône "Plus"   
+![440188650-f2bfea39-4ec6-4352-a1ff-2e4b9584276d](https://github.com/user-attachments/assets/ad620cdb-6c5c-4440-bf11-1b5b929704e5)   
+2. Puis allez dans **Skills et jeux**   
+![440188755-48cd537b-6acf-4c00-83c9-94f0f51942d4](https://github.com/user-attachments/assets/f02c9d79-52c3-4fde-98b2-79750cb3d590)    
 2. Cherchez la skill nommée **Kodono Smart Home**  
 3. Activez la skill **Kodono Smart Home** en cliquant sur **Activer pour utilisation**   
 ![image](https://user-images.githubusercontent.com/946315/102390968-5fa27b80-3fd5-11eb-8585-a15317d0ed94.png)  
