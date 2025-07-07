@@ -11,7 +11,7 @@
   ![image](https://user-images.githubusercontent.com/946315/205249803-b70ccd87-0199-4639-a8f0-2189c0164850.png)
 
 5. Vérifier que la case **"Activer l'authentification par mot de passe" est bien cochée**, et vérifier que le chiffre **"Port accès distant sécurisé (HTTPS)" n'est pas souligné en rouge** (si c'est le cas, vous devez changer sa valeur jusqu'à ce qu'il ne soit plus souligné en rouge). Les valeurs indiquées dans l'image ci-dessous sont un exemple et ne doivent pas être utilisées :      
-![image](https://user-images.githubusercontent.com/946315/205252952-63430430-d82a-416a-9df8-569e582aec44.png)
+![image](https://github.com/user-attachments/assets/aa66b003-fb88-42fc-a091-ff51859df146)
 
 6. Valider en cliquant sur le bouton **"OK"**
 
