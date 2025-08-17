@@ -406,6 +406,87 @@ Example to launch Netflix, we use the deeplink `https://www.netflix.com/title.*`
 
 ## Text input from keyboard
 
-I didn't implement the text input, so no need to ask me about it.
+There is a [JavaScript](https://github.com/louis49/androidtv-remote/pull/46) and a [Python](https://github.com/tronikos/androidtvremote2/pull/25) implementation of it that could help you.
 
-However, there is a [JavaScript](https://github.com/louis49/androidtv-remote/pull/46) and a [Python](https://github.com/tronikos/androidtvremote2/pull/25) implementation of it that could help you.
+Find below the [documentation provided by @starscodermoh](https://github.com/Aymkdn/assistant-freebox-cloud/issues/148#issuecomment-3193847118).
+
+### Payload to send
+
+The payload is made of blocks, and before each block we insert its length. At the very end, we also insert the total length of the whole payload.
+Think of it like wrapping data in layers, each layer telling how big the next one is.
+
+**🔹 Final Payload Format**
+`[ total_len, 170, 1, len3, 8, 0, 16, 0, 26, len2, 8, 0, 18, len1, 8, 11, 16, 11, 26, ascii_len, asciiValues... ]`
+
+**Field Explanation**
+
+total_len → Total number of items in the entire payload (calculated last).
+
+- 170, 1 → Fixed header (protocol constant).
+- len3 → Length of the block [8, 0, 16, 0, 26, ...].
+- [8, 0, 16, 0, 26] → Header sequence.
+- len2 → Length of the block [8, 0, 18, ...].
+- [8, 0, 18] → Header sequence.
+- len1 → Length of the block [8, 11, 16, 11, 26, ...].
+- [8, 11, 16, 11, 26] → Header sequence.
+- ascii_len → Length of the text (number of characters).
+- asciiValues... → The ASCII codes of the characters from the input text.
+- Example: "A" → [65]
+- Example: "Hi" → [72, 105]
+- Example: "cat" → [99, 97, 116]
+
+#### Example 1 (Letter = 'A')
+
+The payload looks like that (with explanations):   
+> [ 20 (total_len), 170, 1, 18 (len3), 8, 0, 16, 0, 26, 13 (len2), 8, 0, 18, 9 (len1), 8, 11, 16, 11, 26, 1 (ascii_len), 65 (ascii of 'A') ]   
+
+#### Example 2 (text = "Hi")
+
+ASCII values for "Hi"= [72, 105]   
+ascii_len = 2    
+Final payload looks like: `[21, 170, 1, 19, 8, 0, 16, 0, 26, 14, 8, 0, 18, 10, 8, 11, 16, 11, 26, 2, 72, 105]`  
+
+You can either send single letters, or words.
+
+#### Example in PHP
+
+```php
+$text = "A"; 
+$asciiValues = array_map('ord', str_split($text));
+
+$basePayload = [];
+$basePayload = array_merge($basePayload, $asciiValues);
+array_unshift($basePayload, count($asciiValues));
+array_splice($basePayload, 0, 0, [8, 11, 16, 11, 26]);
+array_unshift($basePayload, count($basePayload));
+array_splice($basePayload, 0, 0, [8, 0, 18]);
+array_unshift($basePayload, count($basePayload));
+array_splice($basePayload, 0, 0, [8, 0, 16, 0, 26]);
+array_unshift($basePayload, count($basePayload));
+array_splice($basePayload, 0, 0, [170, 1]);
+array_unshift($basePayload, count($basePayload));
+
+print_r($basePayload);
+```
+
+And using protobuffers: 
+```
+RemoteMessage {
+  remoteImeBatchEdit {
+    imeCounter: 0
+    fieldCounter: 0
+    editInfo {
+      insert: 1
+      textFieldStatus {
+        start: 0
+        end: 0
+        value: "A"   <-- HERE
+      }
+    }
+  }
+}
+```
+
+`start` and `end` represent the index where we want to insert the value. For example, if we want to insert the letter at the end:  
+> start: KeyboardText.value.length - 1    
+> end: KeyboardText.value.length - 1
