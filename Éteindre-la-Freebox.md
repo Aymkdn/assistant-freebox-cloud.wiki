@@ -1,0 +1,1 @@
+Si le bouton "Power" de la télécommande de la Freebox ne l'éteint pas, essayez d'aller dans les paramètres du Freebox Player, puis dans les paramètres de la télécommande : il faut désactiver la fonction InfraRouge et utiliser le Bluethooth.
