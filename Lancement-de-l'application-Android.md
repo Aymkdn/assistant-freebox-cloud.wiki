@@ -9,6 +9,7 @@
               </li>
               <li>Taper à l'aide du clavier virtuel le nom <b>"Kodono Configuration Freebox"</b></li>
               <li>Sélectionner l'application et l'installer</li>
+              <li>⚠⚠⚠ Si vous ne trouvez pas l'application, ou si vous avez un soucis avec l'application, <b>merci de me contacter via le tchat</b> afin qu'on regarde ensemble pourquoi.</li>
             </ul>
           </li>
           <li>Lancer l'application <b>"Kodono Configuration Freebox"</b></li>
