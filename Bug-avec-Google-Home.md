@@ -1,5 +1,3 @@
-# Bug avec Google Home
-
 Lorsque vous demandez à changer de chaine, Google Home pourrait lancer Youtube au lieu de mettre la chaine demandée sur Free TV. C'est un vieux bug de Google qui pourrait apparaitre sans raison particulière…
 
 Vous pouvez essayer une de ces commandes vocales pour voir si Google l'envoie bien à la Freebox plutôt qu'à Youtube : 
