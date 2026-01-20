@@ -1,3 +1,5 @@
+**BUG CHANGEMENT DE CHAINE** : si vous n'arrivez pas à changer de chaine, [lisez ce document](https://assistant.kodono.info/freebox/doc/wiki.php?page=Bug-avec-Google-Home).
+
 _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possibles puisqu'elles seront interprétées par Google._
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin que Google comprenne que vous parlez de la Freebox**.
