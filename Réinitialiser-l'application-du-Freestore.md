@@ -10,4 +10,6 @@
    ![capture d'écran montrant où se trouve le code d'activation](https://user-images.githubusercontent.com/946315/78421459-2220dc80-7658-11ea-8bec-b03b83d3f1d2.png)   
    ![capture d'écran montrant où entrer le code](https://user-images.githubusercontent.com/946315/78421461-28af5400-7658-11ea-9aeb-17917098e9a2.jpg)   
 
-5. L'application va configurer votre Freebox 
+5. L'application va configurer votre Freebox
+
+6. À la fin, pensez à désactiver l'économie d'énergie pour pouvoir allumer la Freebox à la voix : https://assistant.kodono.info/freebox/doc/wiki.php?page=D%C3%A9sactiver-la-mise-en-veille-profonde-pour-la-Pop   
