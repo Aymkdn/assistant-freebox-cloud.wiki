@@ -11,5 +11,3 @@
    ![capture d'écran montrant où entrer le code](https://user-images.githubusercontent.com/946315/78421461-28af5400-7658-11ea-9aeb-17917098e9a2.jpg)   
 
 5. L'application va configurer votre Freebox
-
-6. À la fin, pensez à désactiver l'économie d'énergie pour pouvoir allumer la Freebox à la voix : https://assistant.kodono.info/freebox/doc/wiki.php?page=D%C3%A9sactiver-la-mise-en-veille-profonde-pour-la-Pop   
