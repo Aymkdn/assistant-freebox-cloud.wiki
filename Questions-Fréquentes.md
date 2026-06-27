@@ -8,8 +8,8 @@ Des questions ?
 # Questions fréquentes
 
 - [La chaine XYZ n'est pas reconnue... Que faire ?](#la-chaine-xyz-nest-pas-reconnue-que-faire-)
-- [J'utilise Freebox TV mais aussi les Chaines Canal, et le changement de chaine fonctionne mal](#jutilise-freebox-tv-mais-aussi-les-chaines-canal-et-le-changement-de-chaine-fonctionne-mal)
 - [Je peux éteindre mais pas allumer la Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Je-peux-%C3%A9teindre-mais-pas-allumer-ma-Freebox)
+- [Je peux allumer ma Freebox Pop mais pas l'éteindre](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/R%C3%A9initialiser-la-Freebox-Pop)
 - [Google met Youtube quand je lui demande de changer de chaine](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Bug-avec-Google-Home)
 - [L'application Freebox Pop/Mini 4K indique « la Freebox n'a pas retourné les informations attendues »](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Questions-Fr%C3%A9quentes#lapplication-freebox-popmini-4k-indique--la-freebox-na-pas-retourn%C3%A9-les-informations-attendues-)
 - [Lorsque je veux associer la skill Alexa j'ai le message : « Impossible de lier les comptes. Votre application Alexa a besoin d'une mise à jour. »](https://fr.amazonforum.com/s/feed/0D56Q0000DGVOJVSQ5) 
