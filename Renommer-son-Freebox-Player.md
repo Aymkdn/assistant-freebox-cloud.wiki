@@ -1,5 +1,5 @@
 
-1. Aller dans l'accueil d'Android TV en utilisant la **touche Home** de la télécommande
+1. Faire un appui long sur la **touche qui représente une Maison** de la télécommande
 2. Allez dans **Préférences relatives à l'appareil**
 3. Aller dans **À propos**
 4. Aller dans **Nom de l’appareil**
