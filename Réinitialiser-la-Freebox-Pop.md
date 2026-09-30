@@ -1,3 +1,5 @@
+_Si la commande pour éteindre la Freebox ne fonctionne pas, [lisez d'abord ceci](https://assistant.kodono.info/freebox/doc/wiki.php?page=Pourquoi-la-Freebox-ne-s%27%C3%A9teint-pas-%3F), puis essayez ce qui est indiqué ci-dessous._
+
 Si certaines commandes ne fonctionnent plus (comme éteindre la Freebox), vous pouvez essayer de la réinitialiser : 
 1. faire **un appui long sur le bouton "maison"** de la télécommande la Freebox  
 2. aller dans "**Préférences relatives à l'appareil**"  
