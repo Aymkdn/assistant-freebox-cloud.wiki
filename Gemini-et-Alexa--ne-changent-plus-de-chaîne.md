@@ -6,4 +6,6 @@ Je vous invite à **remonter ce bug** aux deux géants américains :
   * Avec l'application **Google Home**, aller dans l'onglet **Activité**, trouver la commande qui n'a pas fonctionné, puis cliquer sur **le pouce vers le bas**, et expliquer que la commande n'est plus comprise depuis le passage à Gemini.
   * Avec l'application **Amazon Alexa**, aller dans les trois barres verticales, puis **Aide**, puis **Donnez-nous votre avis > Choisir l'enceinte > Alexa+ > Signaler un bug**.
 
+S'il n'est plus possible de quitter Gemini, il est encore **possible de quitter Alexa+ pour revenir à la version classique** en disant « Alexa, arrête Alexa Plus » ([voir l'aide d'Amazon](https://www.amazon.fr/gp/help/customer/display.html?nodeId=TxQg5eM59c1YXhLnCu)).
+
 Merci pour votre aide.
