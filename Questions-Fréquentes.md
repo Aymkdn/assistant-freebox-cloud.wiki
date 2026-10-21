@@ -10,7 +10,7 @@ Des questions ?
 - [La chaine XYZ n'est pas reconnue... Que faire ?](#la-chaine-xyz-nest-pas-reconnue-que-faire-)
 - [Je peux éteindre mais pas allumer la Freebox](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Je-peux-%C3%A9teindre-mais-pas-allumer-ma-Freebox)
 - [Je peux allumer ma Freebox Pop mais pas l'éteindre](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/R%C3%A9initialiser-la-Freebox-Pop)
-- [Gemini et Alexa+ ne changent plus de chaîne](https://assistant.kodono.info/freebox/doc/wiki.php?page=Gemini-et-Alexa+-ne-changent-plus-de-cha%C3%AEne)
+- [Gemini et Alexa+ ne changent plus de chaîne](https://assistant.kodono.info/freebox/doc/wiki.php?page=Gemini-et-Alexa--ne-changent-plus-de-cha%C3%AEne)
 - [Google met Youtube quand je lui demande de changer de chaine](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Bug-avec-Google-Home)
 - [L'application Freebox Pop/Mini 4K indique « la Freebox n'a pas retourné les informations attendues »](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Questions-Fr%C3%A9quentes#lapplication-freebox-popmini-4k-indique--la-freebox-na-pas-retourn%C3%A9-les-informations-attendues-)
 - [Lorsque je veux associer la skill Alexa j'ai le message : « Impossible de lier les comptes. Votre application Alexa a besoin d'une mise à jour. »](https://fr.amazonforum.com/s/feed/0D56Q0000DGVOJVSQ5) 
