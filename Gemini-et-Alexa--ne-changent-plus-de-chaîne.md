@@ -2,6 +2,8 @@ Lors du passage aux versions IA de nos assistants, que ce soit Gemini ou Alexa+,
 
 Il s'agit d'un bug des IA pour lequel je ne peux rien faire car la demande n'arrive même pas jusqu'à mes serveurs. **Le problème se situe dans leur compréhension et le traitement de cette commande.**
 
+Concernant **Gemini**, on peut cependant noter que lorsqu'on utilise l'application Gemini sur le téléphone, elle arrive à changer de chaîne, mais elle ne fonctionne pas lorsqu'on parle à l'enceinte connectée !
+
 Je vous invite à **remonter ce bug** aux deux géants américains : 
   * Avec l'application **Google Home**, aller dans l'onglet **Activité**, trouver la commande qui n'a pas fonctionné, puis cliquer sur **le pouce vers le bas**, et expliquer que la commande n'est plus comprise depuis le passage à Gemini.
   * Avec l'application **Amazon Alexa**, aller dans les trois barres verticales, puis **Aide**, puis **Donnez-nous votre avis > Choisir l'enceinte > Alexa+ > Signaler un bug**.
