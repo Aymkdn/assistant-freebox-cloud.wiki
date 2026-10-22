@@ -1,6 +1,6 @@
 _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possibles puisqu'elles seront interprétées par Alexa._
 
-**ATTENTION** : si **le changement de chaîne et lancement d'applications (Netflix,...) ne fonctionnent plus**, alors essayez [ce qui est décrit ici](https://assistant.kodono.info/freebox/doc/wiki.php?page=Bug-Alexa-pour-le-changement-de-cha%C3%AEne).
+**ATTENTION** : si **le changement de chaîne ne fonctionne plus**, alors [lisez ce document](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Gemini-et-Alexa--ne-changent-plus-de-cha%C3%AEne).
 
 Il peut être nécessaire d'ajouter le mot-clé Freebox dans la commande **afin qu'Alexa comprenne que vous parlez de la Freebox**.
 
