@@ -2,7 +2,7 @@ Lors du passage aux versions IA de nos assistants, que ce soit Gemini ou Alexa+,
 
 Il s'agit d'un bug des IA pour lequel je ne peux rien faire car la demande n'arrive même pas jusqu'à mes serveurs. **Le problème se situe dans leur compréhension et le traitement de cette commande.**
 
-Concernant **Gemini**, on peut cependant noter que lorsqu'on utilise l'application Gemini sur le téléphone, elle arrive à changer de chaîne, mais elle ne fonctionne pas lorsqu'on parle à l'enceinte connectée !
+Concernant **Gemini**, il existe cependant **une astuce que je détaille plus bas**…
 
 Je vous invite à **remonter ce bug** aux deux géants américains : 
   * Avec l'application **Google Home**, aller dans l'onglet **Activité**, trouver la commande qui n'a pas fonctionné, puis cliquer sur **le pouce vers le bas**, et expliquer que la commande n'est plus comprise depuis le passage à Gemini.
@@ -10,4 +10,35 @@ Je vous invite à **remonter ce bug** aux deux géants américains :
 
 S'il n'est plus possible de quitter Gemini, il est encore **possible de quitter Alexa+ pour revenir à la version classique** en disant « Alexa, arrête Alexa Plus » ([voir l'aide d'Amazon](https://www.amazon.fr/gp/help/customer/display.html?nodeId=TxQg5eM59c1YXhLnCu)).
 
-Merci pour votre aide.
+## Astuce pour Gemini
+
+Il est très important de donner la commande de changement de chaine dans cet ordre-là : **« OK Google, mets Freebox sur NOM_CHAINE »** (ne pas dire « <s>mets NOM_CHAINE sur Freebox</s> » car il ne comprendra pas).
+
+Les chaînes principales sont supportées :
+ - « OK Google, mets Freebox sur TF1 »
+ - « OK Google, mets Freebox sur France 2 »
+ - « OK Google, mets Freebox sur France 3 »
+ - « OK Google, mets Freebox sur France 4 »
+ - « OK Google, mets Freebox sur France 5 »
+ - « OK Google, mets Freebox sur M6 »
+ - « OK Google, mets Freebox sur Arte »
+ - « OK Google, mets Freebox sur W9 »
+ - « OK Google, mets Freebox sur TMC »
+ - « OK Google, mets Freebox sur TFX »
+ - « OK Google, mets Freebox sur Gulli »
+ - « OK Google, mets Freebox sur BFM »
+ - « OK Google, mets Freebox sur CNEWS »
+ - « OK Google, mets Freebox sur LCI »
+ - « OK Google, mets Freebox sur France Info »
+ - « OK Google, mets Freebox sur T18 »
+ - « OK Google, mets Freebox sur NOVO19 »
+ - « OK Google, mets Freebox sur TF1 Séries Films »
+ - « OK Google, mets Freebox sur 6ter »
+ - « OK Google, mets Freebox sur RMC Story »
+ - « OK Google, mets Freebox sur RMC Découverte »
+ - « OK Google, mets Freebox sur RMC Life »
+ - « OK Google, mets Freebox sur TV5 Monde »
+ - « OK Google, mets Freebox sur Paris Première »
+ - « OK Google, mets Freebox sur RTL9 »
+
+L'astuce est de faire croire à Google que l'on veut changer de source de diffusion (par exemple utiliser "HDMI1" ou "HDMI2") sauf qu'on lui passe le nom d'une chaîne, et mon serveur va ensuite l'interpréter correctement.
