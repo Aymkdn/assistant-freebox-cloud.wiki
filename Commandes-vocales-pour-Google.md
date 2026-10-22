@@ -1,4 +1,4 @@
-**BUG CHANGEMENT DE CHAINE** : si vous n'arrivez pas à changer de chaine, [lisez ce document](https://assistant.kodono.info/freebox/doc/wiki.php?page=Bug-avec-Google-Home).
+**BUG CHANGEMENT DE CHAINE** : si vous n'arrivez pas à changer de chaine, [lisez ce document](https://github.com/Aymkdn/assistant-freebox-cloud/wiki/Gemini-et-Alexa--ne-changent-plus-de-cha%C3%AEne).
 
 _Les phrases ci-dessous sont des exemples, mais des variantes logiques sont possibles puisqu'elles seront interprétées par Google._
 
