@@ -43,5 +43,8 @@ Les chaînes principales sont supportées :
  - « OK Google, mets Freebox sur 13ème Rue »
  - « OK Google, mets Freebox sur Série Club »
  - « OK Google, mets Freebox sur Tech&Co »
+ - « OK Google, mets Freebox sur L'Équipe »
+ - « OK Google, mets Freebox sur Infosport »
+ - « OK Google, mets Freebox sur Eurosport 1 »
 
 L'astuce est de faire croire à Google que l'on veut changer de source de diffusion (par exemple utiliser "HDMI1" ou "HDMI2") sauf qu'on lui passe le nom d'une chaîne, et mon serveur va ensuite l'interpréter correctement.
