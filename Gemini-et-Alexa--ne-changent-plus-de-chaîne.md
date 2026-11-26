@@ -2,7 +2,7 @@ Lors du passage aux versions IA de nos assistants, que ce soit Gemini ou Alexa+,
 
 Il s'agit d'un bug des IA pour lequel je ne peux rien faire car la demande n'arrive même pas jusqu'à mes serveurs. **Le problème se situe dans leur compréhension et le traitement de cette commande.**
 
-Concernant **Gemini**, il existe cependant **une astuce que je détaille plus bas**…
+Il existe cependant **des astuces que je détaille plus bas**…
 
 Je vous invite à **remonter ce bug** aux deux géants américains : 
   * Avec l'application **Google Home**, aller dans l'onglet **Activité**, trouver la commande qui n'a pas fonctionné, puis cliquer sur **le pouce vers le bas**, et expliquer que la commande n'est plus comprise depuis le passage à Gemini.
@@ -48,3 +48,10 @@ Les chaînes principales sont supportées :
  - « OK Google, mets Freebox sur Eurosport 1 »
 
 L'astuce est de faire croire à Google que l'on veut changer de source de diffusion (par exemple utiliser "HDMI1" ou "HDMI2") sauf qu'on lui passe le nom d'une chaîne, et mon serveur va ensuite l'interpréter correctement.
+
+## Astuce pour Alexa+
+
+Je n'ai pas encore accès à Alexa+, je ne peux donc pas confirmer que l'astuce fonctionne, mais voici ce qu'un utilisateur m'a indiqué : 
+  1. Il faut d'abord demandé comme ça : « Alexa, utilise la skill kodono pour mettre TF1 sur Freebox »    
+  2. Puis utiliser cette formulation deux ou trois fois    
+  3. Finalement les commandes vocales classiques pourraient fonctionner : « Alexa, mets M6 sur Freebox »  
