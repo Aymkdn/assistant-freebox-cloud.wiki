@@ -56,4 +56,6 @@ L'astuce est de faire croire à Google que l'on veut changer de source de diffus
   2. Puis utiliser cette formulation deux ou trois fois    
   3. Finalement les commandes vocales classiques pourraient fonctionner : « Alexa, mets M6 sur Freebox »  
 
-Un autre utilisateur m'a indiqué qu'en ajoutant le mot clé "la chaîne" cela fonctionnait : « Alexa, met la chaîne M6 sur la Freebox" »  
+Un autre utilisateur m'a indiqué qu'en ajoutant le mot clé "la chaîne" cela fonctionnait : « Alexa, met la chaîne M6 sur la Freebox » 
+
+
